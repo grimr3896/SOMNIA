@@ -1,7 +1,7 @@
 # SOMNIA — Current Project State
 
 **Last updated:** 2026-12-05  
-**State version:** 0.2.0  
+**State version:** 0.3.0  
 **Current milestone:** M0 — Foundational proposal assembled  
 **Next milestone:** M1 — Formalization and prior-art assessment  
 **Repository:** https://github.com/grimr3896/SOMNIA
@@ -26,7 +26,8 @@ The central question is whether a coherent abstraction can support these operati
 - Demonstration domain: Living City (population, transport, housing, employment and education). Provisional.
 - Build sequence: formalize object model and execution kernel before committing to a full language or studio.
 - GitHub is the project source of truth.
-- Master research/build sequence is recorded in docs/MASTER_PLAN.md. It is a proposed plan and may change in response to evidence.
+- docs/MASTER_PLAN.md is the proposed ordered research/documentation and engineering sequence. It may change in response to evidence.
+- docs/PROGRESS_LOG.md is the chronological record of work actually performed; it must distinguish completed work from planned work.
 
 ## 3. Artifact status
 
@@ -38,6 +39,8 @@ The central question is whether a coherent abstraction can support these operati
 | Architecture direction | Proposed |
 | Bibliography | Seed list; metadata/relevance need verification |
 | Master research/build plan | Proposed sequence, added 2026-12-05 |
+| Progress log | Created 2026-12-05; initial planning session recorded |
+| Session protocol | Updated to require progress-log entries |
 | SPL grammar | Not specified |
 | Runtime | Not implemented |
 | Benchmarks/proofs | Not performed |
@@ -52,8 +55,10 @@ The central question is whether a coherent abstraction can support these operati
 - Drafted a nine-part PO tuple and candidate lifecycle operations.
 - Outlined an AI-independent modular architecture and initial experiments.
 - Created the GitHub repository as the documentation source of truth.
-- Added docs/MASTER_PLAN.md, which orders the research/documentation programme and the proposed engineering work from foundation through release.
-- Reconciled this handoff with the latest verified repository commit.
+- Added docs/MASTER_PLAN.md, ordering the proposed research/documentation and engineering work from foundation through release.
+- Added docs/PROGRESS_LOG.md and recorded the 2026-12-05 planning session, including what was not researched or implemented.
+- Updated docs/SESSION_PROTOCOL.md to require reading and updating the progress log.
+- Reconciled the handoff with the latest verified project changes.
 
 No systematic literature review, implementation, benchmark, formal proof or novelty validation has been completed.
 
@@ -80,12 +85,13 @@ No systematic literature review, implementation, benchmark, formal proof or nove
 7. Turn proposed contributions into falsifiable experiments.
 8. Make a documented novelty/gap and feasibility assessment before large-scale implementation.
 
-## 7. Latest verified repository state
+## 7. Latest verified project commits before this handoff update
 
-- Master plan added and verified in commit: `d3df1a41365da5715ea1d2425388c79ffc8fadb4`.
-- Previous CURRENT_STATE refresh committed as: `0b2ea7beff8f4c34c2907006cb278b95a3f629d3`.
-- This handoff refresh records that verified predecessor; verify the new commit after writing.
+- Master plan added: `d3df1a41365da5715ea1d2425388c79ffc8fadb4`.
+- Previous handoff refresh: `983408b520be0061639d5433939c7e0a5a558e72`.
+- Progress log created: `e5487a774a2167a7831f4736f1022a56ed706f91`.
+- Session protocol updated for mandatory progress logging: `23820a383f6fb0fd552da26f0bc26f3d5dc15b49`.
 
 ## 8. Handoff rule
 
-At every session start, read this file, DECISIONS.md and SESSION_PROTOCOL.md, then inspect relevant documents and the latest repository state. After every material decision, update the relevant document and this file. Never report an unverified commit as successful.
+At every session start, read this file, DECISIONS.md, PROGRESS_LOG.md and SESSION_PROTOCOL.md, then inspect relevant documents and the latest repository state. After every material decision, update the relevant documents and progress log. Never report an unverified commit as successful.
