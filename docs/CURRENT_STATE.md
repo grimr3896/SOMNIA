@@ -76,6 +76,8 @@ No systematic literature review, implementation, benchmark, formal proof or nove
 7. Turn proposed contributions into falsifiable experiments.
 8. Make a documented novelty/gap assessment before implementation.
 
+**Initial documentation commit:** `ef5dcc6a2b89d9d10349800bed776f9582f78c5a` (repository files verified after creation; this handoff update will supersede that commit as HEAD).
+
 ## 7. Handoff rule
 
 At every session start, read this file, DECISIONS.md and SESSION_PROTOCOL.md, then inspect relevant documents and the latest repository state. After every material decision, update the relevant document and this file. Never report an unverified commit as successful.
