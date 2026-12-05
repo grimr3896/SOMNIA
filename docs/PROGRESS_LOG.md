@@ -51,7 +51,10 @@ Organize the complete research/documentation programme and the proposed engineer
 ### Repository records
 - Master plan initially added in commit: `d3df1a41365da5715ea1d2425388c79ffc8fadb4`.
 - CURRENT_STATE handoff refreshed in commit: `983408b520be0061639d5433939c7e0a5a558e72`.
-- This progress-log addition and subsequent handoff update are to be verified after commit.
+- Progress log created in commit: `e5487a774a2167a7831f4736f1022a56ed706f91`.
+- Session protocol progress-log requirement committed in: `23820a383f6fb0fd552da26f0bc26f3d5dc15b49`.
+- CURRENT_STATE handoff refresh committed in: `6db0aa502e585ff19ec298641ea447a4448457aa`.
+- Final progress-log refresh is committed separately; verify the resulting commit and files before reporting.
 
 ---
 
