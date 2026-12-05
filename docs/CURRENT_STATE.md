@@ -1,7 +1,7 @@
 # SOMNIA — Current Project State
 
-**Last updated:** 2026-12-04  
-**State version:** 0.1.0  
+**Last updated:** 2026-12-05  
+**State version:** 0.2.0  
 **Current milestone:** M0 — Foundational proposal assembled  
 **Next milestone:** M1 — Formalization and prior-art assessment  
 **Repository:** https://github.com/grimr3896/SOMNIA
@@ -22,10 +22,11 @@ The central question is whether a coherent abstraction can support these operati
 - AI: no AI dependency in the core architecture or execution runtime.
 - Proposed core abstraction: Possibility Object (PO).
 - Proposed language: SOMNIA Possibility Language (SPL), not yet justified.
-- Technology candidates: Rust for runtime; Python for scientific experiments/integrations. Provisional, subject to evidence.
-- Demonstration domain: Living City (population, transport, housing, employment and education).
+- Technology candidates: Rust for runtime; Python for scientific experiments/integrations. Provisional.
+- Demonstration domain: Living City (population, transport, housing, employment and education). Provisional.
 - Build sequence: formalize object model and execution kernel before committing to a full language or studio.
 - GitHub is the project source of truth.
+- Master research/build sequence is recorded in docs/MASTER_PLAN.md. It is a proposed plan and may change in response to evidence.
 
 ## 3. Artifact status
 
@@ -36,6 +37,7 @@ The central question is whether a coherent abstraction can support these operati
 | PO specification | Draft 0.1; not formally validated |
 | Architecture direction | Proposed |
 | Bibliography | Seed list; metadata/relevance need verification |
+| Master research/build plan | Proposed sequence, added 2026-12-05 |
 | SPL grammar | Not specified |
 | Runtime | Not implemented |
 | Benchmarks/proofs | Not performed |
@@ -47,10 +49,11 @@ The central question is whether a coherent abstraction can support these operati
 - Selected research direction, AI-independence and open-core preference.
 - Formulated the central research question and initial hypotheses.
 - Identified adjacent areas: digital twins, FMI, DEVS, Modelica, agent-based modelling, counterfactual programming, event sourcing, provenance, formal methods, probabilistic programming and model composition.
-- Drafted a nine-part PO tuple: identity/version, domain, state, rules, constraints, uncertainty, provenance, history and execution configuration.
-- Proposed operations: create, execute, branch, compose, compare and export.
+- Drafted a nine-part PO tuple and candidate lifecycle operations.
 - Outlined an AI-independent modular architecture and initial experiments.
-- Created this GitHub repository as the documentation source of truth.
+- Created the GitHub repository as the documentation source of truth.
+- Added docs/MASTER_PLAN.md, which orders the research/documentation programme and the proposed engineering work from foundation through release.
+- Reconciled this handoff with the latest verified repository commit.
 
 No systematic literature review, implementation, benchmark, formal proof or novelty validation has been completed.
 
@@ -64,6 +67,7 @@ No systematic literature review, implementation, benchmark, formal proof or nove
 6. What reproducibility guarantees are realistic across platforms?
 7. Does SPL provide enough value to justify a new language?
 8. Which execution paradigms belong in the first prototype?
+9. Which parts of the proposed master plan should be narrowed, reordered or rejected after prior-art review?
 
 ## 6. Immediate next actions
 
@@ -74,11 +78,13 @@ No systematic literature review, implementation, benchmark, formal proof or nove
 5. Define minimal execution, branch, snapshot and replay semantics.
 6. Define a restricted composition contract and explicit failure cases.
 7. Turn proposed contributions into falsifiable experiments.
-8. Make a documented novelty/gap assessment before implementation.
+8. Make a documented novelty/gap and feasibility assessment before large-scale implementation.
 
-**Verified repository initialization:** all 13 expected files were fetched successfully after creation.  
-**Handoff commit:** `2a8281c2b4c0b6c3c159f9f56fd1ec39c01ec1d2` (verified; this state-file update follows it).
+## 7. Latest verified repository state
 
-## 7. Handoff rule
+- Master plan added in commit: `d3df1a41365da5715ea1d2425388c79ffc8fadb4`.
+- This CURRENT_STATE update is being committed after that master-plan addition. The session must fetch this file and inspect the latest commit to verify the resulting state before reporting completion.
+
+## 8. Handoff rule
 
 At every session start, read this file, DECISIONS.md and SESSION_PROTOCOL.md, then inspect relevant documents and the latest repository state. After every material decision, update the relevant document and this file. Never report an unverified commit as successful.
