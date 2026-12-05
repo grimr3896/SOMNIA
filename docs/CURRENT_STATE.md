@@ -76,7 +76,8 @@ No systematic literature review, implementation, benchmark, formal proof or nove
 7. Turn proposed contributions into falsifiable experiments.
 8. Make a documented novelty/gap assessment before implementation.
 
-**Initial documentation commit:** `ef5dcc6a2b89d9d10349800bed776f9582f78c5a` (repository files verified after creation; this handoff update will supersede that commit as HEAD).
+**Verified repository initialization:** all 13 expected files were fetched successfully after creation.  
+**Handoff commit:** `2a8281c2b4c0b6c3c159f9f56fd1ec39c01ec1d2` (verified; this state-file update follows it).
 
 ## 7. Handoff rule
 
