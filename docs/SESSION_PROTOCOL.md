@@ -1,11 +1,11 @@
 # SOMNIA Session Protocol
 
-This protocol implements the project continuity rule.
+This protocol implements the project continuity rule. GitHub is the source of truth.
 
 ## At the start of every session
 
 1. Read docs/CURRENT_STATE.md first.
-2. Read docs/DECISIONS.md and this file.
+2. Read docs/DECISIONS.md, docs/PROGRESS_LOG.md and this file.
 3. Inspect the repository's latest commit and working branch.
 4. Read the documents relevant to the task.
 5. Reconcile chat context against repository state; the repository wins when records conflict unless a newer explicit decision has not yet been committed.
@@ -25,7 +25,19 @@ Do not erase decision history. Supersede old decisions explicitly.
 
 ## At the end of every session
 
-Update CURRENT_STATE.md with:
+Append a dated entry to docs/PROGRESS_LOG.md recording:
+- Session objective.
+- Documents and sources read.
+- Research actually performed and evidence gathered.
+- Work completed.
+- Decisions made and rationale.
+- Experiments/tests and results.
+- Work not completed or claims not verified.
+- Open questions and risks.
+- Next concrete actions.
+- Verified GitHub commit SHA(s).
+
+Update docs/CURRENT_STATE.md with:
 - Work completed.
 - Decisions made.
 - Documents changed.
@@ -41,3 +53,4 @@ Update CURRENT_STATE.md with:
 - Preserve negative findings and failed experiments.
 - Record sources and access dates.
 - Do not make background-work promises. Work occurs during active sessions.
+- Mark items proposed, researching, specified, implemented, tested, verified, deferred or rejected. Code existing is not proof that an item is complete.
