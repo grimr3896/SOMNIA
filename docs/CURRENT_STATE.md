@@ -132,3 +132,7 @@ M1 is NOT closed. The final desk-based synthesis is complete for the work actual
 
 ### Latest verified repository commit
 e2b0aa4a2d295720eb3995f09eeeb04b89fa8510 — final M1 desk-based assessment.
+
+- Added docs/research/REMAINING-RESEARCH-ACCESS-GATES-001.md with exact academic database queries, screening procedure, primary-source audit list, standards audit, patent search plan, two-runtime experiment plan and M1 exit conditions.
+
+The latest completed research artifacts are the final desk-based assessment and the access-gate execution protocol. M1 remains open for the reasons stated above.
