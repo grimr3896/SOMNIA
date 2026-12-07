@@ -394,3 +394,6 @@ Added docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md. This is the final desk-
 - Candidate SRS: 149e78077bf1689624a8554255ff1ceabe75b5cf
 - Logical architecture: 870cfab68b05c1f56856b82fffb698bb6da53f98
 - Final M1 assessment: e2b0aa4a2d295720eb3995f09eeeb04b89fa8510
+
+- Added docs/research/REMAINING-RESEARCH-ACCESS-GATES-001.md to make every remaining access-dependent research task executable and auditable. It records database search blocks, screening rules, foundational DEVS sources, SSP/WRROC/FMI/HLA audit steps, patent search sources, multi-runtime test cases and M1 exit conditions.
+- Access-gates document commit: b0ee9e2b404838cc7e2f0815a97e1fc897f8861c.
