@@ -86,3 +86,20 @@ Evidence levels remain source-specific: full PDF/spec sections read do not imply
 | E-062 | Leo et al. (2024), “Recording provenance of workflow runs with RO-Crate,” PLOS ONE 19(9), e0309210 | Official WRROC citation and companion crate metadata; full paper not read in this pass | Publication and mapping companion identified; profile review is based on normative/current project pages. |
 | E-063 | Khan et al. (2019), “Sharing interoperable workflow provenance,” GigaScience 8(11), giz095 | CWLProv repository citation and bibliographic record | Publication identified; full paper not read in this pass. |
 
+
+
+## 2026-12-07 — RTI products, build compatibility, FMI/HLA and checkpoint interchange
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-064 | MAK RTI 5.0.1 specifications and capabilities | Official product/release page and capability page; HLA editions, compatibility claims and service scope | 5.0.1 lists HLA 1.3, IEEE 1516, HLA Evolved and HLA 4; vendor claims full service support, but public material reviewed does not give an explicit save/restore payload compatibility matrix. Do not claim tested checkpoint compatibility. |
+| E-065 | Portico IEEE 1516-2010 Java API status | Official Portico API support matrix and service-level table | Explicitly marks Request Federation Save/Restore and several save/restore RTI Ambassador methods unsupported, while some federate callbacks are supported. Direct negative evidence for this specific interface; not generalized to every build/binding. |
+| E-066 | OpenRTI | Public project README feature matrix | Federation Management Save/Restore explicitly marked unavailable. |
+| E-067 | NASA TrickHLA | Release notes v3.2.0–3.3.0 | v3.2.2 added generic checkpoint/restore hooks and refactored HLA save/restore services; framework-level evidence, not RTI state portability. |
+| E-068 | FMI 3.0.2 + FMI Co-Simulation | Official FMI 3.0.2 state API and co-simulation docs; INTO-CPS foundations paper | FMU state get/set/serialization; same FMU/same platform baseline; importer co-simulation algorithm is outside FMI. FMI state supports reject/repeat and local rollback, not whole distributed federation checkpointing. |
+| E-069 | DMTCP, CRIU and simulation restart documentation | Official DMTCP quick start/news, CRIU architecture/support docs, Cirrus checkpoint docs | Process-level and solver/application-level checkpoint formats are runtime-specific; DMTCP 4.0.0 introduced breaking checkpoint-image format; CRIU restore depends on kernel/resources/architecture. |
+| E-070 | RO-Crate 1.2 JSON-LD extension guidance | Official specification sections on external terms, @context and profile grouping | RO-Crate explicitly supports custom vocabulary terms and grouping them into profiles. WRROC can carry checkpoint/branch metadata without a new profile; a profile is needed only for standardized mandatory semantics/conformance. |
+| E-071 | Mosaik simulator API and scenario docs | Official 3.7.1 docs, including simulator API and scenario lifecycle | Scenario API states simulators cannot be reset to initial state through that method and run can only be called once; no generic checkpoint/restore contract established in reviewed pages. |
+| E-072 | OpenRTI / Portico / MAK product comparison | Official public feature matrices and product pages | Demonstrates divergence between HLA API edition support and end-to-end federation save/restore support. No hands-on product test. |
+
+Evidence levels remain source-specific. No RTI or co-simulation stack was installed or exercised; all product capability claims are limited to the public docs and exact interface/version examined.
