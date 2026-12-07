@@ -333,3 +333,64 @@ Added D-014: reuse WRROC/RO-Crate extension mechanisms and runtime-native checkp
 - Checkpoint format survey: ceade41d84d599428336eee0aad2daed58c217c8
 - WRROC metadata fit: 955184f97c0554c9fcb0a0d046c205fa8185ece8
 - Evidence, bibliography, decision, progress and final handoff commits to be recorded after verification.
+
+## 2026-12-07 — Digital twin, standards, experiment management and final M1 synthesis
+
+### Objective
+Continue SOMNIA research/documentation, examine remaining digital-twin and orchestration prior art, standards, experiment tracking and patents, and prepare a consolidated final M1 desk-based assessment.
+
+### Repository context
+At session start, re-read CURRENT_STATE, DECISIONS, PROGRESS_LOG, SESSION_PROTOCOL, MASTER_PLAN, ROADMAP, evidence register, bibliography, systematic search log, PO-002, novelty assessment and prior-art review. Live main branch head before this pass was 993cbab5a172a9c63a51c26f2544c16cbcdaebfd.
+
+### Research performed
+- Reviewed official SSP 2.0.1 current specification, especially scope, hierarchical system composition, FMU/Modelica components, parameterization, units, variants, traceability metadata, signatures, URI/content addressing and layered-standard extension mechanisms.
+- Reviewed Modelica 3.6 official specification overview and equation/event semantics.
+- Examined official SysML v2/KerML specification entry, AAS specifications and BaSyx repository/registry documentation, OpenUSD core specification and NVIDIA Omniverse documentation.
+- Examined Eclipse Ditto, AWS IoT TwinMaker, FIWARE/NGSI-LD discovery pages, mosaik, HELICS, OMSimulator and Ptolemy II documentation.
+- Examined digital-twin literature: Bors et al. 2024 survey DOI 10.1002/spe.3305; 2025 runtime composition review DOI 10.1016/j.jss.2025.112661; Reif et al. 2025 expert survey; NISTIR 8620.
+- Reviewed DVC experiment management/comparison and MLflow tracking documentation.
+- Screened public patent records and examined US20250068813A1 description and claims 1–18. The publication discloses coordinated save/restart of cycle-based and event-based simulators from a co-simulation snapshot/interval.
+- Identified PRISMA 2020 reporting resources and USPTO/WIPO patent search systems. No authenticated database export or exhaustive patent-family search was completed.
+
+### New documents
+- docs/research/DIGITAL-TWIN-AND-ORCHESTRATION-REVIEW-001.md
+- docs/research/SSP-SYSML-AAS-OPENUSD-REVIEW-001.md
+- docs/research/EXPERIMENT-REPRODUCIBILITY-REVIEW-001.md
+- docs/research/PATENT-PRIOR-ART-SCREEN-001.md
+- docs/specifications/SRS-001-CANDIDATE-CONFORMANCE-LAYER.md
+- docs/architecture/LOGICAL-ARCHITECTURE-001.md
+- docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md
+
+### Main findings
+1. SSP 2.0.1 is major prior art for tool-independent simulation-system packaging, hierarchical composition, FMUs/Modelica, parameterization, units, variants, metadata, signatures, traceability and layered extensions.
+2. The reviewed SSP core does not define a universal runtime checkpoint/restore contract, but any extension must be assessed within its existing layered-standard mechanism.
+3. Operational twin middleware (Ditto/TwinMaker/AAS) is distinct from simulation runtimes; mosaik/HELICS/OMSimulator/Ptolemy are existing orchestration/composition systems.
+4. DVC and MLflow establish general experiment tracking, lineage, parameters, metrics and artifacts; workflow provenance standards cover run metadata.
+5. US20250068813A1 directly discloses coordinated save/restart of diverse cycle-based/event-based simulators. Broad heterogeneous checkpoint coordination cannot be claimed as novel.
+6. The remaining potential contribution is a narrow standards-first conformance validator/adapter that tests checkpoint completeness, consistency, compatibility, restore outcomes and branch lineage across existing standards. This is unproven.
+7. No new computing category, general-purpose simulator, model language or universal checkpoint format is justified.
+
+### Decisions
+- Added D-015: reject broad heterogeneous checkpoint coordination as a standalone novelty claim.
+- Added D-016: standards-first conformance/adapter layer is a conditional research direction only; no implementation authorization.
+
+### Work not completed
+- No authenticated Scopus, Web of Science, ACM DL or IEEE Xplore searches or result exports.
+- No completed PRISMA flow, deduplication or two-reviewer screening.
+- No full foundational DEVS 1976/1984/1987 reading.
+- No exhaustive SSP layered-standard/schema audit or complete SysML/AAS/OpenUSD implementation audit.
+- No exhaustive patent family/CPC/IPC search or legal review.
+- No commercial runtime installation, code audit, two-runtime test, benchmark or formal proof.
+- No independent expert review.
+
+### Final assessment
+Added docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md. This is the final desk-based synthesis of work performed, not a completed systematic review or final academic novelty opinion. M1 remains open pending access-dependent searches, source audits and empirical evaluation.
+
+### Verified commits
+- Digital twin review: a207f0a4ac82591815d6bb3a87bd35e3fa92ceb1
+- SSP/systems standards review: f65cefa1c2d6f8878b4b79bca696a0018f8e734f
+- Experiment reproducibility review: d6a2bbb0e948511e0edc84ab664b3dad948bbcc2
+- Patent prior-art screen: c8687429f1b2b04a2ed252b4538eea2844da5e99
+- Candidate SRS: 149e78077bf1689624a8554255ff1ceabe75b5cf
+- Logical architecture: 870cfab68b05c1f56856b82fffb698bb6da53f98
+- Final M1 assessment: e2b0aa4a2d295720eb3995f09eeeb04b89fa8510
