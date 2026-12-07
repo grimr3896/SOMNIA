@@ -1,7 +1,7 @@
 # SOMNIA — Current Project State
 
 **Last updated:** 2026-12-07  
-**State version:** 0.5.0  
+**State version:** 0.6.0  
 **Milestone:** M1 — Formalization and prior-art assessment (substantive partial completion; gate remains open)
 
 ## Project direction
@@ -14,6 +14,7 @@ SOMNIA investigates whether a simulation-specific artifact and conformance layer
 - PO-002 and FORMAL-SEMANTICS-001 are proposals, not proven or implemented semantics.
 - Rust/Python unselected; Living City deferred; SPL deferred.
 - D-012: no-go on a new general-purpose modelling language/runtime/category; conditional go on a narrow artifact/interoperability/conformance prototype only after remaining prior-art audit.
+- D-013: HLA, distributed snapshot/rollback and WRROC/CWLProv are established prior art; only a narrower simulation-specific checkpoint conformance/lineage profile remains under investigation.
 - GitHub is source of truth.
 
 ## Research completed in the 2026-12-07 extended session
@@ -27,6 +28,9 @@ SOMNIA investigates whether a simulation-specific artifact and conformance layer
 - Benchmark/pre-registration protocol.
 - Structured search log and partial backward/forward citation tracing.
 - Provisional novelty/feasibility assessment.
+- HLA 1516.1-2025 federation save/restore, time management and rollback review.
+- Chandy–Lamport consistent distributed snapshots and rollback-recovery taxonomy review.
+- Profile-level comparison of WRROC 0.6 Process/Workflow/Provenance Run Crates and CWLProv BagIt/RO/PROV.
 - Expanded evidence register and bibliography.
 
 ## Main finding
@@ -65,8 +69,8 @@ Updated: research/EVIDENCE_REGISTER.md, research/bibliography.md, docs/DECISIONS
 6. Only then implement a minimal adapter spike.
 7. Run benchmark protocol against strong baselines.
 
-**Integrity:** M1 remains open. The current assessment is provisional; no benchmark result, proof, implementation or novelty validation is claimed.
+- docs/research/HLA-CHECKPOINT-ROLLBACK-REVIEW-001.md\n- docs/research/DISTRIBUTED-SNAPSHOT-ROLLBACK-REVIEW-001.md\n- docs/research/WRROC-CWLPROV-COMPARISON-001.md\n\nUpdated: research/EVIDENCE_REGISTER.md, research/bibliography.md, docs/DECISIONS.md, docs/PROGRESS_LOG.md.\n\n**Integrity:** M1 remains open. The current assessment is provisional; no benchmark result, proof, implementation or novelty validation is claimed.
 
 
 ## Latest verified repository commit
-`ae103fa6e9f0db653e22f89e2f01cf9d3171d6e5` — progress log refreshed with verified research-session commits.
+`bb0f0d186c633f8ac7291016223be911ec61d7be` — latest previously verified research handoff; current session commits are recorded in PROGRESS_LOG after verification.
