@@ -87,3 +87,17 @@ Decisions are preserved as history. Supersede rather than silently rewrite. Prop
 **Decision:** Do not create a new WRROC profile or a new provenance package at this stage. Represent experimental checkpoint and branch records using RO-Crate/WRROC entities, linked runtime-native payloads and a documented JSON-LD extension vocabulary. Consider a formal profile only if multiple independent implementations demonstrate that shared mandatory constraints and machine validation are needed.  
 **Rationale:** RO-Crate explicitly permits external/ad hoc vocabulary terms in JSON-LD contexts and grouping extensions into profiles. WRROC already captures process/workflow execution, inputs, outputs, agents, software and step provenance. Its current profiles do not define simulation checkpoint completeness, distributed-cut consistency, restore compatibility or branch semantics, but their extensibility can carry those records without replacing WRROC.  
 **Reconsider when:** A two-runtime prototype and independent implementers show that ad hoc terms and linked resources are insufficient for interoperable conformance validation.
+
+## D-015 — Reject broad heterogeneous checkpoint coordination as a standalone novelty claim
+**Status:** Provisional research conclusion  
+**Date:** 2026-12-07  
+**Decision:** Do not claim that coordinated save/restart across heterogeneous simulators is novel. Treat HLA federation save/restore, distributed snapshots/rollback, FMI/native state APIs, SSP layered simulation-system packaging and IBM publication US20250068813A1 as directly relevant prior art. Continue only a much narrower standards-first conformance hypothesis if empirical comparison demonstrates a missing, measurable capability.  
+**Rationale:** SSP 2.0.1 already covers much of the proposed system package/composition/variant/traceability layer. US20250068813A1 directly discloses coordinated save/restart of cycle-based and event-based simulators. Existing provenance and experiment tools cover run/branch metadata.  
+**Reconsider when:** A reproducible systematic review, claims-aware patent landscape and two-runtime prototype establish a distinct gap not already addressed by standards or implementations. This decision is not a legal opinion.
+
+## D-016 — Standards-first candidate architecture; no implementation authorization
+**Status:** Proposed research direction  
+**Date:** 2026-12-07  
+**Decision:** If SOMNIA continues, investigate a thin conformance/adapter/validator layer over SSP, FMI/HLA/native runtime APIs and RO-Crate/WRROC/PROV. Do not create a new simulator, general modeling language, universal checkpoint format, digital-twin platform or generic provenance format.  
+**Rationale:** Reuse established model packaging, execution, checkpoint and provenance standards. Limit any contribution to machine-checkable declarations and tests for completeness, consistency, compatibility, restore outcome and branch lineage.  
+**Reconsider when:** The standards-first baseline is tested against at least two runtime families and a distinct, measurable unmet requirement is shown.
