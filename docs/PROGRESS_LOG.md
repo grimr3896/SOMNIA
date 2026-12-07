@@ -516,3 +516,11 @@ No new research or architecture decision. D-012 through D-016 remain unchanged. 
 2. Build and run the checkpoint-lab container on a Docker-capable host with network access.
 3. Approve first-contact messages, then invite technical reviewers and patent counsel separately.
 4. Verify credentials/registration and conflicts; obtain written scope, terms and timeline before sharing non-public materials.
+
+
+### CI runner follow-up
+- Added `.github/workflows/checkpoint-lab.yml` to build and execute the checkpoint-lab Docker image on an ephemeral GitHub-hosted Ubuntu runner when the relevant paths change or workflow dispatch is invoked.
+- Queried repository workflow runs after the workflow commit; GitHub returned zero runs. The workflow is committed but no run has been observed. No image build, package installation or smoke-test result is claimed.
+- Updated the dependency execution kit to reflect the zero-run status.
+- Workflow commit: `6b43d0dca201f934f12bf9d06112eccfaa5666dd`.
+- Dependency-kit CI-status update: `fbbe135f0e83fed6575cf00fc2a560c48391da1a`.
