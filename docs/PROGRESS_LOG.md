@@ -467,3 +467,52 @@ No new implementation decision. The existing no-go on a new computing category/r
 
 - Added docs/research/INDEPENDENT-EXPERT-AND-LEGAL-REVIEW-PROTOCOL-001.md. This defines the independent technical review and qualified patent counsel work orders. No external reviewer or counsel has yet been engaged.
 - Expert/legal review protocol commit: 7274a348e5fd488f9a34063f5de70edc7cc54650.
+
+
+## 2026-12-07 — Practical dependency execution kit prepared
+
+### Objective
+Act on the three remaining practical dependencies: authenticated academic database exports, a two-runtime checkpoint experiment environment, and independent technical/legal review.
+
+### Repository context
+Read `docs/CURRENT_STATE.md`, `docs/DECISIONS.md`, `docs/PROGRESS_LOG.md`, `docs/SESSION_PROTOCOL.md` and the existing `DATABASE-SEARCH-EXECUTION-LOG-002.md`. Verified repository HEAD before writing.
+
+### Research and preparation performed
+- Confirmed official Scopus export guidance and export fields; checked Web of Science export formats, IEEE Xplore CSV/RIS/BibTeX export steps and ACM Digital Library citation export steps.
+- Reviewed Mesa's official documentation on model pickling, including the warning about lambda functions in reporter configuration.
+- Reviewed SerializableSimpy's published paper and project documentation describing pickle-based full environment checkpoint/restore; confirmed current PyPI version 0.0.3.
+- Checked current Mesa PyPI release and selected stable Mesa 3.5.4 for a pinned first experiment environment.
+- Verified official university profiles and public contact information for Gabriel Wainer (Carleton), Hessam Sarjoughian (ASU) and Hans Vangheluwe (Antwerp).
+- Checked ARIPO's public IP-agent directory and Nairobi IP firm materials to identify counsel leads for later registration, standing and conflict checks.
+
+### Work completed
+- Added `docs/research/DEPENDENCY-EXECUTION-KIT-001.md` with database-by-database export instructions, naming conventions, metadata requirements, post-export processing, two-runtime experiment design, expert shortlist and claims-aware legal scope.
+- Added `experiments/checkpoint-lab/Dockerfile`, pinned `requirements.txt`, `checkpoint_smoke.py` and README. The test harness compares uninterrupted and checkpoint-restored continuation for Mesa and SerializableSimpy separately.
+- Updated CURRENT_STATE with the three dependency statuses, limitations and next actions.
+
+### Important limitations
+- No institutional credentials or authenticated database sessions were available; no searches or exports were executed.
+- No Docker/Podman executable exists on this host. Earlier package-index access failed due network/DNS restrictions. The Docker image was not built, dependencies were not installed and smoke tests were not run.
+- The test harness is a first proposed test, not a verified working experiment. API adaptation may be required after a real build.
+- No reviewer/counsel invitation was sent. No one has accepted an engagement; no independent review or legal opinion exists.
+- No remote machine, cloud compute or institutional database access has been provisioned.
+- The candidate reviewer and law-firm names are public leads only; current availability, conflicts, qualifications for the specific engagement, fee and willingness are unverified.
+- Python pickle is executable deserialization; test payloads must remain trusted and local.
+- Runtime-specific checkpoint success, if later achieved, will not establish cross-runtime portability.
+
+### Decisions
+No new research or architecture decision. D-012 through D-016 remain unchanged. The environment harness is experimental preparation only and does not authorize product implementation. M1 remains open.
+
+### Verified commits
+- Dependency execution kit: `7e8ac7a7c32ec7154b5f188ded86d9db527e56b5`
+- Experiment requirements: `a5127ac6ad09e66fef60a01ec8ae426c1901deaa`
+- Experiment Dockerfile: `aaab13b6144fec44ea45cfb5503d4c69e1f1c8cf`
+- Experiment smoke tests: `eeaf03f51f9cbab5768fe11b53cda643a529aa10`
+- Experiment README: `1e066d67e0316eb0cb6744efe33553fa32c7f0df`
+- CURRENT_STATE update: `e1348c0680224570f0cf3c74cfed6f30efee48e0`
+
+### Next actions
+1. User/institution supplies Q1–Q6 exports and SEARCH-METADATA.md; no passwords.
+2. Build and run the checkpoint-lab container on a Docker-capable host with network access.
+3. Approve first-contact messages, then invite technical reviewers and patent counsel separately.
+4. Verify credentials/registration and conflicts; obtain written scope, terms and timeline before sharing non-public materials.
