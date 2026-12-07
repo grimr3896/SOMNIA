@@ -212,3 +212,20 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 - Updated `DEPENDENCY-EXECUTION-KIT-001.md` to state this accurately. The CI workflow is configured but is not evidence of a built image or passing experiment.
 
 - Latest verified progress-log commit before this state refresh: `86cbec670ca2a64775caee5fd0bd33bc8b51e2d0`.
+
+
+## Research execution update — 2026-12-07 (Update 003)
+
+- Added `docs/research/RESEARCH-EXECUTION-UPDATE-003.md`, a consolidated status report against all seven outstanding M1 requirements.
+- Requirement 5 has moved from preparation to an initial observed experiment: GitHub Actions run `47944346680` completed successfully on Ubuntu 26.04.1 / Python 3.13.18. Mesa 3.5.4 and SerializableSimpy 0.0.3 each passed a separate runtime-specific checkpoint/restore continuation comparison against an uninterrupted baseline.
+- Mesa test: 7-step checkpoint plus 13-step continuation matched the 20-step baseline in final counter and model-owned PRNG state.
+- SerializableSimpy test: checkpoint at simulation time 7 and restore/continuation to time 20 matched the uninterrupted tick trace.
+- These are single-run functional smoke tests using each runtime's own pickle serialization. They do not establish cross-runtime checkpoint exchange, cross-version/platform portability, distributed consistent cuts or scientific reproducibility.
+- The successful run is not a benchmark. No comparative performance results or repeated-trial statistics exist.
+- Extended public patent claim/family screen and normative source verification; see Update 003 for details and exact limitations.
+- Authenticated Scopus/WoS/IEEE Xplore/ACM DL searches remain unexecuted because the connected browser context was unavailable and no exports were provided.
+- Foundational DEVS reading remains partial. A full PDF copy of the 2000 second edition was located, but the accessible extraction exposed contents rather than chapter text; it is not counted as read.
+- No patent counsel or independent simulation researcher was engaged. No legal opinion or independent review exists.
+- No SOMNIA product, runtime, language, adapter or implementation was built. M1 remains open.
+
+**Latest verified repository commit at time of this update:** `3e57cde66a718e0bd554a593e88be47bb8025d90` (execution update report). Subsequent state/log commits must be verified live.
