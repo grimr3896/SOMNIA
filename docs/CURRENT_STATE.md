@@ -74,3 +74,32 @@ Updated: research/EVIDENCE_REGISTER.md, research/bibliography.md, docs/DECISIONS
 
 ## Latest verified repository commit
 `bb0f0d186c633f8ac7291016223be911ec61d7be` — latest previously verified research handoff; current session commits are recorded in PROGRESS_LOG after verification.
+
+
+## Research completed in the 2026-12-07 RTI/checkpoint interoperability pass
+- Public RTI product audit: MAK RTI 5.0.1, Portico IEEE 1516-2010 Java interface, OpenRTI and NASA TrickHLA; Pitch pRTI and CERTI remain unverified.
+- Federate build compatibility analysis across federate type, executable, state schema, FOM, RTI, platform, dependencies and scientific semantics.
+- FMI 3.0.2/HLA save integration analysis, including importer/master state, solver, scheduler, clock/event, RNG and external I/O ownership.
+- Distributed co-simulation rollback boundary review using FMI co-simulation documentation, INTO-CPS rollback monitor and Mosaik lifecycle documentation.
+- Representative checkpoint format survey: HLA federation saves, FMI state bytes, AnyLogic/Simulink/OpenFOAM/Cirrus restart, TrickHLA, DMTCP and CRIU.
+- WRROC fit analysis: RO-Crate/WRROC can carry checkpoint and branch metadata via linked files and custom JSON-LD terms; a new profile is not needed just to store metadata.
+- Added five research documents: RTI-PRODUCT-CHECKPOINT-COMPATIBILITY-001, HLA-FEDERATE-BUILD-COMPATIBILITY-001, FMI-HLA-COSIM-CHECKPOINT-INTEROPERABILITY-001, SIMULATION-CHECKPOINT-FORMATS-AND-INTERCHANGE-001 and WRROC-CHECKPOINT-BRANCH-METADATA-FIT-001.
+- Added evidence E-064 through E-072 and bibliography sources 69–88.
+- Added D-014: reuse WRROC/RO-Crate extension mechanisms; defer a new profile until independent implementations show a need.
+
+## Updated assessment
+There is no universal simulation checkpoint interchange format in the representative sources reviewed. Actual HLA RTI capability varies: API edition support does not establish save/restore support. FMI local state and HLA federation save are composable in principle, but the HLA federate must checkpoint importer/master and all application-owned scheduling/communication state. WRROC can carry the resulting payloads and lineage metadata; its extension system is adequate for a prototype. A new profile is not yet justified.
+
+## Remaining work and limitations
+- Obtain MAK RTI 5.0.1 and Pitch pRTI manuals/support matrices; verify CERTI and Portico C++ save/restore source/API.
+- No commercial RTI or HLA/FMI co-simulation stack installed or tested.
+- No cross-build/cross-platform restore tests; no new vocabulary/context or SHACL shapes.
+- No authenticated Scopus/Web of Science/ACM DL/IEEE Xplore exports, complete PRISMA workflow, patent search, benchmark, proof or final novelty verdict.
+- M1 remains open; no implementation go decision yet.
+
+## Next concrete actions
+1. Acquire vendor manuals and build an RTI save/restore compatibility test matrix.
+2. Prototype HLA federate + FMI 3 FMU with complete master/scheduler checkpoint.
+3. Package payloads in WRROC/RO-Crate with extension terms and separately validate restore.
+4. Reassess whether common fields are stable enough for a formal profile after two runtime adapters.
+5. Continue foundational DEVS reading and database search work.
