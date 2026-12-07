@@ -71,3 +71,11 @@ Decisions are preserved as history. Supersede rather than silently rewrite. Prop
 **Decision:** No-go on claiming a new computing category, creating a general-purpose modelling language, or building a new general-purpose simulation runtime on current evidence. Conditional go only for a narrow simulation experiment interoperability/conformance prototype after remaining prior-art gaps (especially HLA/distributed checkpointing and WRROC/CWLProv) are audited.  
 **Rationale:** DEVS, FMI, Modelica, Ptolemy II, AnyLogic, Simulink, RO-Crate/WRROC/CWLProv, PROV, Git/IPFS/Nix/Bazel and OMEGAC/SCMs already cover most of the proposed feature set.  
 **Reconsider when:** A full systematic review and strong-baseline prototype demonstrate a measurable uncovered problem.  
+
+
+## D-013 — Narrow the checkpoint/provenance gap after HLA and WRROC/CWLProv review
+**Status:** Provisional research conclusion  
+**Date:** 2026-12-07  
+**Decision:** Treat HLA federation save/restore, distributed consistent snapshots, Time Warp rollback and workflow provenance as established prior art. Do not claim novelty for these capabilities. Continue only the narrower hypothesis of a simulation-specific, runtime-neutral conformance profile for checkpoint completeness, consistency, compatibility and experiment-branch lineage, reusing HLA/FMI mechanisms and WRROC/PROV packaging.  
+**Rationale:** IEEE 1516.1-2025 specifies federation save/restore and preservation of undelivered RTI messages; Chandy–Lamport specifies consistent distributed snapshots; Time Warp specifies optimistic rollback; WRROC/CWLProv cover workflow-run packaging and provenance. Their reviewed specifications do not prescribe a common simulation-state schema or portable cross-runtime checkpoint interchange, but this absence is not proof of novelty.  
+**Reconsider when:** Actual RTI products, FMI/co-simulation checkpoint behavior, other simulation checkpoint formats and digital-twin orchestration profiles have been audited; a two-runtime prototype demonstrates a concrete unmet requirement.
