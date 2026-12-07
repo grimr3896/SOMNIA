@@ -261,3 +261,75 @@ At session start, read CURRENT_STATE.md, DECISIONS.md, PROGRESS_LOG.md and SESSI
 - Distributed snapshot review: 5ecb02d31c68024bb59c7e82fad7d92fb7c9bf99
 - WRROC/CWLProv comparison: f4a59a18a842399e6f4bbee88152226d0b60ef60
 - Remaining repository updates and final handoff commits to be verified after this entry is committed.
+
+
+## 2026-12-07 — RTI product audit, federate-build compatibility and checkpoint interchange
+
+### Objective
+Continue from the verified HLA/WRROC research and examine actual RTI product save/restore support, federate build compatibility, FMI/HLA checkpoint integration, co-simulation rollback, checkpoint formats and WRROC extension sufficiency.
+
+### Repository context read
+At session start, re-read:
+- docs/CURRENT_STATE.md
+- docs/DECISIONS.md
+- docs/PROGRESS_LOG.md
+- docs/SESSION_PROTOCOL.md
+Then read the existing HLA checkpoint review, WRROC/CWLProv comparison, FMI 3.0.2 state review, distributed snapshot review, evidence register and bibliography. The repository head was inspected; current head before this work was a33dda1e5b79330969b06525be5ee13afb9d0c8d. The repository state records D-013 and keeps M1 open.
+
+### Research performed
+- MAK RTI: official MAK RTI specifications page and capability page, including current product/release listing, HLA edition support, API/wire interoperability claims, full-service statement and platform scope.
+- Portico: official interface-specific API status pages; inspected IEEE 1516-2010 Java RTI Ambassador save/restore methods and Federate Ambassador callbacks.
+- OpenRTI: project README feature matrix, including explicit Save/Restore unavailable status.
+- TrickHLA: NASA release history, including checkpoint hooks in v3.2.2 and HLA 4 support in v3.2.0.
+- Pitch pRTI and CERTI: searched public sources; no sufficiently authoritative version-specific save/restore matrix was verified. Both remain open rather than inferred.
+- HLA build compatibility: analyzed federate-type count and replacement semantics against binary, schema, FOM, runtime, platform, external-resource and scientific-semantic compatibility layers.
+- FMI/HLA: rechecked official FMI 3.0.2 state API/capability guarantees and FMI co-simulation algorithm boundary; reviewed FMI implementers' guide and INTO-CPS rollback monitor using FMU state.
+- Distributed co-simulation: reviewed Mosaik 3.7.1 simulator/scenario API lifecycle; no generic reset/checkpoint contract identified in the reviewed API pages.
+- Checkpoint formats: examined DMTCP checkpoint/restart workflow and 4.0.0 breaking image-format release note, CRIU process-tree checkpoint architecture and platform/kernel constraints, and Cirrus solver restart documentation.
+- WRROC fit: inspected RO-Crate JSON-LD extension, ad hoc vocabulary and profile grouping provisions. Confirmed a custom vocabulary can be included in @context and a profile can be declared with conformsTo.
+
+### New documentation added
+1. docs/research/RTI-PRODUCT-CHECKPOINT-COMPATIBILITY-001.md
+2. docs/research/HLA-FEDERATE-BUILD-COMPATIBILITY-001.md
+3. docs/research/FMI-HLA-COSIM-CHECKPOINT-INTEROPERABILITY-001.md
+4. docs/research/SIMULATION-CHECKPOINT-FORMATS-AND-INTERCHANGE-001.md
+5. docs/research/WRROC-CHECKPOINT-BRANCH-METADATA-FIT-001.md
+
+### Findings
+1. RTI HLA edition/API support does not prove end-to-end save/restore support. Portico's reviewed IEEE 1516-2010 Java interface explicitly marks key request/save/restore RTI Ambassador methods unsupported; OpenRTI marks Save/Restore unavailable. MAK 5.0.1 lists HLA 1.3/1516/Evolved/HLA 4 and claims full service support, but public pages reviewed do not provide a save/restore payload compatibility matrix. Pitch pRTI and CERTI remain unverified.
+2. NASA TrickHLA v3.2.2 provides application checkpoint hooks integrated with HLA save/restore services. This is concrete integration prior art, not a universal cross-RTI checkpoint interchange format.
+3. HLA federate-type matching is a roster/type compatibility assertion, not a guarantee that arbitrary new executable builds, schemas, FOM versions or platforms can restore old payloads. A robust restore contract needs binary/runtime identity, state schema version, FOM digests, dependency/platform identity and tested compatibility evidence.
+4. FMI 3.0.2 captures FMU-owned state, but the co-simulation algorithm is outside FMI. HLA's federate save callback is a natural integration point; the federate must additionally capture importer/master state, scheduler, buffers, time mapping, solver-owned state, clocks/events, RNG and external inputs.
+5. FMI get/set state supports local reject/repeat and rollback for suitable FMUs; it does not provide a global distributed rollback protocol.
+6. No single general simulation checkpoint interchange format was identified in this representative survey. HLA federation saves, FMI state bytes, simulator-native restart files, DMTCP images and CRIU images address different layers and have different compatibility envelopes.
+7. DMTCP 4.0.0 introduced a breaking checkpoint-image format; CRIU restore depends on kernel features, architecture and process resources. Process checkpointing is not the same as scientific-model state interchange.
+8. WRROC can already carry checkpoint files and branch metadata through linked resources and custom JSON-LD vocabulary. RO-Crate explicitly supports extension terms and profile grouping. A new WRROC profile is not necessary just to carry fields; it may become useful only for shared mandatory semantics and validation across independent implementations.
+
+### Decision
+Added D-014: reuse WRROC/RO-Crate extension mechanisms and runtime-native checkpoint payloads; defer a new profile until independent implementations demonstrate the need.
+
+### Work not completed
+- No licensed MAK RTI 5.0.1 reference manual reviewed; no product tests.
+- Pitch pRTI and CERTI save/restore behavior remains unknown.
+- Portico negative evidence is for its reviewed IEEE 1516-2010 Java API page; no blanket claim about every language binding/build.
+- No source-level audit of CERTI, Portico C++ or pRTI.
+- No HLA+FMI integration prototype or two-runtime restore test.
+- No cross-platform or cross-version checkpoint interchange experiment.
+- No formal vocabulary, JSON-LD context, SHACL shapes or WRROC extension published.
+- No authenticated academic database exports, full PRISMA review, benchmark, formal proof or final novelty verdict.
+
+### Updated next actions
+1. Obtain MAK 5.0.1 and Pitch pRTI manuals/support matrices; audit CERTI source/API.
+2. Run an RTI save/restore conformance matrix across exact product versions and builds.
+3. Implement a minimal HLA federate that checkpoints an FMI 3 FMU plus master/scheduler state; test successful restore and deliberate incompatibility.
+4. Compare native checkpoint payloads under a WRROC 0.6 crate with a small custom JSON-LD vocabulary; validate provenance separately from restore success.
+5. Only draft a formal SOMNIA checkpoint profile if two independent runtime adapters expose stable common requirements.
+6. Continue primary DEVS source review and institutional database searches.
+
+### Verified commits for this session
+- RTI product audit: e5cb8f1301c25b66de97770c15bb777d7724cfa4
+- Federate build compatibility: e49b6a72dc268f246be5c6055d6f2a551e9a6fe2
+- FMI/HLA interoperability: 5628ea5f565aa4e3445284fae8200e27c056d093
+- Checkpoint format survey: ceade41d84d599428336eee0aad2daed58c217c8
+- WRROC metadata fit: 955184f97c0554c9fcb0a0d046c205fa8185ece8
+- Evidence, bibliography, decision, progress and final handoff commits to be recorded after verification.
