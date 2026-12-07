@@ -47,3 +47,35 @@
 ## Citation integrity
 
 See research/EVIDENCE_REGISTER.md. Several sources above have only had their official abstract/landing page inspected; these must not be described as fully reviewed papers. Verify exact metadata, editions, access date and relevant clauses before formal academic submission.
+
+
+## Additional sources added in the 2026-12-07 extended review
+
+27. Zeigler, B. P. (1976). *Theory of Modelling and Simulation*. Wiley. Book record: https://books.google.com/books?printsec=frontcover&vid=ISBN0471981524
+28. Zeigler, B. P. (1984). “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames.” *International Journal of General Systems*, 10(1), 57–84. DOI: https://doi.org/10.1080/03081078408934871
+29. Vangheluwe, H. “The Discrete Event System Specification (DEVS) Formalism.” Full text: https://www.cs.mcgill.ca/~hv/articles/DiscreteEvent/DEVS/devs.pdf
+30. Goldstein, R., Wainer, G. A. and Khan, A. (2013). “The DEVS Formalism.” https://cell-devs.sce.carleton.ca/publications/2013/GWK13/DEVSintro.pdf
+31. Chow, A. C.-H. (1996). “Parallel DEVS: A parallel, hierarchical, modular modeling formalism.” https://www.bgc-jena.mpg.de/~twutz/devsbridge/pub/chow96_parallelDEVS.pdf
+32. Zeigler, B. P., Kewley, R. and Wainer, G. (2025). “DEVS Closure Under Coupling, Universality, and Uniqueness.” *Computers*, 14(12), 514. DOI: https://doi.org/10.3390/computers14120514
+33. Leo, S. et al. (2024). “Recording provenance of workflow runs with RO-Crate.” *PLOS ONE*, 19(9), e0309210. DOI: https://doi.org/10.1371/journal.pone.0309210
+34. Crusoe, M. R. et al. (2022). “Methods Included: Standardizing Computational Reuse and Portability with the Common Workflow Language.” *Communications of the ACM*, 65(6), 54–63. DOI: https://doi.org/10.1145/3486897
+35. “Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv.” PubMed record: https://pubmed.ncbi.nlm.nih.gov/31675414/
+36. Tavares, Z. et al. (2021). “A Language for Counterfactual Generative Models.” ICML, PMLR 139:10173–10182. Full paper: https://proceedings.mlr.press/v139/tavares21a/tavares21a.pdf
+37. Cusumano-Towner, M. F. et al. (2019). “Gen: a general-purpose probabilistic programming system with programmable inference.” PLDI. DOI: https://doi.org/10.1145/3314221.3314642
+38. Carpenter, B. et al. (2017). “Stan: A Probabilistic Programming Language.” *Journal of Statistical Software*, 76(1). https://www.jstatsoft.org/article/view/v076i01
+39. Pearl, J. “An Introduction to Causal Inference.” https://pmc.ncbi.nlm.nih.gov/articles/PMC2836213/
+40. Tripakis, S. et al. (2013). “A modular formal semantics for Ptolemy.” *Mathematical Structures in Computer Science*. https://doi.org/10.1017/S096012951200005X
+41. Ptolemy II project and semantics bibliography: https://ptolemy.berkeley.edu/ptolemyII/index.htm and https://ptolemy.berkeley.edu/publications/semantics.html
+42. IPFS Merkle DAG and CIDs: https://docs.ipfs.tech/concepts/merkle-dag/ and https://docs.ipfs.tech/concepts/content-addressing/
+43. Nix manual, derivations/building: https://nix.dev/manual/nix/2.36/store/derivation and https://nix.dev/manual/nix/2.36/store/building
+44. Bazel hermeticity and remote cache: https://docs.bazel.build/versions/main/hermeticity.html and https://bazel.build/remote/caching
+45. Reproducible Builds documentation: https://reproducible-builds.org/docs/
+46. SOURCE_DATE_EPOCH specification: https://reproducible-builds.org/specs/source-date-epoch/
+47. AnyLogic snapshot documentation: https://anylogic.help/anylogic/running/snapshots.html
+48. Repast Simphony Reference Manual: https://repast.github.io/docs/RepastReference/RepastReference.html
+49. SimPy environments and monitoring: https://simpy.readthedocs.io/en/stable/topical_guides/environments.html and https://simpy.readthedocs.io/en/stable/topical_guides/monitoring.html
+50. MathWorks. “Save State Information” (R2026b): https://www.mathworks.com/help/simulink/ug/save-state-information.html
+51. OpenModelica User Guide: https://openmodelica.org/doc/OpenModelicaUsersGuide/OpenModelicaUsersGuide-latest.pdf
+52. Common Workflow Language specification: https://www.commonwl.org/specification/
+53. Workflow Run RO-Crate: https://www.researchobject.org/workflow-run-crate/
+54. RO-Crate specification 1.2 and 1.3: https://www.researchobject.org/ro-crate/specification/1.2/introduction.html and https://www.researchobject.org/ro-crate/specification/1.3/
