@@ -117,3 +117,81 @@ The complete research session record was committed and verified immediately befo
 - Progress log and research session record: `f97d08c01c42a473d1168ab8b0e4811b7a563208`.
 
 The CURRENT_STATE refresh is the final handoff commit for this session. Verify the latest repository head at the next session start.
+
+# SOMNIA — Current Project State
+
+**Last updated:** 2026-12-07  
+**State version:** 0.5.0  
+**Current milestone:** M1 — Formalization and prior-art assessment (substantive partial completion; formal gate remains open)  
+**Next milestone:** M1 completion — institutional systematic review, HLA/global checkpoint audit and requirements gap decision  
+**Repository:** https://github.com/grimr3896/SOMNIA
+
+## 1. Project definition
+SOMNIA investigates whether a simulation-specific artifact and conformance layer can improve reproducibility, coordinated snapshot/branch lineage and provenance across heterogeneous simulation runtimes. “Possibility Computing” is provisional branding, not a validated new category.
+
+## 2. Decisions and constraints
+- Academic research direction; AI-independent core.
+- Open-core direction, license/governance unresolved.
+- No broad novelty or new-category claim (D-009).
+- PO-002 split artifact/execution records remains a proposal.
+- Rust/Python unselected; Living City is a later demonstrator only.
+- SPL deferred pending measurable advantage.
+- D-012 recommends no-go on a new general-purpose simulator/language/category; conditional go on a narrow artifact/interoperability/conformance prototype after remaining review.
+- GitHub is source of truth.
+
+## 3. Research completed in this session
+Added:
+- DEVS foundational review (accessible full-text exposition; primary monograph/seminal articles still pending).
+- FMI 3.0.2 state/compatibility review, including capability flags and same-FMU/same-platform restore boundary.
+- OMEGAC full paper review and causal/probabilistic system comparison.
+- RO-Crate, WRROC, CWL and CWLProv review.
+- Content-addressing, Merkle DAG, Git, IPFS, Nix, Bazel and reproducible-build review.
+- Platform comparison: AnyLogic, Repast Simphony, SimPy, Simulink, OpenModelica and Ptolemy II.
+- Candidate mathematical semantics for artifacts, runs, snapshots, branches, replay, provenance and composition.
+- Benchmark/pre-registration protocol.
+- Structured search log and partial backward/forward citation tracing.
+- Provisional novelty/feasibility assessment.
+- Expanded bibliography and evidence register.
+
+## 4. Current conclusion
+Broad features are already covered by strong prior art. The only plausible remaining research direction is a narrow simulation-specific artifact/conformance profile for coordinated global snapshots and branch lineage across heterogeneous runtime participants, including scheduler cuts, component checkpoint capabilities, external inputs, RNG policy, interventions and PROV/RO-Crate export. This is unproven and must be tested against HLA/distributed checkpointing and workflow provenance.
+
+## 5. New documents
+- docs/research/DEVS-FULL-REVIEW-001.md
+- docs/research/FMI-3.0.2-STATE-COMPATIBILITY-REVIEW.md
+- docs/research/CAUSAL-PROBABILISTIC-SYSTEMS-REVIEW.md
+- docs/research/WORKFLOW-PROVENANCE-REVIEW.md
+- docs/research/CONTENT-ADDRESSING-REPRODUCIBLE-BUILDS-REVIEW.md
+- docs/research/SIMULATION-PLATFORM-COMPARISON-001.md
+- docs/specifications/FORMAL-SEMANTICS-001.md
+- docs/research/BENCHMARK-PROTOCOL-001.md
+- docs/research/SYSTEMATIC-SEARCH-LOG-001.md
+- docs/research/NOVELTY-FEASIBILITY-ASSESSMENT-001.md
+
+Updated:
+- research/EVIDENCE_REGISTER.md
+- research/bibliography.md
+- docs/DECISIONS.md
+- docs/PROGRESS_LOG.md
+
+## 6. Work not completed
+- No authenticated Scopus, Web of Science, ACM DL or IEEE Xplore search export; search is structured but not a completed systematic/PRISMA review.
+- No complete backward/forward citation graph.
+- Full 1976 DEVS book, 1984/1987 seminal articles and Chow 1996 full paper review still incomplete.
+- HLA distributed checkpoint/rollback and federation state synchronization not fully audited.
+- WRROC/CWLProv normative profile clauses not fully audited.
+- Repast/SimPy/Ptolemy checkpoint details not code-audited.
+- No patent search, hands-on experiments, benchmark measurements, formal proofs, implementation or independent peer review.
+- No final novelty verdict suitable for academic publication.
+
+## 7. Immediate next actions
+1. Obtain full DEVS primary sources and finish citation chaining.
+2. Audit HLA save/restore, federation synchronization, rollback and distributed checkpoint literature.
+3. Inspect WRROC/CWLProv profiles in full and compare with simulation-specific snapshot metadata.
+4. Acquire database access and execute documented systematic searches with exports and screening.
+5. Refine the candidate problem statement and requirements based on these findings.
+6. Implement a minimal adapter spike only after a written gap statement.
+7. Run benchmark protocol against strong baselines; do not report results before measurements.
+
+## 8. Evidence gate
+M1 remains open. The current assessment is a provisional research judgment, not proof of novelty or feasibility. The benchmark protocol is specified but no measurements have been taken. No source code/runtime has been implemented.
