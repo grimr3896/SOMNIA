@@ -111,6 +111,9 @@ Current candidate gap (unproven): a portable simulation experiment-artifact and 
 7. Define a benchmark protocol and minimum two-runtime demonstration.
 8. Make a formal narrow/go/no-go decision before implementation.
 
-## 9. Latest session commits
+## 9. Latest verified handoff commit
 
-The latest changes were committed as separate GitHub commits while adding new research artifacts. The final handoff refresh and verification commit must be recorded here after the update is confirmed.
+The complete research session record was committed and verified immediately before this handoff refresh:
+- Progress log and research session record: `f97d08c01c42a473d1168ab8b0e4811b7a563208`.
+
+The CURRENT_STATE refresh is the final handoff commit for this session. Verify the latest repository head at the next session start.
