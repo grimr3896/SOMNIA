@@ -166,3 +166,5 @@ The latest completed research artifacts are the final desk-based assessment and 
 5. Qualified patent counsel and independent technical reviewers.
 
 M1 remains open. Do not claim the requested tasks are complete until their evidence and deliverables are recorded.
+
+- Added docs/research/INDEPENDENT-EXPERT-AND-LEGAL-REVIEW-PROTOCOL-001.md defining reviewer qualifications, review questions, conflicts, written evidence and patent-counsel scope. No external review has been obtained.
