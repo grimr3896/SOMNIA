@@ -204,3 +204,9 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 - Experiment Dockerfile: `aaab13b6144fec44ea45cfb5503d4c69e1f1c8cf`
 - Experiment smoke tests: `eeaf03f51f9cbab5768fe11b53cda643a529aa10`
 - Experiment README: `1e066d67e0316eb0cb6744efe33553fa32c7f0df`
+
+
+### CI runner update
+- Added `.github/workflows/checkpoint-lab.yml` to build and run the checkpoint lab on an ephemeral GitHub-hosted Ubuntu runner.
+- Checked GitHub Actions run records after commit `6b43d0dca201f934f12bf9d06112eccfaa5666dd`; the repository currently reports zero workflow runs. No hosted execution is verified yet.
+- Updated `DEPENDENCY-EXECUTION-KIT-001.md` to state this accurately. The CI workflow is configured but is not evidence of a built image or passing experiment.
