@@ -1,0 +1,48 @@
+name: Checkpoint lab smoke tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "experiments/checkpoint-lab/**"
+      - ".github/workflows/checkpoint-lab.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checkpoint-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out SOMNIA
+        uses: actions/checkout@v4
+
+      - name: Record runner and Docker versions
+        run: |
+          uname -a
+          docker version
+          docker info --format '{{.Architecture}} {{.OperatingSystem}}'
+
+      - name: Build pinned experiment image
+        run: |
+          docker build --pull \
+            --tag somnia-checkpoint-lab:${{ github.sha }} \
+            experiments/checkpoint-lab
+
+      - name: Record Python and package versions
+        run: |
+          docker run --rm somnia-checkpoint-lab:${{ github.sha }} \
+            python -c "import sys, mesa, importlib.metadata as m; print(sys.version); print('mesa', m.version('mesa')); print('serializable-simpy', m.version('serializable-simpy'))"
+
+      - name: Run runtime-specific checkpoint/restore tests
+        run: |
+          docker run --rm somnia-checkpoint-lab:${{ github.sha }}
+
+      - name: Preserve dependency lock evidence
+        if: always()
+        run: |
+          docker run --rm somnia-checkpoint-lab:${{ github.sha }} \
+            python -m pip freeze > checkpoint-lab-pip-freeze.txt
+          cat checkpoint-lab-pip-freeze.txt
