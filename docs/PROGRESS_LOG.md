@@ -204,3 +204,60 @@ No authenticated academic database export or complete PRISMA workflow; no full p
 - Consolidated README: e5130f1db4a723e93477fa91cba54bc84d78c3d7
 
 All listed files were fetched after writing and verified to contain content. Latest commit verified at this point: e5130f1db4a723e93477fa91cba54bc84d78c3d7.
+
+
+## 2026-12-07 — HLA checkpointing, distributed snapshots and WRROC/CWLProv audit
+
+### Objective
+Investigate HLA federation checkpointing and rollback, distributed consistent snapshots and complete profile-level differences between WRROC and CWLProv, then record implications for the SOMNIA research gate.
+
+### Repository context
+At session start, read CURRENT_STATE.md, DECISIONS.md, PROGRESS_LOG.md and SESSION_PROTOCOL.md. Verified repository head: bb0f0d186c633f8ac7291016223be911ec61d7be.
+
+### Research performed
+- HLA: inspected accessible IEEE 1516.1-2025 text around federation save/restore, federate state machine, queued-message persistence, restore compatibility, time management, optimistic logical time, Flush Queue and message retraction. Verified 1516-2025 and 1516.1-2025 edition/scope against official IEEE SA catalogue pages.
+- Distributed snapshots: inspected Chandy–Lamport (1985) accessible full paper across assumptions, process/channel model, marker-sending/receiving rules and recorded global-state properties.
+- Rollback recovery: reviewed Elnozahy et al. (2002) survey abstract and accessible summary taxonomy; inspected Jefferson (1985) Time Warp full-text excerpts; reviewed Santoro and Quaglia (2006) HLA transparent state-management paper abstract.
+- WRROC: inspected profile collection and Process Run Crate 0.6, Workflow Run Crate 0.6 and Provenance Run Crate 0.6 pages, including profile inheritance, required structures, parameters, environment, logs, step lineage, resource usage and failure status.
+- CWLProv: inspected repository README, BagIt, Research Object and PROV profile documents through GitHub connector. Reviewed package layout, checksum manifests, content-addressable path recommendation, arcp identifiers, conformance/versioning, primary PROV-N trace, workflow/step activities and data usage/generation.
+
+### Work completed
+1. Added docs/research/HLA-CHECKPOINT-ROLLBACK-REVIEW-001.md.
+2. Added docs/research/DISTRIBUTED-SNAPSHOT-ROLLBACK-REVIEW-001.md.
+3. Added docs/research/WRROC-CWLPROV-COMPARISON-001.md.
+4. Added evidence entries E-052 through E-063.
+5. Added bibliography entries for IEEE HLA 2025, Chandy–Lamport, Time Warp, rollback recovery, WRROC profiles and CWLProv.
+6. Added D-013 to record the narrowed research conclusion.
+
+### Key findings
+1. HLA is direct prior art for federation-wide save/restore. RTI-managed undelivered messages are saved; federate state is saved by the federates; restore may use different instances but must preserve federate-type counts. Cross-RTI restore is not required by the standard.
+2. HLA optimistic time-management/retraction services do not by themselves guarantee generic rollback of arbitrary application state. Time Warp and HLA RTI-side state-manager research already address rollback/checkpointing.
+3. Chandy–Lamport captures local process and in-flight channel state to form a consistent global snapshot under FIFO/error-free channel assumptions. It is not a universal serialization/restore format.
+4. Rollback recovery already has established coordinated, uncoordinated and communication-induced checkpointing, message logging and optimistic/causal logging taxonomies.
+5. WRROC 0.6 provides general process, workflow and step-level provenance profiles. CWLProv provides BagIt packaging, Research Object relationships and PROV execution traces, with a required primary PROV-N trace.
+6. Neither reviewed WRROC nor CWLProv profile defines simulation checkpoint semantics, consistent distributed cuts, portable restore or rollback/branch behavior. Both are extensible and can carry custom simulation records; absence of a dedicated profile is not proof of novelty.
+7. D-013 narrows the candidate gap to explicit checkpoint completeness/consistency/compatibility and experiment-branch lineage across heterogeneous runtimes, reusing HLA/FMI and WRROC/PROV rather than replacing them.
+
+### Limitations
+- The accessible 1516.1-2025 technical copy was hosted outside IEEE; official IEEE catalogue metadata was verified, but licensed normative text should be obtained before thesis-level clause citations.
+- No actual commercial RTI implementation or source code was audited.
+- Rollback-recovery survey and MASM paper were not read in full.
+- WRROC and CWLProv peer-reviewed papers were bibliographically identified but not both read in full; current profile specifications/repository docs were inspected.
+- No Scopus/Web of Science/ACM DL/IEEE Xplore institutional search exports, PRISMA review, proof, prototype, conformance test or benchmark were completed.
+
+### Decisions
+- D-013: broad checkpointing, consistent snapshots, Time Warp rollback and workflow provenance are prior art. Preserve only the narrower, unproven conformance-profile hypothesis pending further evidence.
+
+### Next actions
+1. Audit actual RTI save/restore capabilities and vendor compatibility behavior.
+2. Compare HLA and FMI state mechanisms with distributed co-simulation rollback and other simulation checkpoint formats.
+3. Search digital-twin orchestration and simulation checkpoint interchange profiles.
+4. Test whether WRROC plus custom metadata already suffices before defining a new profile.
+5. If a gap remains, build a two-runtime adapter spike with one deliberate restore-compatibility failure.
+6. Continue primary DEVS review and institutional database searches.
+
+### Verified commits for this session
+- HLA review: 31608127fd9c6d6a4689bdefa1ad35afd8d4f164
+- Distributed snapshot review: 5ecb02d31c68024bb59c7e82fad7d92fb7c9bf99
+- WRROC/CWLProv comparison: f4a59a18a842399e6f4bbee88152226d0b60ef60
+- Remaining repository updates and final handoff commits to be verified after this entry is committed.
