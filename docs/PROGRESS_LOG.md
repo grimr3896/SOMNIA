@@ -566,3 +566,11 @@ No external researcher or patent counsel was contacted or engaged. No independen
 
 ### Verified commits
 - Execution update report: `3e57cde66a718e0bd554a593e88be47bb8025d90`.
+
+
+### Repository follow-through
+- Evidence register update: `115da52cadef80ab567da0e3c2dac4e2042334dc`.
+- Bibliography update: `276cf7a80a0b8d0edba35b94901073e5fde90dd9`.
+- Experiment README status correction: `f7fb159ac7437ae7f2a5340f0d6ad2f6c103a7de`.
+- Experiment harness header correction: `fd549defd52c470f4086641709bec21097073ae3`.
+- The documentation-only harness change triggered a second CI run `47945566321`; it was still in progress at the last status check. No second result is claimed.
