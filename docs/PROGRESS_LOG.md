@@ -464,3 +464,6 @@ No new implementation decision. The existing no-go on a new computing category/r
 - Pre-provisioned runtime environment with at least two independent checkpoint-capable runtimes.
 - Qualified patent attorney/patent agent.
 - Independent reviewers with simulation, distributed-systems and workflow-provenance expertise.
+
+- Added docs/research/INDEPENDENT-EXPERT-AND-LEGAL-REVIEW-PROTOCOL-001.md. This defines the independent technical review and qualified patent counsel work orders. No external reviewer or counsel has yet been engaged.
+- Expert/legal review protocol commit: 7274a348e5fd488f9a34063f5de70edc7cc54650.
