@@ -184,3 +184,23 @@ No authenticated academic database export or complete PRISMA workflow; no full p
 4. Obtain institutional database access and run reproducible database searches/export/screening.
 5. Refine scoped requirement gap before prototype.
 6. Run benchmark only after baseline adapter exists; no results are claimed.
+
+
+### Verified GitHub commits for the extended research session
+- DEVS review: 10b9ce1b8a45a756bc70c4c9a588cb08e335024b
+- FMI review: 16acfc43c47ee76775c21845f9ac33a817b0d452
+- Causal/probabilistic review: 85fe004859562e34eeddd2e0cbd764331f6e4604
+- Workflow provenance review: 92f899775c4bc94c04609da958f2f4ec560a599e
+- Content-addressing review: 0c71d90f9df6aac1172f896572d85c996eb8c47a
+- Platform comparison: 40f17b8b979e17ba81195ab27908775bbf8af585
+- Formal semantics: b1ca09e558e9fac0386d2ad2da133b9e138b840b
+- Benchmark protocol: c9c8c6291d338622b511f0b5e3015c384bec3076
+- Systematic search log: 57eb261e4e6202d1da2ea592a34f11ed31a1924c
+- Novelty/feasibility assessment: 409421640321ef113a31d22b4c1732a050899ffb
+- Evidence register: 75ff0305f68885d0ea4debb7c5bcdfaa3ed21666
+- Bibliography: ac40e99c79a2505811bae3cd59af0069d9a36e7a
+- Decision register: 7a989893ec051b8fbcfe537bf27678ed053fc3ca
+- Consolidated current state: 5b19d4daf940f2fb8c08e124cae42bb22a8f51fb
+- Consolidated README: e5130f1db4a723e93477fa91cba54bc84d78c3d7
+
+All listed files were fetched after writing and verified to contain content. Latest commit verified at this point: e5130f1db4a723e93477fa91cba54bc84d78c3d7.
