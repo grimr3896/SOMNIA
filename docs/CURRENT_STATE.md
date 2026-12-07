@@ -1,97 +1,116 @@
 # SOMNIA — Current Project State
 
-**Last updated:** 2026-12-05  
-**State version:** 0.3.0  
-**Current milestone:** M0 — Foundational proposal assembled  
-**Next milestone:** M1 — Formalization and prior-art assessment  
+**Last updated:** 2026-12-07  
+**State version:** 0.4.0  
+**Current milestone:** M1 — Formalization and prior-art assessment (in progress)  
+**Next milestone:** M1 completion gate — systematic review, formal scope and feasibility decision  
 **Repository:** https://github.com/grimr3896/SOMNIA
 
 This is the authoritative handoff document. Read it at the start of every SOMNIA session.
 
 ## 1. Project definition
 
-SOMNIA is an academic research and engineering project investigating **Possibility Computing**: a proposed framework for representing executable models of possible worlds as first-class objects that can be created, executed, branched, replayed, compared, composed, validated and exported.
+SOMNIA investigates whether portable, provenance-aware simulation experiment artifacts can make model identity, execution contracts, snapshots, event histories, scenario branches, replay and restricted composition more reproducible and testable across heterogeneous model runtimes.
 
-The central question is whether a coherent abstraction can support these operations while preserving semantics, reproducibility, constraints, uncertainty and provenance. This is a proposal; novelty is not established.
+“Possibility Computing” remains a provisional umbrella term, not an established or proven new computing category. The broad original thesis has been narrowed as a research hypothesis in response to prior art.
 
 ## 2. Decisions currently in force
 
-- Project name: SOMNIA.
-- Direction: academic research.
-- Ownership direction: open-core; exact licensing and governance remain open.
-- AI: no AI dependency in the core architecture or execution runtime.
-- Proposed core abstraction: Possibility Object (PO).
-- Proposed language: SOMNIA Possibility Language (SPL), not yet justified.
-- Technology candidates: Rust for runtime; Python for scientific experiments/integrations. Provisional.
-- Demonstration domain: Living City (population, transport, housing, employment and education). Provisional.
-- Build sequence: formalize object model and execution kernel before committing to a full language or studio.
+- Academic research direction.
+- Open-core ownership direction; licensing/governance unresolved.
+- No AI dependency in core architecture/runtime.
+- Possibility Object remains a research abstraction, not proven novel.
+- Do not claim a new computing category or broad novelty on current evidence (D-009).
+- Separate model definition, execution, snapshot, event, branch, composition and experiment records is proposed in PO-002 (D-010 pending).
+- Rust/Python remain technology candidates, not selected.
+- Living City remains a candidate demonstration, not a contribution.
+- SPL is deferred unless a measurable advantage is established (D-011 proposed).
 - GitHub is the project source of truth.
-- docs/MASTER_PLAN.md is the proposed ordered research/documentation and engineering sequence. It may change in response to evidence.
-- docs/PROGRESS_LOG.md is the chronological record of work actually performed; it must distinguish completed work from planned work.
 
-## 3. Artifact status
+## 3. Current research assessment
+
+Initial primary-source/official-document review found substantial prior art:
+- FMI 3.0: model packages, ME/CS/SE execution interfaces, units, time and state get/set/serialization capabilities.
+- DEVS: explicit discrete-event semantics and hierarchical coupled-model composition.
+- Modelica 3.6: object-oriented heterogeneous equation-based modelling language.
+- IEEE HLA 1516-2025 family: distributed simulation federation and runtime services.
+- OMEGAC: formal probabilistic counterfactual interventions.
+- Event sourcing: ordered history, replay, snapshots and what-if event variants.
+- Persistent data structures: historical version retention.
+- W3C PROV: provenance model and constraints.
+- SHACL: declarative graph validation.
+- NetLogo/Mesa: established agent-based simulation and experimentation.
+- ASME VVUQ: verification, validation and uncertainty are distinct activities.
+
+Current candidate gap (unproven): a portable simulation experiment-artifact and conformance layer that ties model/dependency identity, runtime contract, snapshot, event history, branch lineage, explicit intervention and PROV-compatible provenance together across runtimes.
+
+## 4. Artifact status
 
 | Artifact | Status |
 |---|---|
-| Foundational thesis | Draft 0.1 |
-| Prior-art plan | Draft 0.1; review not completed |
-| PO specification | Draft 0.1; not formally validated |
-| Architecture direction | Proposed |
-| Bibliography | Seed list; metadata/relevance need verification |
-| Master research/build plan | Proposed sequence, added 2026-12-05 |
-| Progress log | Created 2026-12-05; initial planning session recorded |
-| Session protocol | Updated to require progress-log entries |
-| SPL grammar | Not specified |
-| Runtime | Not implemented |
-| Benchmarks/proofs | Not performed |
-| Novelty assessment | Not established |
-| Peer review | Not started |
+| Foundational thesis | Draft; scope needs revision |
+| Prior-art plan | Existing plan |
+| Initial prior-art review | Added 2026-12-07; partial, not systematic |
+| Evidence register | Added 2026-12-07; source depth labelled |
+| Research methodology | Added 2026-12-07 |
+| Research questions/hypotheses | Added 2026-12-07 |
+| PO-001 | Draft 0.1; original tuple has lifecycle conflation |
+| PO-002 | Proposed split artifact/execution model; not normative |
+| Risk register | Added 2026-12-07 |
+| Bibliography | Expanded; several sources require full-text review |
+| Master plan | Proposed; should be revised after M1 |
+| Runtime/source code | Not implemented |
+| Formal proof/conformance suite/benchmark | Not performed |
+| Novelty validation/peer review | Not completed |
 
-## 4. Work completed to date
+## 5. Work completed 2026-12-07
 
-- Selected research direction, AI-independence and open-core preference.
-- Formulated the central research question and initial hypotheses.
-- Identified adjacent areas: digital twins, FMI, DEVS, Modelica, agent-based modelling, counterfactual programming, event sourcing, provenance, formal methods, probabilistic programming and model composition.
-- Drafted a nine-part PO tuple and candidate lifecycle operations.
-- Outlined an AI-independent modular architecture and initial experiments.
-- Created the GitHub repository as the documentation source of truth.
-- Added docs/MASTER_PLAN.md, ordering the proposed research/documentation and engineering work from foundation through release.
-- Added docs/PROGRESS_LOG.md and recorded the 2026-12-05 planning session, including what was not researched or implemented.
-- Updated docs/SESSION_PROTOCOL.md to require reading and updating the progress log.
-- Reconciled the handoff with the latest verified project changes.
+- Re-read current handoff, decision register, progress log, session protocol, master plan, thesis, prior-art plan, PO-001, architecture record and seed bibliography.
+- Searched official standards, publisher and institutional sources across FMI, Modelica, PROV, SHACL, OMEGAC, NIST digital-twin interoperability, IEEE HLA, DEVS, Mesa, NetLogo, event sourcing, persistent data structures, Ptolemy II and VVUQ.
+- Opened official FMI 3.0, Modelica 3.6, PROV-DM, SHACL, OMEGAC, NIST, IEEE HLA, Mesa, AWS event-sourcing and PROV-CONSTRAINTS pages.
+- Added initial prior-art review and comparison matrix.
+- Added evidence register with source inspection depth and limitations.
+- Added research methodology, questions/hypotheses and risk register.
+- Added PO-002 proposal separating artifact, execution, snapshot, event, branch, composition and experiment records.
+- Expanded bibliography.
+- Recorded the provisional conclusion that broad novelty/category claims are not supported by current evidence.
 
-No systematic literature review, implementation, benchmark, formal proof or novelty validation has been completed.
+## 6. What has NOT been completed
 
-## 5. Open questions
+- No exhaustive database-based systematic literature review or PRISMA process.
+- No complete citation chaining/backward-forward search.
+- No full-text review of every paper listed in the evidence register.
+- No clause-by-clause FMI 3.0.2 or IEEE HLA normative review.
+- No exhaustive DEVS foundational literature review.
+- No detailed feature audits of AnyLogic, Repast, SimPy, Simulink, OpenModelica, Dymola, Ptolemy II, HLA implementations or scientific workflow tools.
+- No formal PO semantics, proof or conformance tests.
+- No code, runtime, benchmark, Living City simulation or independent peer review.
+- No final novelty, feasibility, licensing or go/no-go conclusion.
 
-1. What distinguishes a PO from FMI packages, DEVS models, digital twins, simulation projects and versioned model artifacts?
-2. Is Possibility Computing a useful category or a synthesis of existing techniques?
-3. What is the minimum sufficient formal PO model?
-4. What are the precise semantics of branching, replay and intervention?
-5. Which composition properties are machine-checkable, and which require declared mappings or human judgement?
-6. What reproducibility guarantees are realistic across platforms?
-7. Does SPL provide enough value to justify a new language?
-8. Which execution paradigms belong in the first prototype?
-9. Which parts of the proposed master plan should be narrowed, reordered or rejected after prior-art review?
+## 7. Open questions
 
-## 6. Immediate next actions
+1. Does the candidate experiment-artifact/conformance gap survive full review of FMI, HLA, DEVS, workflow provenance and existing simulation platforms?
+2. Is PO an actual abstraction, an artifact protocol, an ontology or simply a bundle of linked records?
+3. What exactly must be content-addressed, immutable and portable?
+4. Which replay guarantees are meaningful and implementable?
+5. How should opaque runtime state be snapshotted and restored?
+6. Which composition checks can be soundly automated?
+7. How to map simulation lineage to W3C PROV?
+8. Is any new runtime needed, or should SOMNIA be an orchestration/metadata layer?
+9. Does SPL have any measured advantage?
+10. Which open-core boundaries and licenses are compatible with dependencies?
 
-1. Verify and expand the bibliography using primary sources.
-2. Conduct a structured prior-art review and comparison matrix.
-3. Analyse FMI, DEVS, Modelica, counterfactual programming, provenance and constraint standards.
-4. Refine PO requirements and separate mandatory core from extensions.
-5. Define minimal execution, branch, snapshot and replay semantics.
-6. Define a restricted composition contract and explicit failure cases.
-7. Turn proposed contributions into falsifiable experiments.
-8. Make a documented novelty/gap and feasibility assessment before large-scale implementation.
+## 8. Next actions
 
-## 7. Latest verified project commits before this handoff update
+1. Complete systematic search logs and citation chaining.
+2. Read full OMEGAC paper and core DEVS sources.
+3. Audit FMI 3.0.2 state serialization and compatibility clauses.
+4. Review HLA, RO-Crate, CWL, workflow provenance, content-addressed storage and reproducible-build systems.
+5. Audit strong simulation platform baselines and their branch/checkpoint support.
+6. Refine PO-002 based on evidence; specify exact snapshot/replay/branch invariants.
+7. Define a benchmark protocol and minimum two-runtime demonstration.
+8. Make a formal narrow/go/no-go decision before implementation.
 
-- Master plan added: `d3df1a41365da5715ea1d2425388c79ffc8fadb4`.
-- Previous handoff refresh: `983408b520be0061639d5433939c7e0a5a558e72`.
-- Progress log created: `e5487a774a2167a7831f4736f1022a56ed706f91`.
-- Session protocol updated for mandatory progress logging: `23820a383f6fb0fd552da26f0bc26f3d5dc15b49`.
+## 9. Latest session commits
 
-## 8. Handoff rule
-
-At every session start, read this file, DECISIONS.md, PROGRESS_LOG.md and SESSION_PROTOCOL.md, then inspect relevant documents and the latest repository state. After every material decision, update the relevant documents and progress log. Never report an unverified commit as successful.
+The latest changes were committed as separate GitHub commits while adding new research artifacts. The final handoff refresh and verification commit must be recorded here after the update is confirmed.
