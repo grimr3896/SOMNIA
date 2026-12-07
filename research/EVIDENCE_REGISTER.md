@@ -146,3 +146,21 @@ Evidence levels remain source-specific. No commercial system was installed or be
 | E-101 | Scopus/WoS/IEEE/ACM search access | Official help/API syntax documentation and browser access attempt | Search syntax documented, but no authenticated institutional session, IEEE API key or export access; no authenticated database query/results claimed. |
 
 Evidence levels remain source-specific. No patent legal opinion, independent expert review, database export or actual two-runtime checkpoint benchmark was produced.
+
+
+## 2026-12-07 — Research execution update 003
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-102 | GitHub Actions run 47944346680, SOMNIA checkpoint lab | Full workflow job steps and execution log | Docker image built successfully; Python 3.13.18, Mesa 3.5.4 and SerializableSimpy 0.0.3 installed. Both runtime-specific continuation comparisons passed. Single smoke-test run only; not a benchmark or cross-runtime transfer test. |
+| E-103 | Mesa 3.5.4 checkpoint smoke test | Actual CI test output and harness | 20-step uninterrupted deterministic baseline matched 7-step checkpoint + restore + 13-step continuation in final agent counter and model-owned PRNG state. Pickle-based same-runtime test. |
+| E-104 | SerializableSimpy 0.0.3 checkpoint smoke test | Actual CI test output and harness | Uninterrupted clock trace to time 20 matched checkpoint at time 7 + restore + continuation to time 20. Pickle-based same-runtime test. |
+| E-105 | Zeigler, Praehofer and Kim (2000), Theory of Modeling and Simulation, 2nd ed. | Indexed PDF front matter and full table of contents | Full book PDF located; text extraction exposed contents, not chapter text. Not counted as full reading. Contents identify DEVS chapters 4, 6–11, 15 and 17 for targeted reading. |
+| E-106 | IEEE SA, IEEE 1516-2025 and IEEE 1516.1-2025 records | Official standard status and summaries | Both active; supersede 2010 editions. 1516.1-2025 describes RTI services/interfaces. Full normative text remains gated and was not audited clause-by-clause. |
+| E-107 | FMI 3.0.2 official specification | State and serialization functions/capability flags | Confirms state capture/restore and byte serialization APIs are capability-gated; serialization requires both canGetAndSetFMUState and canSerializeFMUState. |
+| E-108 | WRROC 0.6 Process Run and Workflow Run Crate profiles; CWLProv repository | Profile requirements, extension references, scope statements | Confirms provenance profile conformance and workflow/process activity representation; does not define checkpoint byte semantics, global simulation consistency or restore validation. |
+| E-109 | Patent family/claim records: WO2020146011A1 and US20250068813A1 | Public claims, family tables and status metadata | WO family lists US11429379B2, EP3891613B1 and CN113454606B. IBM US publication claim 1 covers coordinated restart of cycle-based and event-based simulators from native states. Public aggregators are not legal registers/opinions. |
+| E-110 | Scopus, Web of Science, IEEE Xplore and ACM DL help pages | Search syntax and export workflow guidance | Revalidated query/export procedures. No authenticated sessions, result counts, exports, deduplication or PRISMA screening. |
+| E-111 | Patent family screen: US8296119B2, US8397220B1/US8856756B2, JP2015121847A, US8276127B2 | Public abstracts, claims and family data | Further confirms prior art around DES restart, SystemC peer-process restoration, distributed federate/RTI restoration and checkpoint-based reverse execution. No official family/prosecution audit or legal opinion. |
+
+Evidence level: E-102–E-104 are observed experimental evidence limited to the stated smoke tests. E-105 is source discovery only. E-106–E-111 are public-source desk research, not full normative or legal review.
