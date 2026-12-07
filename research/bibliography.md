@@ -144,3 +144,30 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 105. USPTO. Patent Public Search: https://www.uspto.gov/patents/search/patent-public-search/
 106. WIPO. PATENTSCOPE: https://www.wipo.int/en/web/patentscope/
 107. PRISMA. PRISMA 2020 statement and checklists: https://www.prisma-statement.org/prisma-2020
+
+## Additional DEVS, standards, patents and search-access sources (2026-12-07)
+
+108. Kim, T. G. and Zeigler, B. P. (1987). “The DEVS Formalism: Hierarchical, Modular Systems Specification in an Object Oriented Framework.” Proceedings of the 1987 Winter Simulation Conference, pp. 559–564. Full proceedings PDF: https://repository.lib.ncsu.edu/bitstreams/91ce2cbe-12bc-454f-ac0f-6a5ee5a9c7b9/download
+109. Concepcion, A. I. and Zeigler, B. P. (1988). “DEVS Formalism: A Framework for Hierarchical Model Development.” IEEE Transactions on Software Engineering, 14(2), 228–241. DOI: https://doi.org/10.1109/32.4640
+110. Chow, A. C.-H. (1996). “Parallel DEVS: A Parallel, Hierarchical, Modular Modeling Formalism and its Distributed Simulator.” Transactions of the Society for Computer Simulation International, 13(2), 55–67. Full PDF: https://www.bgc-jena.mpg.de/~twutz/devsbridge/pub/chow96_parallelDEVS.pdf
+111. Zeigler, B. P. (1984). “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames.” International Journal of General Systems, 10(1), 57–84. DOI: https://doi.org/10.1080/03081078408934871
+112. Zeigler, B. P. (1987). “Hierarchical, modular discrete-event modelling in an object-oriented environment.” Simulation, 49(5), 219–230. DOI: https://doi.org/10.1177/003754978704900506
+113. Zeigler, B. P. (1976). Theory of Modelling and Simulation. Wiley. Open Library record: https://openlibrary.org/books/OL5210962M/Theory_of_modelling_and_simulation
+114. Modelica Association Project. SSP 2.0.1 normative specification: https://ssp-standard.org/docs/2.0.1/
+115. IEEE SA. IEEE 1516-2025 Framework and Rules standard record: https://standards.ieee.org/ieee/1516/6687/
+116. RO-Crate 1.2 Profile specification: https://www.researchobject.org/ro-crate/specification/1.2/profiles
+117. RO-Crate 1.2 JSON-LD extension guidance: https://www.researchobject.org/ro-crate/specification/1.2/appendix/jsonld.html
+118. Workflow Run RO-Crate profile collection: https://www.researchobject.org/workflow-run-crate/profiles/
+119. US8296119B2, “Saving and restarting discrete event simulations”: https://patents.google.com/patent/US8296119B2/en
+120. US8397220B1, “Simulation control techniques”: https://patents.google.com/patent/US8397220B1/en
+121. US8856756B2, “Simulation control techniques”: https://patents.google.com/patent/US8856756B2/en
+122. JP2015121847A, “Distributed Simulation System”: https://patents.google.com/patent/JP2015121847A/en
+123. WO2020146011A1, “Software checkpoint-restoration between distinctly compiled executables”: https://patents.google.com/patent/WO2020146011A1/en
+124. US20250068813A1, “Co-simulation supporting save and restart of diverse simulators”: https://patents.google.com/patent/US20250068813A1/en
+125. US8276127B2, reverse execution of a simulation: https://patents.google.com/patent/US8276127B2/en
+126. European Patent Office. Espacenet: https://www.epo.org/en/searching-for-patents/technical/espacenet
+127. WIPO. PATENTSCOPE: https://www.wipo.int/en/web/patentscope
+128. Elsevier Scopus Support. Advanced search syntax: https://www.elsevier.support/scopus/answer/how-can-i-best-use-the-advanced-search
+129. Clarivate. Web of Science Core Collection search fields: https://webofscience.zendesk.com/hc/en-us/articles/26916258216209-Web-of-Science-Core-Collection-Search-Fields
+130. IEEE Xplore Metadata API search documentation: https://developer.ieee.org/docs/read/Searching_the_IEEE_Xplore_Metadata_API
+131. ACM Digital Library advanced search guide: https://library-guides.ucl.ac.uk/ACM-Digital-Library/advanced-search
