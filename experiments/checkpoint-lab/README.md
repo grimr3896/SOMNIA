@@ -1,6 +1,6 @@
 # SOMNIA checkpoint lab — initial two-runtime harness
 
-**Status:** Environment recipe specified; not yet built or executed.  
+**Status:** Built and executed once in GitHub Actions run 47944346680; both runtime-specific smoke tests passed. No benchmark or cross-runtime portability claim is made.  
 **Purpose:** Test runtime-specific save/restore in two distinct simulation frameworks before attempting any cross-runtime claim.
 
 ## Runtimes
