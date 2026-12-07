@@ -1,41 +1,45 @@
 # SOMNIA
 
-**Research programme for Possibility Computing**
+**Research programme investigating reproducible simulation experiment artifacts**
 
-SOMNIA investigates whether executable models of possible worlds can be represented as first-class, versioned, branchable, replayable, comparable and composable computational objects while preserving declared semantics, constraints, uncertainty and provenance.
+SOMNIA investigates whether portable, provenance-aware simulation experiment artifacts can make model identity, execution contracts, snapshots, event histories, scenario branches, replay and restricted composition more reproducible and testable across heterogeneous model runtimes.
 
-> **Working thesis:** Can independently developed executable worlds be created, evolved, branched, replayed and composed while preserving formal semantics, reproducibility, constraints, uncertainty and provenance?
+**Possibility Computing** remains a provisional umbrella term, not an established or proven new computing category.
 
-**Status:** Foundational research / pre-implementation  
-**Specification:** 0.1.0 (draft)  
-**Research direction:** Academic  
-**Ownership direction:** Open-core (proposed; licensing boundary not settled)  
-**AI dependency:** None in the core architecture
+## Status
+
+- Research direction: academic.
+- Core architecture: AI-independent.
+- Ownership direction: open-core (licensing boundary unresolved).
+- Implementation: pre-implementation.
+- Novelty: not established.
+- Current milestone: M1 — formalization and prior-art assessment.
 
 ## Start here
 
-1. [Current state](docs/CURRENT_STATE.md) — authoritative handoff.
-2. [Decisions](docs/DECISIONS.md) — decisions and rationale.
-3. [Session protocol](docs/SESSION_PROTOCOL.md) — continuity rules.
-4. [Research thesis](docs/research/THESIS-001.md).
-5. [Prior-art plan](docs/research/PRIOR_ART_PLAN.md).
-6. [Possibility Object specification](docs/specifications/PO-001.md).
-7. [Architecture decision record](docs/architecture/ADR-001.md).
-8. [Roadmap](docs/ROADMAP.md).
-9. [Bibliography](research/bibliography.md).
+1. [Current state](docs/CURRENT_STATE.md)
+2. [Decision register](docs/DECISIONS.md)
+3. [Session protocol](docs/SESSION_PROTOCOL.md)
+4. [Master plan](docs/MASTER_PLAN.md)
+5. [Initial prior-art review](docs/research/PRIOR_ART_REVIEW-001.md)
+6. [Evidence register](research/EVIDENCE_REGISTER.md)
+7. [Research method](docs/research/RESEARCH-METHOD-001.md)
+8. [Research questions and hypotheses](docs/research/RESEARCH_QUESTIONS-001.md)
+9. [Risk register](docs/research/RISK_REGISTER-001.md)
+10. [PO-001 initial specification](docs/specifications/PO-001.md)
+11. [PO-002 artifact/execution proposal](docs/specifications/PO-002-ARTIFACT-AND-EXECUTION-MODEL.md)
+12. [Bibliography](research/bibliography.md)
 
-## Important research caveat
+## Research integrity
 
-Possibility Computing is a proposal, not an established or proven new computing category. Novelty and utility must be assessed against existing standards, programming languages, simulation systems and research. SOMNIA will not claim originality until a systematic prior-art review supports a precise, defensible contribution.
+The initial review found substantial prior art in FMI, DEVS, Modelica, HLA, counterfactual programming, event sourcing, persistent data structures, provenance and graph validation. The project will not claim novelty until a reproducible systematic review and comparative evidence support a precise contribution.
 
-## Proposed concepts
+## Working principles
 
-- **Possibility Computing:** the computational framework under investigation.
-- **Possibility Object (PO):** a proposed first-class representation of an executable model/world, including state, mechanisms, constraints, uncertainty, interfaces, history and provenance.
-- **SPL:** proposed SOMNIA Possibility Language; its necessity is not established.
-- **Branching:** creation of an alternative execution lineage from a recorded snapshot.
-- **Composition:** integration of models through explicit interfaces and mappings.
-
-## Current milestone
-
-**M1 — Formalization and prior-art assessment.** Do not begin a large implementation until the review identifies a defensible gap and the formal model is coherent.
+- Formalize before implementing.
+- Reuse existing standards where appropriate.
+- Separate proposals from verified results.
+- Treat model packages as untrusted inputs.
+- Do not promise deterministic replay without declaring and testing its environmental assumptions.
+- Do not equate scenario branching with causal counterfactual inference.
+- SPL is conditional and deferred unless it demonstrates a measurable advantage.
