@@ -67,3 +67,22 @@ Official normative sources were preferred where accessible. IEEE pages establish
 | E-051 | Pearl, “An Introduction to Causal Inference” | PMC article discovery/abstract/sections | SCM and counterfactual framework; full mathematical derivations not reviewed here. |
 
 Evidence levels remain source-specific: full PDF/spec sections read do not imply every cited work or implementation was fully audited.
+
+
+## 2026-12-07 — HLA, distributed snapshots and provenance profile audit
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-052 | IEEE 1516.1-2025 HLA Federate Interface Specification | Accessible full-text copy inspected around federation save/restore, state machine, time management, Flush Queue, optimistic logical time and retraction services; official IEEE catalogue verified edition/scope | HLA federation-wide save/restore coordinates federates and preserves undelivered RTI messages; restore requires same count per federate type; cross-RTI restore is not required. Technical copy was hosted outside IEEE; licensed official text should be checked before thesis quotation. |
+| E-053 | IEEE 1516-2025 HLA Framework and Rules | Official IEEE SA catalogue page | Current framework/rules edition and HLA scope verified; full normative text not inspected. |
+| E-054 | Chandy and Lamport, “Distributed Snapshots” (1985), DOI 10.1145/214451.214456 | Accessible full paper inspected across assumptions, process/channel state, marker protocol and recorded-state properties | FIFO/error-free finite-delay channels; snapshot includes process and in-transit channel state; paper explicitly identifies checkpointing as an application. |
+| E-055 | Elnozahy et al., “A Survey of Rollback-Recovery Protocols in Message-Passing Systems” (2002), DOI 10.1145/568522.568525 | Abstract and accessible opening/summary | Taxonomy of coordinated, uncoordinated, communication-induced checkpointing and pessimistic/optimistic/causal logging; not read end-to-end. |
+| E-056 | Jefferson, “Virtual Time” (1985), DOI 10.1145/3916.3988 | Accessible full-text excerpts and bibliographic record | Time Warp, optimistic event execution, rollback and antimessages; not a complete reproduction of all proofs/implementation details. |
+| E-057 | Santoro and Quaglia, “Transparent State Management for Optimistic Synchronization in the HLA” (2006), DOI 10.1177/0037549706065350 | Publisher abstract and technical summary | MASM RTI-side checkpoint/recovery architecture; abstract reviewed, full paper not acquired. |
+| E-058 | WRROC Process Run Crate 0.6 | Official profile page, requirements and examples | Process-level provenance, software identity, CreateAction, inputs/outputs, timing/status. |
+| E-059 | WRROC Workflow Run Crate 0.6 | Official profile page, requirements and examples | Workflow entity, run action, FormalParameter, environment variables, logs and workflow inputs/outputs. |
+| E-060 | WRROC Provenance Run Crate 0.6 | Official profile page, requirements and examples | Step-level CreateAction/ControlAction/HowToStep, nested workflows, resource-usage PropertyValue and failure semantics. |
+| E-061 | CWLProv repository | README, BagIt, Research Object and PROV profile documents | BagIt packaging, checksums, RO manifest, arcp identifiers, primary PROV-N trace, workflow/step activities and content-addressable payload recommendation. |
+| E-062 | Leo et al. (2024), “Recording provenance of workflow runs with RO-Crate,” PLOS ONE 19(9), e0309210 | Official WRROC citation and companion crate metadata; full paper not read in this pass | Publication and mapping companion identified; profile review is based on normative/current project pages. |
+| E-063 | Khan et al. (2019), “Sharing interoperable workflow provenance,” GigaScience 8(11), giz095 | CWLProv repository citation and bibliographic record | Publication identified; full paper not read in this pass. |
+
