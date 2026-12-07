@@ -103,3 +103,20 @@ Evidence levels remain source-specific: full PDF/spec sections read do not imply
 | E-072 | OpenRTI / Portico / MAK product comparison | Official public feature matrices and product pages | Demonstrates divergence between HLA API edition support and end-to-end federation save/restore support. No hands-on product test. |
 
 Evidence levels remain source-specific. No RTI or co-simulation stack was installed or exercised; all product capability claims are limited to the public docs and exact interface/version examined.
+
+## 2026-12-07 — Digital twins, SSP, experiment management and patent screen
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-073 | SSP 2.0.1 | Official current specification: overview, use cases, features, extension mechanisms, versioning, content addressing, package, traceability and metadata | SSP packages hierarchical multi-component simulation systems, FMUs/Modelica, parameters, units, variants, resources, metadata, signatures and layered extensions. Does not establish universal runtime snapshot/restore in the core clauses reviewed. |
+| E-074 | Modelica Language Specification 3.6 | Official specification overview and equation/event semantics | Modelica defines heterogeneous equation-based models, events, synchronous semantics, state machines and units; strong prior art for general modeling semantics. |
+| E-075 | SysML v2 / KerML | Official OMG specification entry and formal document overview | Formal system modeling language/kernel and API/services are established; not a general simulator checkpoint format. |
+| E-076 | AAS / Eclipse BaSyx | Official AAS specifications and BaSyx repository/registry documentation | Asset/Submodel semantics, APIs, repositories, registries and operations are established; not a universal numerical solver/federation state format. |
+| E-077 | OpenUSD / NVIDIA Omniverse | Alliance for OpenUSD core specification and NVIDIA documentation | Layered scene composition, references, variants, time-sampled attributes and simulation-ready workflows are established; not general scientific run provenance/checkpoint semantics. |
+| E-078 | Digital-twin and runtime composition literature | Bors et al. 2024 open-source DT framework survey; 2025 runtime composition SLR DOI 10.1016/j.jss.2025.112661; Reif et al. 2025 expert survey; NISTIR 8620 | Distinguishes data-centric twin platforms from simulation/co-simulation frameworks; identifies interoperability, integration and validation gaps. Some sources reviewed via accessible abstract/selected text, not end-to-end. |
+| E-079 | DVC Experiments and MLflow Tracking | Official documentation | Experiment lineage, parent baselines, parameters, metrics, artifacts, run tracking and comparisons are established. Does not automatically guarantee simulator runtime state restoration. |
+| E-080 | IBM US20250068813A1, “Co-simulation supporting save and restart of diverse simulators” | Public patent publication, abstract, description and claims 1–18 | Directly discloses coordinated save/restart of cycle-based and event-based simulators from coordinated checkpoint/snapshot states. Google Patents status says pending but disclaims legal-status certainty. Not a legal opinion or FTO assessment. |
+| E-081 | USPTO Patent Public Search and WIPO PATENTSCOPE | Official search resource pages and search guidance | Identified as patent search resources. No exhaustive patent family or CPC/IPC search completed. |
+| E-082 | PRISMA 2020 | Official statement/checklist overview | Reporting framework identified; SOMNIA has not completed a PRISMA flow or authenticated database searches. |
+
+Evidence levels remain source-specific. No commercial system was installed or benchmarked. No institutional database export or exhaustive patent landscape was produced.
