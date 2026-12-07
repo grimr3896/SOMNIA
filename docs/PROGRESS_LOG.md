@@ -407,3 +407,60 @@ Added docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md. This is the final desk-
 - Remaining research access gates: b0ee9e2b404838cc7e2f0815a97e1fc897f8861c
 - Final current state refresh: 4d004342cbb3067941389f4b6746a87182ac91de
 - Final progress-log refresh: 9f63d6f6081b07a8f5df8edf0ede4de1fe988dc7
+
+## 2026-12-07 — Follow-up execution of outstanding M1 research tasks
+
+### Objective
+Attempt the user's remaining M1 work: authenticated scholarly database searches, remaining foundational DEVS reading, normative standards audits, international patent search, two-runtime checkpoint/restore experiments, benchmarks and independent expert review.
+
+### Repository context
+Read the live main-branch current state, decisions, progress log, session protocol, access-gate plan, DEVS review, systematic search log, RTI audit, FMI/HLA interoperability analysis and final M1 assessment. Repository HEAD at session start was 749ded140e6dab917656042f8e1ba0a358ab9014.
+
+### Work actually performed
+1. Confirmed the connected browser context was unavailable; authenticated institutional sessions for Scopus, Web of Science, IEEE Xplore and ACM Digital Library were not available. No credentials were requested or handled.
+2. Researched and recorded official database query syntax/help for Scopus, WoS, IEEE Xplore and ACM DL. Prepared frozen database query blocks in DATABASE-SEARCH-EXECUTION-LOG-002.md. No authenticated database searches, result counts, exports, deduplication or PRISMA screening are claimed.
+3. Read the full Kim & Zeigler 1987 WSC paper, Concepcion & Zeigler 1988 IEEE TSE paper and Chow 1996 Parallel DEVS paper. The 1976 book, Zeigler 1984 article, Zeigler 1987 Simulation article and complete 2000 edition remain unavailable in full. A misattributed ResearchGate PDF was rejected after inspection; it was a 2019 book chapter, not the 1984 article.
+4. Examined the official SSP 2.0.1 normative text, including execution-settings boundary, DefaultExperiment, annotations, extra files, extension namespaces, layered standards, version mixing, content addressing and package structure.
+5. Examined IEEE SA's current public record for IEEE 1516-2025/1516.1-2025; full standard text is subscription/purchase gated, so no full clause-level 2025 audit is claimed.
+6. Examined RO-Crate 1.2 profile and JSON-LD extension guidance and WRROC 0.6 Process/Workflow/Provenance Run Crate profiles. They support extension vocabularies and run provenance but do not define checkpoint byte semantics, global consistent-cut correctness or restore validity.
+7. Expanded public patent discovery beyond IBM US20250068813A1 to include US8296119B2, US8397220B1/US8856756B2, JP2015121847A, WO2020146011A1 and US8276127B2. This is a targeted public screen, not exhaustive family/CPC/IPC research or legal analysis.
+8. Inspected the execution environment. Python 3.13.5 was available; NumPy/SciPy were installed, but SimPy, salabim, Mesa, PyPDEVS, xDEVS, FMPy, PyFMI and OMSimulator bindings were not. Attempted pip install of SimPy and salabim; it failed due unavailable DNS/package index. No runtime checkpoint API was invoked and no actual experiment or benchmark was performed.
+9. Independent experts and qualified patent counsel were not available as participants in this session. No independent review or legal opinion is claimed.
+
+### New documents
+- docs/research/DEVS-FOUNDATIONAL-READING-ADDENDUM-002.md
+- docs/research/DATABASE-SEARCH-EXECUTION-LOG-002.md
+- docs/research/NORMATIVE-STANDARDS-AUDIT-ADDENDUM-002.md
+- docs/research/PATENT-LANDSCAPE-SCREEN-002.md
+- docs/research/CHECKPOINT-EXPERIMENT-READINESS-REPORT-002.md
+
+### Evidence and bibliography
+- Added E-083–E-101 to research/EVIDENCE_REGISTER.md.
+- Added bibliography entries 108–131 to research/bibliography.md.
+
+### Main research consequences
+- Full-text DEVS reading confirms that hierarchical executable models, model/simulator separation, formal coupling, distributed scheduling, confluent transitions and closure under coupling are established prior art.
+- SSP 2.0.1's layered-standard extension model is the preferred standards route if checkpoint metadata needs formal common semantics; a new package format is not warranted.
+- Patent records disclose prior art for DES checkpoint/restart, SystemC peer-process checkpointing, distributed federation/RTI checkpoint restoration, cross-build checkpoint recovery, heterogeneous co-simulation save/restart and reverse simulation execution. Broad checkpoint novelty claims are further weakened.
+- No evidence currently supports a universal cross-runtime restore mechanism.
+- The required authenticated database search, complete primary-source DEVS audit, full IEEE normative audit, exhaustive patent landscape, two-runtime experiment, benchmark and independent review remain open.
+
+### Decisions
+No new implementation decision. The existing no-go on a new computing category/runtime/language remains. The narrow conformance hypothesis remains unproven and no implementation was authorized.
+
+### Verified commits
+- DEVS reading addendum: 0bf435ea8f9eeada564398aa9d64c3535bf1a70f
+- Database search execution log: 2c53205b945ecbfe0116fa19dff816fc8911940e
+- Normative standards audit addendum: eaada21dd49d46cd5ad4851246fce59cb3eeb915
+- Patent landscape screen: 2a00932f2c0914f555f3c436acd7bab5e55d9680
+- Checkpoint experiment readiness report: 6c464f9be4d63616760ebea18cca5d06fc19709a
+- Evidence register update: 439e57b270a79673b3762b03916365037cd7f932
+- Bibliography update: 39b3938ce4c0babc1da424428a14e4b7cc867a76
+
+### Outstanding dependencies
+- User/institution provides authenticated database exports or access path.
+- Lawful copies of Zeigler 1976, 1984, 1987 and 2000 full texts.
+- IEEE standards subscription or purchased copies.
+- Pre-provisioned runtime environment with at least two independent checkpoint-capable runtimes.
+- Qualified patent attorney/patent agent.
+- Independent reviewers with simulation, distributed-systems and workflow-provenance expertise.
