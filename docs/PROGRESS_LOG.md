@@ -74,3 +74,60 @@ For every future session, append a dated entry containing:
 10. GitHub commit SHA(s) verified for the session.
 
 Use explicit status labels such as proposed, researching, specified, implemented, tested, verified, deferred or rejected. A code artifact is not complete until its acceptance criteria have been tested.
+
+
+## 2026-12-07 — Initial evidence-based prior-art review and PO refinement
+
+### Objective
+Perform as much primary-source research and documentation as possible in the active session; record findings, limitations and next research steps in GitHub.
+
+### Repository context read
+Re-read README.md, CURRENT_STATE.md, DECISIONS.md, PROGRESS_LOG.md, SESSION_PROTOCOL.md, MASTER_PLAN.md, THESIS-001.md, PRIOR_ART_PLAN.md, PO-001.md, ADR-001.md and the seed bibliography.
+
+### Research performed
+- Searched official standards, institutional sources, publisher records and project documentation for FMI, Modelica, DEVS, HLA, digital twins, OMEGAC, event sourcing, persistent data structures, provenance, SHACL, agent-based modelling, Ptolemy II and VVUQ.
+- Opened and inspected official FMI 3.0, Modelica 3.6, W3C PROV-DM, SHACL, OMEGAC publisher record, NIST digital-twin interoperability record, IEEE HLA 2025, Mesa stable docs, AWS event-sourcing guidance and W3C PROV-CONSTRAINTS.
+- Checked official FMI 3.0.2 version metadata and IEEE HLA 1516-2025 family publication metadata.
+- Consulted DEVS formal descriptions and xDEVS documentation; full foundational literature review remains pending.
+- Distinguished direct inspection from abstract/metadata-only discovery in the evidence register.
+
+### Work completed
+1. Added docs/research/PRIOR_ART_REVIEW-001.md with area-by-area overlap analysis, comparison matrix, contradicted novelty claims, candidate gap and explicit limitations.
+2. Added research/EVIDENCE_REGISTER.md with 24 evidence entries and inspection-depth labels.
+3. Added docs/research/RESEARCH-METHOD-001.md with search, inclusion/exclusion, extraction, quality and stopping protocols.
+4. Added docs/research/RESEARCH_QUESTIONS-001.md with research questions, falsifiable hypotheses, operational definitions, baselines and experiment principles.
+5. Added docs/research/RISK_REGISTER-001.md with 17 research/engineering risks.
+6. Added docs/specifications/PO-002-ARTIFACT-AND-EXECUTION-MODEL.md proposing separation of immutable model artifacts, execution records, snapshots, events, branches, compositions and experiments.
+7. Expanded research/bibliography.md with official standards, systems, papers and candidate sources.
+8. Updated docs/DECISIONS.md with D-009 (no broad novelty/category claim), D-010 (proposed separation of artifact/execution entities) and D-011 (defer SPL absent measured advantage).
+9. Updated CURRENT_STATE.md and README.md to reflect the narrower candidate research direction and current evidence.
+
+### Provisional conclusions
+- Current evidence contradicts broad claims that executable model objects, formal execution semantics, model composition, state save/restore, event replay, persistent versions, provenance or graph validation are individually new.
+- A possible contribution remains an integrated, portable simulation experiment-artifact and conformance layer; this is not established as novel.
+- The original PO tuple likely conflates objects with different lifecycles; PO-002 is a proposal, not an accepted normative specification.
+- Scenario branching must not be confused with causal counterfactual inference.
+- SPL should remain deferred pending evidence of a measurable advantage.
+
+### Work not completed
+No exhaustive database-based systematic review, PRISMA process, full citation chaining, complete full-text review, clause-by-clause FMI/HLA audit, formal proof, implementation, benchmark, conformance test or independent peer review was completed. Some entries are abstract/metadata-only and are labelled accordingly. No final go/no-go decision was made.
+
+### New/updated repository commits
+- Prior-art review added: 0500ea492ad831c7bb5f8aa782132106b8c41f81
+- Evidence register added: ec81ed38829f2cc825d9bba64758d7868b71b38a
+- PO-002 proposal added: 25c2dc62647db669289fdcb2566b523469e6ac97
+- Research method added: 4ba943b8262f3ba526387807d381b3f65c9fdbaa
+- Research questions/hypotheses added: e7138973ca397f3e5e7a0e5c6a32bd3c4b481322
+- Risk register added: 873cb6486ce9764c96f5cb3761b3b40a6212f36d
+- Bibliography updated: 328ee041e1f7d3b6e5b6f71d10b269c59fc375bc
+- Decision register updated: 636e489f8346ab219d08c69149f61b3aef61e198
+- Current state updated: 2a59cafae89152c240eadf538c000a9e5ded72fc
+- README updated: f6b8cd5a8a3a57cfc6ca2b41d1fac31aca01f767
+
+### Next actions
+1. Continue full-text reading and citation chaining for the highest-overlap standards/papers.
+2. Review RO-Crate, CWL, workflow provenance, reproducible builds, content-addressed storage and Merkle DAGs.
+3. Audit FMI 3.0.2 snapshot compatibility clauses and HLA federation semantics.
+4. Examine strong simulation baselines and checkpoint/branch support.
+5. Refine PO-002 into a formal protocol only if the gap survives.
+6. Define a minimum two-runtime experiment and pre-registered metrics.
