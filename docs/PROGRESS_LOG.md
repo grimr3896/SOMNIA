@@ -524,3 +524,45 @@ No new research or architecture decision. D-012 through D-016 remain unchanged. 
 - Updated the dependency execution kit to reflect the zero-run status.
 - Workflow commit: `6b43d0dca201f934f12bf9d06112eccfaa5666dd`.
 - Dependency-kit CI-status update: `fbbe135f0e83fed6575cf00fc2a560c48391da1a`.
+
+
+## 2026-12-07 — Research execution update 003
+
+### Objective
+Execute as much as possible of the seven remaining M1 requirements without beginning SOMNIA product implementation.
+
+### Repository and environment checks
+- Verified live `main` HEAD before the update: `956baa1b9d942d884921e9a7a70eb8ee15f85a03`.
+- Read the current state, decision register, progress log, experiment harness, DEVS addendum, patent screen and dependency execution kit.
+- Attempted to inspect the connected browser context for authenticated institutional database sessions. Browser connector rejected access because this chat did not originate from the connected browser context. No credentials were requested or handled.
+
+### Research performed
+- Rechecked official Scopus advanced-search and export guidance, Web of Science Core Collection field tags, IEEE Xplore export guidance and ACM Digital Library citation-export guidance. No authenticated database searches or exports were possible.
+- Located the full indexed PDF of Zeigler, Praehofer and Kim (2000), second edition. The text extraction returned front matter and table of contents, not full chapter text; this was recorded as located but unread. Reconfirmed the 1984 and 1987 publisher records and access restrictions.
+- Rechecked official IEEE SA records for IEEE 1516-2025 and IEEE 1516.1-2025, FMI 3.0.2 state/serialization clauses, WRROC 0.6 Process/Workflow Run Crate profiles and CWLProv's authoritative repository.
+- Expanded public patent claim/family examination for US8296119B2, US8397220B1/US8856756B2, JP2015121847A, WO2020146011A1, US20250068813A1 and US8276127B2. This remains a targeted public screen, not an official-register exhaustive search or legal opinion.
+
+### Actual experiment result — requirement 5
+GitHub Actions run `47944346680` (workflow `Checkpoint lab smoke tests`) completed successfully:
+- Runner: Ubuntu 26.04.1 LTS, x86_64.
+- Python 3.13.18; Docker Engine 29.4.2.
+- Mesa 3.5.4 and SerializableSimpy 0.0.3.
+- Mesa deterministic continuation: 20-step uninterrupted baseline matched a 7-step checkpoint + restore + 13-step continuation in final counter and model-owned PRNG state.
+- SerializableSimpy deterministic continuation: uninterrupted tick trace to time 20 matched checkpoint at time 7 + restore + continuation to time 20.
+- CI log explicitly reported PASS for both tests and successful completion.
+
+This is the first observed two-runtime experiment result. Each runtime used its own pickle-based checkpoint/restore path. It is not a cross-runtime transfer test, distributed checkpoint test, portability test or scientific reproducibility proof. The test ran once and has no performance metrics.
+
+### Benchmark status — requirement 6
+No benchmark was performed. The smoke test is functional only. No repeated-trial timing distributions, storage measurements, memory overhead, throughput, CPU cost or comparison to native baselines were recorded. No benchmark implementation was added.
+
+### External review — requirement 7
+No external researcher or patent counsel was contacted or engaged. No independent report or legal opinion exists. Fees, conflicts, availability and professional scope remain to be agreed.
+
+### Documentation written
+- Added `docs/research/RESEARCH-EXECUTION-UPDATE-003.md` with status, source links, experiment details and explicit non-claims.
+- Updated `docs/CURRENT_STATE.md` and this progress log.
+- No product/runtime/language/adapter implementation or new experiment software was built.
+
+### Verified commits
+- Execution update report: `3e57cde66a718e0bd554a593e88be47bb8025d90`.
