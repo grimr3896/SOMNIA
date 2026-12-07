@@ -98,3 +98,27 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 67. Leo, S. et al. (2024). “Recording provenance of workflow runs with RO-Crate.” *PLOS ONE*, 19(9), e0309210. DOI: https://doi.org/10.1371/journal.pone.0309210
 68. Khan, F. Z. et al. (2019). “Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv.” *GigaScience*, 8(11), giz095. DOI: https://doi.org/10.1093/gigascience/giz095
 
+
+
+## RTI product and checkpoint-interchange sources (2026-12-07)
+
+69. MAK Technologies. MAK RTI specifications and release history (MAK RTI 5.0.1, December 2025): https://www.mak.com/?catid=30&id=56%3Amak-rti-specs&view=article
+70. MAK Technologies. MAK RTI capabilities, HLA editions and interoperability: https://www.mak.com/mak-one/tools/mak-rti/capabilities
+71. Portico Project. IEEE 1516-2010 Java API status, including federation save/restore methods: https://timpokorny.github.io/public/documentation/developer/apistatus/ieee1516e/java.html
+72. Portico Project. API status overview: https://timpokorny.github.io/public/documentation/developer/apistatus/index.html
+73. OpenRTI. README and implementation status (Save/Restore unavailable): https://github.com/onox/OpenRTI
+74. NASA. TrickHLA releases and checkpoint/restore hooks: https://github.com/nasa/TrickHLA/releases
+75. DMTCP. Quick Start and checkpoint image/restart procedure: https://dmtcp.github.io/quick-start.html
+76. DMTCP. News/release notes, including 4.0.0 breaking checkpoint-image format: https://dmtcp.github.io/news.html
+77. CRIU. Checkpoint and Restore Architecture: https://github.com/checkpoint-restore/criu/blob/criu-dev/Documentation/under-the-hood/checkpointrestore.md
+78. CRIU. Supported architectures: https://criu.org/Supported_architectures
+79. OpenGoSim. Cirrus CHECKPOINT/RESTART documentation: https://docs.opengosim.com/cirrus/reference/checkpoint.html
+80. Mosaik 3.7.1. Simulator API: https://mosaik.readthedocs.io/en/latest/mosaik-api/index.html
+81. Mosaik 3.7.1. Scenario API and simulator reset limitation: https://mosaik.readthedocs.io/en/latest/api_reference/mosaik.scenario.html
+82. Modelica Association. FMI 3.0.2: https://fmi-standard.org/docs/3.0.2/
+83. Modelica Association. FMI 3.0 Co-Simulation algorithm and state features: https://fmi-standard.org/docs/3.0/
+84. Modelica Association. FMI Implementers' Guide: https://modelica.github.io/fmi-guides/main/fmi-guide/
+85. INTO-CPS. Foundations for FMI Co-Modelling, including rollback monitor using FMU state: https://into-cps.org/fileadmin/into-cps.org/Filer/D2.2d_Foundations_for_FMI_CoModelling.pdf
+86. RO-Crate. JSON-LD extension and profile guidance (RO-Crate 1.2): https://www.researchobject.org/ro-crate/specification/1.2/appendix/jsonld
+87. Workflow Run RO-Crate. Official overview and profile collection: https://www.researchobject.org/workflow-run-crate/
+88. Common Workflow Language project. CWLProv authoritative profile repository: https://github.com/common-workflow-language/cwlprov
