@@ -120,3 +120,29 @@ Evidence levels remain source-specific. No RTI or co-simulation stack was instal
 | E-082 | PRISMA 2020 | Official statement/checklist overview | Reporting framework identified; SOMNIA has not completed a PRISMA flow or authenticated database searches. |
 
 Evidence levels remain source-specific. No commercial system was installed or benchmarked. No institutional database export or exhaustive patent landscape was produced.
+
+## 2026-12-07 — Additional foundational DEVS, standards, database-access and patent work
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-083 | Kim & Zeigler (1987), “The DEVS Formalism: Hierarchical, Modular Systems Specification in an Object Oriented Framework” | Full 1987 Winter Simulation Conference paper, pp. 559–564 | DEVS-Scheme class architecture, atomic/coupled models, simulator/coordinator processors, kernel models, hierarchy, closure under coupling and isomorphism examined in full. |
+| E-084 | Concepcion & Zeigler (1988), “DEVS Formalism: A Framework for Hierarchical Model Development” | Full 14-page IEEE TSE paper | Extended DEVS component model, elapsed-time state, transition functions, generic synchronizer/delay/abstractor/projector/selector/replicator components, coupling and distributed simulation methodology examined. |
+| E-085 | Chow (1996), “Parallel DEVS: A Parallel, Hierarchical, Modular Modeling Formalism and its Distributed Simulator” | Full 13-page Transactions of the SCS paper | P-DEVS confluent transition, bags, simultaneous events, INT/EXT/CONF/UN sets, closure under coupling and distributed abstract simulator examined. |
+| E-086 | Zeigler (1976), Theory of Modelling and Simulation | Google Books/Open Library metadata and preview status | Full 435-page book not available in current environment; not read in full. |
+| E-087 | Zeigler (1984), “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames” | Publisher metadata/abstract and access check | Full article inaccessible. A misattributed ResearchGate PDF was rejected after verifying it was a 2019 book chapter, not the 1984 article. |
+| E-088 | Zeigler (1987), “Hierarchical, modular discrete-event modelling in an object-oriented environment” | Publisher metadata/abstract and references | Full article restricted; not read. Do not confuse with Kim & Zeigler 1987 WSC paper. |
+| E-089 | SSP 2.0.1 | Official normative clauses 1.2.4, 1.3, 2.1, 2.2, 2.3, 3, 5.1.1 | Confirms core SSP excludes solver/master execution-specific settings; layered standards and annotation/extra-file extension mechanisms; URI references, content addressing and system package. No core universal checkpoint protocol. |
+| E-090 | IEEE 1516-2025 family | IEEE SA public standard record | Current 1516-2025 active, supersedes 1516-2010; 1516.1-2025 specifies RTI interfaces. Full normative text is subscription/purchase gated and was not audited clause-by-clause. |
+| E-091 | RO-Crate 1.2 Profiles and JSON-LD extension | Official normative pages | Profile vocabulary extensions and JSON-LD contexts are supported; stable versioned URIs and custom DefinedTerm/rdfs:Class/rdf:Property patterns documented. |
+| E-092 | WRROC 0.6 profile collection | Official Process Run, Workflow Run and Provenance Run profiles | Confirms three profile granularities and provenance coverage; no runtime checkpoint payload semantics or restore validation contract. |
+| E-093 | US8296119B2, “Saving and restarting discrete event simulations” | Public patent abstract, description and claims | Direct prior art for saving process/application-thread state and restarting discrete-event simulations from checkpoint files. |
+| E-094 | US8397220B1 / US8856756B2, “Simulation control techniques” | Public patent records and claims/description | SystemC simulation checkpoint with peer processes, user code modules, IPC channels, debugger/visualization connections and resource restoration. |
+| E-095 | JP2015121847A, “Distributed Simulation System” | Public patent record and abstract/description | Distributed federate and RTI checkpoint/log restore to a selected destination time; original-language and family legal review remain. |
+| E-096 | WO2020146011A1 / US11429379B2 / EP3891613B1 / CN113454606B | Public patent family record and claims | Checkpoint recovery between different compiled executable versions; family has several jurisdictions. Legal scope not assessed. |
+| E-097 | US20250068813A1, “Co-simulation supporting save and restart of diverse simulators” | Public patent abstract, description and claims 1–18 | Coordinated restart of cycle-based and event-based simulators from respective native checkpoints/snapshots. Not a universal scientific provenance/checkpoint interchange standard. |
+| E-098 | US8276127B2, reverse execution of a simulation | Public patent abstract and claims | Restore prior simulation checkpoint, replay forward and restore prior break/watch point; adjacent prior art for replay/debugging. |
+| E-099 | EPO Espacenet and WIPO PATENTSCOPE | Official resource documentation | Global patent search systems and CPC/IPC/keyword/family resources identified. No exhaustive classification/family search executed. |
+| E-100 | Runtime experiment environment | Python/container inspection and pip attempt | No SimPy, salabim, Mesa, PyPDEVS, xDEVS, FMPy, PyFMI or OMSimulator bindings preinstalled. pip install SimPy/salabim failed due DNS/package-index network failure. No runtime experiment executed. |
+| E-101 | Scopus/WoS/IEEE/ACM search access | Official help/API syntax documentation and browser access attempt | Search syntax documented, but no authenticated institutional session, IEEE API key or export access; no authenticated database query/results claimed. |
+
+Evidence levels remain source-specific. No patent legal opinion, independent expert review, database export or actual two-runtime checkpoint benchmark was produced.
