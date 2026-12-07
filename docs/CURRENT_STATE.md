@@ -171,3 +171,36 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 
 ### Latest verified research handoff commit
 `8d87c01fdd79c30032bf80bdafe5931850eed16e` — expert/legal review protocol and current progress handoff. The final state-file commit follows this entry.
+
+
+## 2026-12-07 — Practical dependency execution kit
+
+### Work prepared
+- Added `docs/research/DEPENDENCY-EXECUTION-KIT-001.md` with exact authenticated database export handoff instructions, processing plan, a two-runtime environment proposal, and named technical-review/patent-counsel leads with scopes.
+- Added `experiments/checkpoint-lab/` containing a pinned Python container recipe (Mesa 3.5.4 and SerializableSimpy 0.0.3), runtime-specific checkpoint/restore smoke tests, and explicit safety/validity limitations.
+- Verified the current public institutional contact profiles for three technical-review candidates: Gabriel Wainer (Carleton), Hessam Sarjoughian (Arizona State) and Hans Vangheluwe (Antwerp).
+- Identified Nairobi patent/IP practice leads from public ARIPO and firm materials; they are candidates for conflict checks and qualification verification, not endorsed counsel.
+
+### Current status of the three dependencies
+1. **Academic access — prepared, not obtained.** Frozen Q1–Q6 searches and export instructions are ready. Authenticated sessions and raw Scopus/WoS/IEEE/ACM exports remain outstanding.
+2. **Experiment environment — recipe prepared, not provisioned or run.** A Dockerfile and two runtime-specific smoke tests are in the repository. This host has no Docker/Podman and package-index access failed in the prior attempt. No package installation, image build, restore test or benchmark is claimed.
+3. **Independent review — candidate shortlist and work scope prepared, not engaged.** No invitations have been sent, no reviewer has accepted, and no legal opinion exists. Patent counsel must pass registration/standing checks and conflict checks before receiving confidential materials.
+
+### Research implications / constraints
+- Mesa model pickling and SerializableSimpy environment serialization provide a plausible first pair for independent runtime-specific checkpoint tests. They do not establish cross-runtime checkpoint interchange or universal portability.
+- Python pickle is unsafe for untrusted payloads; only trusted experiment artifacts may be restored.
+- No external outreach was sent because the appropriate first-contact messages and disclosure boundaries should be approved before sending. No access, machine, engagement or fee has been booked.
+- M1 remains open; D-012 through D-016 remain in force. No new product/runtime/language implementation is authorized by this experiment harness.
+
+### Next actions
+1. Obtain the four authenticated database export sets and metadata file using the execution kit.
+2. Run the Docker build on a Docker-capable host/CI runner with PyPI access; preserve build logs, image digest, package hashes and test failures.
+3. Approve and send separate technical-review and patent-counsel first-contact invitations; record replies and conflicts.
+4. After technical review/counsel accept, share the scoped research pack under agreed confidentiality terms.
+
+### Latest verified commits
+- Dependency execution kit: `7e8ac7a7c32ec7154b5f188ded86d9db527e56b5`
+- Experiment requirements: `a5127ac6ad09e66fef60a01ec8ae426c1901deaa`
+- Experiment Dockerfile: `aaab13b6144fec44ea45cfb5503d4c69e1f1c8cf`
+- Experiment smoke tests: `eeaf03f51f9cbab5768fe11b53cda643a529aa10`
+- Experiment README: `1e066d67e0316eb0cb6744efe33553fa32c7f0df`
