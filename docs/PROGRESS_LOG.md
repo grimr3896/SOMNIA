@@ -131,3 +131,56 @@ No exhaustive database-based systematic review, PRISMA process, full citation ch
 4. Examine strong simulation baselines and checkpoint/branch support.
 5. Refine PO-002 into a formal protocol only if the gap survives.
 6. Define a minimum two-runtime experiment and pre-registered metrics.
+
+
+## 2026-12-07 — Extended research, formal semantics and provisional feasibility gate
+
+### User objective
+Complete as much as possible of the requested DEVS, FMI 3.0.2, causal/probabilistic programming, workflow provenance, content-addressing, simulation-platform, citation tracing, systematic search, formal semantics, benchmark and novelty/feasibility research.
+
+### Repository sources read
+Read CURRENT_STATE, DECISIONS, SESSION_PROTOCOL, MASTER_PLAN, PROGRESS_LOG, PO-002, RESEARCH-METHOD-001, RESEARCH_QUESTIONS-001 and EVIDENCE_REGISTER.
+
+### Web research actually performed
+- DEVS: inspected accessible full Vangheluwe formalism PDF through atomic/coupled definitions, closure, abstract simulator and P-DEVS; inspected Goldstein/Wainer/Khan chapter, 2025 closure paper, 1976 book metadata, 1984 article metadata and Chow 1996 PDF excerpts.
+- FMI: opened official FMI 3.0.2 specification and examined state capture/restore/serialization functions, capability flags, state machine, clocks, model description and version compatibility principles.
+- Causal/probabilistic: read accessible full OMEGAC paper PDF across semantics, random variables, interventions, examples, limitations and references; searched Gen, Stan, Pyro and SCM literature.
+- Workflow provenance: inspected RO-Crate specification navigation/introduction, WRROC overview/requirements, CWL specification, CWLProv profile and Leo et al. 2024 publication abstract.
+- Content addressing/builds: inspected IPFS Merkle DAG/CID docs, Nix derivation/build docs, Bazel hermeticity/cache docs and Reproducible Builds/SOURCE_DATE_EPOCH documentation.
+- Platform comparisons: reviewed official AnyLogic snapshots/experiments, Repast batch reference, SimPy environment/monitoring, Simulink state logging, OpenModelica FMI guide and Ptolemy II overview/formal semantics.
+- Citation chaining: extracted backward/related DEVS references and OMEGAC related-work references; followed WRROC implementation/community links. Complete forward citation graph not available.
+- Systematic search: performed structured multi-query searches across indexed publisher, standards, institutional and official-project sources. Authenticated Scopus, Web of Science, ACM DL and IEEE Xplore result exports were not available; no PRISMA review is claimed.
+
+### New documentation
+- DEVS-FULL-REVIEW-001.md
+- FMI-3.0.2-STATE-COMPATIBILITY-REVIEW.md
+- CAUSAL-PROBABILISTIC-SYSTEMS-REVIEW.md
+- WORKFLOW-PROVENANCE-REVIEW.md
+- CONTENT-ADDRESSING-REPRODUCIBLE-BUILDS-REVIEW.md
+- SIMULATION-PLATFORM-COMPARISON-001.md
+- FORMAL-SEMANTICS-001.md
+- BENCHMARK-PROTOCOL-001.md
+- SYSTEMATIC-SEARCH-LOG-001.md
+- NOVELTY-FEASIBILITY-ASSESSMENT-001.md
+
+Updated evidence register and bibliography; added D-012 provisional research gate recommendation.
+
+### Key findings
+1. DEVS already formalizes state, transition, time, event scheduling, hierarchy, coupling, closure, model/simulator separation and experimental frames.
+2. FMI 3.0.2 supports complete FMU state capture/restore and optional byte serialization when capability flags are set; general serialized-state compatibility is same FMU/same execution platform. Cross-platform and cross-version portability is implementation-dependent.
+3. OMEGAC formalizes causal counterfactuals through a do operator and evidence conditioning; a SOMNIA scenario fork is not automatically a causal counterfactual.
+4. RO-Crate/WRROC/CWLProv/PROV cover research packaging and workflow-run provenance; CWL covers portable workflow descriptions.
+5. Git/IPFS/Nix/Bazel cover content addressing, dependency graphs and reproducible build infrastructure.
+6. AnyLogic, Simulink and FMI/OpenModelica already offer important state/snapshot capabilities; Ptolemy II is strong prior art for heterogeneous composition.
+7. Broad Possibility Computing category claim and new general-purpose runtime/language are no-go on current evidence. A narrow simulation artifact/conformance layer remains a conditional research hypothesis, especially around coordinated global snapshots/branches and explicit compatibility/provenance across heterogeneous runtime participants.
+
+### Work not completed
+No authenticated academic database export or complete PRISMA workflow; no full primary DEVS 1976/1984/1987/1996 text review; no full HLA distributed checkpoint/rollback audit; no full WRROC/CWLProv normative clause audit; no full code-level Repast/SimPy/Ptolemy checkpoint audit; no patent search; no implementation, benchmark run, formal proof or independent review.
+
+### Next actions
+1. Audit HLA federation save/restore/rollback and distributed checkpointing.
+2. Complete full DEVS primary-source reading and citation chaining.
+3. Complete WRROC/CWLProv profile-level audit.
+4. Obtain institutional database access and run reproducible database searches/export/screening.
+5. Refine scoped requirement gap before prototype.
+6. Run benchmark only after baseline adapter exists; no results are claimed.
