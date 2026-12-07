@@ -171,3 +171,28 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 129. Clarivate. Web of Science Core Collection search fields: https://webofscience.zendesk.com/hc/en-us/articles/26916258216209-Web-of-Science-Core-Collection-Search-Fields
 130. IEEE Xplore Metadata API search documentation: https://developer.ieee.org/docs/read/Searching_the_IEEE_Xplore_Metadata_API
 131. ACM Digital Library advanced search guide: https://library-guides.ucl.ac.uk/ACM-Digital-Library/advanced-search
+
+
+## Additional execution, standards, patent and source-access records (2026-12-07)
+
+132. Zeigler, B. P., Praehofer, H. and Kim, T. G. (2000). *Theory of Modeling and Simulation: Integrating Discrete Event and Continuous Complex Dynamic Systems*, 2nd ed. Academic Press. Indexed PDF copy discovered (full text not extracted/read): https://static.aminer.org/pdf/PDF/000/003/706/theory_of_modeling_and_simulation.pdf. Publisher contents record: https://www.educate.elsevier.com/book/details/9780080519098
+133. Elsevier Scopus Support. “How do I export documents from Scopus?” (updated 2026-10-16): https://www.elsevier.support/scopus/answer/how-do-i-export-documents-from-scopus
+134. Clarivate. Web of Science Core Collection Advanced Search Field Tags: https://webofscience.zendesk.com/hc/en-us/articles/26916347018257-Web-of-Science-Core-Collection-Advanced-Search-Field-Tags
+135. IEEE Xplore Help. Search Results Page and export/download actions: https://ieeexplore.ieee.org/Xplorehelp/searching-ieee-xplore/search-results-page
+136. University College London Library. IEEE Xplore export/save guide: https://library-guides.ucl.ac.uk/IEEE-Xplore/exporting-saving
+137. University College London Library. ACM Digital Library export/save guide: https://library-guides.ucl.ac.uk/ACM-Digital-Library/exporting-and-saving-results
+138. IEEE SA. IEEE 1516.1-2025 Federate Interface Specification record: https://standards.ieee.org/ieee/1516.1/6688/
+139. IEEE SA. IEEE 1516-2025 Framework and Rules record: https://standards.ieee.org/ieee/1516/6687/
+140. FMI Standard. Functional Mock-up Interface 3.0.2, state capture and serialization functions: https://fmi-standard.org/docs/3.0.2/
+141. Workflow Run RO-Crate. Process Run Crate profile 0.6: https://www.researchobject.org/workflow-run-crate/profiles/0.6/process_run_crate/
+142. Workflow Run RO-Crate. Workflow Run Crate profile 0.6: https://www.researchobject.org/workflow-run-crate/profiles/0.6/workflow_run_crate/
+143. Common Workflow Language. CWLProv PROV profile and repository: https://github.com/common-workflow-language/cwlprov/blob/main/prov.md
+144. GitHub Actions. SOMNIA checkpoint lab workflow run 47944346680, successful one-run smoke test: https://github.com/grimr3896/SOMNIA/actions/runs/47944346680
+145. GitHub. SOMNIA checkpoint lab workflow: https://github.com/grimr3896/SOMNIA/blob/main/.github/workflows/checkpoint-lab.yml
+146. GitHub. SOMNIA runtime-specific checkpoint smoke harness: https://github.com/grimr3896/SOMNIA/blob/main/experiments/checkpoint-lab/checkpoint_smoke.py
+147. Google Patents. WO2020146011A1, “Software checkpoint-restoration between distinctly compiled executables,” claims and family record: https://patents.google.com/patent/WO2020146011A1/en
+148. Google Patents. US8276127B2, “Devices, methods and computer program products for reverse execution of a simulation,” claims and family record: https://patents.google.com/patent/US8276127B2/en
+149. Google Patents. US8296119B2, “Saving and restarting discrete event simulations,” claims and family record: https://patents.google.com/patent/US8296119B2/en
+150. Google Patents. JP2015121847A, “Distributed Simulation System,” claims and family record: https://patents.google.com/patent/JP2015121847A/en
+151. Google Patents. US8397220B1, “Simulation control techniques,” claims and family record: https://patents.google.com/patent/US8397220B1/en
+152. Google Patents. US8856756B2, “Simulation control techniques,” claims and family record: https://patents.google.com/patent/US8856756B2/en
