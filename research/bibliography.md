@@ -122,3 +122,25 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 86. RO-Crate. JSON-LD extension and profile guidance (RO-Crate 1.2): https://www.researchobject.org/ro-crate/specification/1.2/appendix/jsonld
 87. Workflow Run RO-Crate. Official overview and profile collection: https://www.researchobject.org/workflow-run-crate/
 88. Common Workflow Language project. CWLProv authoritative profile repository: https://github.com/common-workflow-language/cwlprov
+
+## Digital twin, systems engineering, SSP, experiment management and patent sources (2026-12-07)
+
+89. Modelica Association Project. System Structure and Parameterization (SSP) 2.0.1, current official specification: https://ssp-standard.org/docs/main/ and https://ssp-standard.org/docs/2.0.1/
+90. Modelica Association. Modelica Language Specification 3.6 (2023): https://specification.modelica.org/maint/3.6/
+91. Object Management Group. SysML v2 Specifications: https://www.omg.org/spec/SysML and https://sysml.org/sysml-v2/specs/
+92. Industrial Digital Twin Association. Asset Administration Shell Specifications: https://industrialdigitaltwin.org/en/content-hub/aasspecifications
+93. Eclipse BaSyx. AAS Repository documentation: https://wiki.basyx.org/en/latest/content/user_documentation/basyx_components/go/aas_repository/index.html
+94. Eclipse Ditto. Overview and API documentation: https://eclipse.dev/ditto/ and https://eclipse.dev/ditto/httpapi-overview.html
+95. AWS. AWS IoT TwinMaker documentation: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/
+96. Alliance for OpenUSD. USD Core Specification: https://aousd.org/usd-core-specification/
+97. NVIDIA. Omniverse documentation: https://docs.nvidia.com/omniverse/
+98. Bors et al. (2024). “Survey on open-source digital twin frameworks – A case study approach.” Software: Practice and Experience. DOI: https://doi.org/10.1002/spe.3305
+99. “Runtime composition in dynamic system of systems: A systematic review of challenges, solutions, tools, and evaluation methods” (2025). DOI: https://doi.org/10.1016/j.jss.2025.112661
+100. Reif, J. et al. (2025). “An Expert Survey on Models and Digital Twins.” https://arxiv.org/abs/2506.17313
+101. NIST. Frechette, S., Shao, G. and Pease, M. (2026). Digital Twins Workshops Summary Report, NISTIR 8620. DOI: https://doi.org/10.6028/NIST.IR.8620
+102. DVC. Experiment Management and Comparing Experiments: https://doc.dvc.org/user-guide/experiment-management and https://doc.dvc.org/user-guide/experiment-management/comparing-experiments
+103. MLflow. Tracking: https://mlflow.org/docs/latest/tracking/
+104. IBM. US20250068813A1, “Co-simulation supporting save and restart of diverse simulators” (published 2025-02-27; application US18/453,060): https://patents.google.com/patent/US20250068813A1/en
+105. USPTO. Patent Public Search: https://www.uspto.gov/patents/search/patent-public-search/
+106. WIPO. PATENTSCOPE: https://www.wipo.int/en/web/patentscope/
+107. PRISMA. PRISMA 2020 statement and checklists: https://www.prisma-statement.org/prisma-2020
