@@ -168,3 +168,6 @@ The latest completed research artifacts are the final desk-based assessment and 
 M1 remains open. Do not claim the requested tasks are complete until their evidence and deliverables are recorded.
 
 - Added docs/research/INDEPENDENT-EXPERT-AND-LEGAL-REVIEW-PROTOCOL-001.md defining reviewer qualifications, review questions, conflicts, written evidence and patent-counsel scope. No external review has been obtained.
+
+### Latest verified research handoff commit
+`8d87c01fdd79c30032bf80bdafe5931850eed16e` — expert/legal review protocol and current progress handoff. The final state-file commit follows this entry.
