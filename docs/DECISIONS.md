@@ -64,3 +64,10 @@ Decisions are preserved as history. Supersede rather than silently rewrite. Prop
 **Date:** 2026-12-07  
 **Decision:** Do not design or implement SPL until a measured advantage over existing languages plus manifests/APIs is demonstrated.  
 **Rationale:** Modelica, DEVS and existing host languages already cover substantial modelling semantics.
+
+## D-012 — Reject broad Possibility Computing category claim; conditional narrow prototype
+**Status:** Provisional research gate recommendation  
+**Date:** 2026-12-07  
+**Decision:** No-go on claiming a new computing category, creating a general-purpose modelling language, or building a new general-purpose simulation runtime on current evidence. Conditional go only for a narrow simulation experiment interoperability/conformance prototype after remaining prior-art gaps (especially HLA/distributed checkpointing and WRROC/CWLProv) are audited.  
+**Rationale:** DEVS, FMI, Modelica, Ptolemy II, AnyLogic, Simulink, RO-Crate/WRROC/CWLProv, PROV, Git/IPFS/Nix/Bazel and OMEGAC/SCMs already cover most of the proposed feature set.  
+**Reconsider when:** A full systematic review and strong-baseline prototype demonstrate a measurable uncovered problem.  
