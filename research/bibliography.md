@@ -79,3 +79,22 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 52. Common Workflow Language specification: https://www.commonwl.org/specification/
 53. Workflow Run RO-Crate: https://www.researchobject.org/workflow-run-crate/
 54. RO-Crate specification 1.2 and 1.3: https://www.researchobject.org/ro-crate/specification/1.2/introduction.html and https://www.researchobject.org/ro-crate/specification/1.3/
+
+
+## Distributed checkpointing and workflow provenance additions (2026-12-07)
+
+55. IEEE. IEEE Std 1516-2025, *HLA Framework and Rules*. Official catalogue: https://standards.ieee.org/ieee/1516/6687/
+56. IEEE. IEEE Std 1516.1-2025, *HLA Federate Interface Specification*. Official catalogue: https://standards.ieee.org/ieee/1516.1/6688/
+57. Chandy, K. M. and Lamport, L. (1985). “Distributed Snapshots: Determining Global States of Distributed Systems.” *ACM Transactions on Computer Systems*, 3(1), 63–75. DOI: https://doi.org/10.1145/214451.214456. Full text: https://lamport.azurewebsites.net/pubs/chandy.pdf
+58. Jefferson, D. R. (1985). “Virtual Time.” *ACM Transactions on Programming Languages and Systems*, 7(3), 404–425. DOI: https://doi.org/10.1145/3916.3988
+59. Elnozahy, E. N., Alvisi, L., Wang, Y.-M. and Johnson, D. B. (2002). “A Survey of Rollback-Recovery Protocols in Message-Passing Systems.” *ACM Computing Surveys*, 34(3), 375–408. DOI: https://doi.org/10.1145/568522.568525
+60. Lai, T. H. and Yang, T. H. (1987). “On Distributed Snapshots.” *Information Processing Letters*, 25, 153–158. DOI: 10.1016/0020-0190(87)90125-6
+61. Santoro, A. and Quaglia, F. (2006). “Transparent State Management for Optimistic Synchronization in the High Level Architecture.” *SIMULATION*, 82(1). DOI: https://doi.org/10.1177/0037549706065350
+62. Workflow Run RO-Crate Working Group. Process Run Crate 0.6: https://www.researchobject.org/workflow-run-crate/profiles/0.6/process_run_crate/
+63. Workflow Run RO-Crate Working Group. Workflow Run Crate 0.6: https://www.researchobject.org/workflow-run-crate/profiles/0.6/workflow_run_crate/
+64. Workflow Run RO-Crate Working Group. Provenance Run Crate 0.6: https://www.researchobject.org/workflow-run-crate/profiles/0.6/provenance_run_crate/
+65. Workflow Run RO-Crate Working Group. Profile collection and overview: https://www.researchobject.org/workflow-run-crate/profiles/
+66. Common Workflow Language project. CWLProv profile repository (README, BagIt, Research Object and PROV): https://github.com/common-workflow-language/cwlprov
+67. Leo, S. et al. (2024). “Recording provenance of workflow runs with RO-Crate.” *PLOS ONE*, 19(9), e0309210. DOI: https://doi.org/10.1371/journal.pone.0309210
+68. Khan, F. Z. et al. (2019). “Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv.” *GigaScience*, 8(11), giz095. DOI: https://doi.org/10.1093/gigascience/giz095
+
