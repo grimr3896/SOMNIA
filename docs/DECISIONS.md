@@ -44,3 +44,23 @@ Decisions are preserved as history. Supersede rather than silently rewrite. Prop
 **Status:** Accepted  
 **Decision:** GitHub is the source of truth. At each session start, read current state and relevant docs. After each material decision, update docs and commit. Update the handoff before ending.  
 **Rationale:** Preserve continuity, rationale and reproducibility across sessions.
+
+## D-009 — No new-category or broad novelty claim at present
+**Status:** Accepted research constraint  
+**Date:** 2026-12-07  
+**Decision:** SOMNIA must not claim that Possibility Computing is a new computing category or that its proposed feature set is novel on current evidence.  
+**Rationale:** Initial review identified direct prior art in FMI, DEVS, Modelica, HLA, OMEGAC, event sourcing, persistent data structures, W3C PROV and SHACL.  
+**Reconsider when:** A reproducible systematic review and comparative evidence establish a precise contribution.
+
+## D-010 — Separate model artifacts from executions and branches
+**Status:** Proposed; awaiting user confirmation / further formal review  
+**Date:** 2026-12-07  
+**Decision under consideration:** Separate immutable Model Artifact, Execution Record, State Snapshot, Event Record, Branch Record, Composition Record and Experiment Record rather than treating all as mutable fields of one PO tuple.  
+**Rationale:** These entities have different identity, immutability and lifecycle requirements.  
+**Evidence:** Proposed in docs/specifications/PO-002-ARTIFACT-AND-EXECUTION-MODEL.md. Not yet implemented or formally proven.
+
+## D-011 — Defer SPL
+**Status:** Proposed continuation of existing conditional policy  
+**Date:** 2026-12-07  
+**Decision:** Do not design or implement SPL until a measured advantage over existing languages plus manifests/APIs is demonstrated.  
+**Rationale:** Modelica, DEVS and existing host languages already cover substantial modelling semantics.
