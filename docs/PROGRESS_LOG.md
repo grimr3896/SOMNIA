@@ -397,3 +397,13 @@ Added docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md. This is the final desk-
 
 - Added docs/research/REMAINING-RESEARCH-ACCESS-GATES-001.md to make every remaining access-dependent research task executable and auditable. It records database search blocks, screening rules, foundational DEVS sources, SSP/WRROC/FMI/HLA audit steps, patent search sources, multi-runtime test cases and M1 exit conditions.
 - Access-gates document commit: b0ee9e2b404838cc7e2f0815a97e1fc897f8861c.
+
+### Post-documentation repository updates
+- Evidence register update: 2c6a9b607c3be64ea1bbed7d0e583387ea140a22
+- Bibliography update: 9f77cef62e17bfeb8372635247ff8181af072190
+- Decisions D-015/D-016: 6e24121ade31fbc624acc8a09ab458dc56c22403
+- Research progress log: 8bcd0bbfef3a2c512764d2836906b9bf806b0a31
+- Current state update: 69df81fde7b7b0605c10fc1f9be80d6069504f46
+- Remaining research access gates: b0ee9e2b404838cc7e2f0815a97e1fc897f8861c
+- Final current state refresh: 4d004342cbb3067941389f4b6746a87182ac91de
+- Final progress-log refresh: 9f63d6f6081b07a8f5df8edf0ede4de1fe988dc7
