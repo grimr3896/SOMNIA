@@ -229,3 +229,10 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 - No SOMNIA product, runtime, language, adapter or implementation was built. M1 remains open.
 
 **Latest verified repository commit at time of this update:** `3e57cde66a718e0bd554a593e88be47bb8025d90` (execution update report). Subsequent state/log commits must be verified live.
+
+
+### Repository follow-through for execution update 003
+- Added evidence E-102–E-111 to `research/EVIDENCE_REGISTER.md`.
+- Added bibliography entries 132–152 to `research/bibliography.md`.
+- Corrected the checkpoint-lab README and harness header so they no longer say the smoke tests have never run.
+- The README/harness documentation commits triggered a second GitHub Actions run (`47945566321`); at the last check it was still in progress. The first completed run `47944346680` remains the verified passing experiment.
