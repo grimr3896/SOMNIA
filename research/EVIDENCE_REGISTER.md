@@ -33,3 +33,37 @@
 ## Integrity notes
 
 Official normative sources were preferred where accessible. IEEE pages establish authoritative scope and metadata, but full normative text was not available. Abstract-only sources are explicitly marked and must not be represented as fully reviewed. This is an evidence inventory, not a PRISMA systematic-review record or quality ranking.
+
+## 2026-12-07 extended review additions
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-025 | Zeigler, *Theory of Modelling and Simulation* (1976) | Google Books metadata and contents | Foundational book identity/contents confirmed; full book not read. |
+| E-026 | Zeigler, “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames” (1984), DOI 10.1080/03081078408934871 | Publisher record/abstract | Seminal formalism scope and bibliographic metadata. |
+| E-027 | Vangheluwe, “The DEVS Formalism” | Full accessible PDF sections: atomic, coupled, closure, abstract simulator, P-DEVS | Detailed secondary formal exposition read; not primary 1976 source. |
+| E-028 | Goldstein, Wainer & Khan, “The DEVS Formalism” (2013) | Full accessible chapter opening and formal overview | DEVS origin and worked-example exposition. |
+| E-029 | Chow, “Parallel DEVS” (1996) | Accessible PDF excerpts | Simultaneous event/confluence motivation; full article review incomplete. |
+| E-030 | Zeigler, Kewley & Wainer, Computers 14(12), 514 (2025), DOI 10.3390/computers14120514 | Full article page sections/abstract | Modern DEVS interoperability and FMI/HLA relationship; conflicts of interest disclosed by authors. |
+| E-031 | FMI 3.0.2 normative specification | Full official HTML opened; state API, capabilities, lifecycle and compatibility sections inspected | Same FMU/same platform guarantee; cross-platform/version state portability implementation-dependent. |
+| E-032 | OMEGAC, Tavares et al. ICML 2021 | Full 10-page accessible PDF inspected across semantics, probabilistic constructs, examples, limits and refs | Formal do semantics and conditioning/intervention order; variable-binding limitation. |
+| E-033 | RO-Crate 1.2/1.3 | Official introduction/metadata/version navigation | JSON-LD research artifact packaging; no simulator semantics. |
+| E-034 | Workflow Run RO-Crate | Official profile overview/requirements and Leo et al. 2024 publication abstract | Workflow run provenance across systems; full article/profile clause audit incomplete. |
+| E-035 | CWL | Official specification landing page and 2022 CACM citation | Portable command-line workflow descriptions; not model dynamics. |
+| E-036 | CWLProv | Official profile repository and PubMed publication abstract | BagIt + Research Object + W3C PROV workflow provenance. |
+| E-037 | IPFS Merkle DAG/CID docs | Official docs | Content-derived identifiers and immutable Merkle DAG structure. |
+| E-038 | Nix derivations/building | Official manual pages | Declared build inputs/outputs, content-addressed store and determinism focus. |
+| E-039 | Bazel hermeticity/remote cache | Official docs | Declared action inputs/outputs/environment and cache model. |
+| E-040 | Reproducible Builds/SOURCE_DATE_EPOCH | Official docs/specification | Timestamps, randomness and environment as nondeterminism sources. |
+| E-041 | AnyLogic snapshot docs | Official documentation, serialization/caveat sections | Professional snapshots, Java serialization, static/external-resource limitations. |
+| E-042 | AnyLogic experiment docs | Official docs | Parameter variation, Monte Carlo, replications, optimization. |
+| E-043 | Repast Simphony Reference Manual | Official batch-run/parameter-sweep section | Batch sweeps and randomSeed behavior. |
+| E-044 | SimPy 4.1.2 environments/monitoring | Official docs | run/peek/step and event tracing; no generic checkpoint API established from reviewed pages. |
+| E-045 | Simulink Save State Information | Official R2026b doc | State logging, final states and operating-point initial state. |
+| E-046 | OpenModelica User Guide | Official guide capability table | FMI 3.0 state serialization capabilities listed; 3.0.2 support surfaced as experimental in guide. |
+| E-047 | Ptolemy II | Official project overview and Cambridge formal semantics abstract | Heterogeneous directors/MoCs and hierarchical composition. |
+| E-048 | Gen | MIT technical report metadata/abstract and PLDI bibliographic record | Programmable inference; full technical report not read in this session. |
+| E-049 | Stan | JSS article record and official reference manual overview | Statistical probabilistic programming and Bayesian inference; not native general counterfactual semantics. |
+| E-050 | Pyro | Official inference documentation | SVI and inference framework; overview only. |
+| E-051 | Pearl, “An Introduction to Causal Inference” | PMC article discovery/abstract/sections | SCM and counterfactual framework; full mathematical derivations not reviewed here. |
+
+Evidence levels remain source-specific: full PDF/spec sections read do not imply every cited work or implementation was fully audited.
