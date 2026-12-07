@@ -103,3 +103,32 @@ There is no universal simulation checkpoint interchange format in the representa
 3. Package payloads in WRROC/RO-Crate with extension terms and separately validate restore.
 4. Reassess whether common fields are stable enough for a formal profile after two runtime adapters.
 5. Continue foundational DEVS reading and database search work.
+
+## Latest research handoff — 2026-12-07
+
+### New work completed
+- Digital-twin and simulation-orchestration review covering Ditto, TwinMaker, AAS/BaSyx, FIWARE/NGSI-LD, Omniverse/OpenUSD, mosaik, HELICS, OMSimulator and Ptolemy II.
+- Detailed SSP 2.0.1 prior-art review; identified strong overlap in system packaging, hierarchy, components, parameterization, units, variants, traceability, metadata, signatures and layered extensions.
+- Targeted Modelica 3.6, SysML v2/KerML, AAS and OpenUSD standards review.
+- Experiment management review covering DVC Experiments and MLflow Tracking.
+- Patent prior-art screen of IBM publication US20250068813A1, which discloses coordinated save/restart of diverse cycle-based and event-based simulators.
+- Drafted candidate conformance-layer SRS and logical architecture.
+- Added final desk-based M1 synthesis: docs/research/FINAL-M1-RESEARCH-ASSESSMENT-001.md.
+- Added evidence E-073–E-082 and bibliography entries 89–107.
+- Added D-015 and D-016.
+
+### Current conclusion
+No-go on a new computing category, general-purpose simulator, new modeling language, new universal package format or universal checkpoint format. Broad heterogeneous checkpoint coordination is not a defensible novelty claim. If SOMNIA continues, the only conditional research direction is a standards-first conformance/adapter/validator over SSP, FMI/HLA/native runtime APIs and WRROC/PROV, testing completeness, consistency, compatibility, actual restore outcomes and branch lineage. This remains unproven; no implementation is authorized.
+
+### M1 status
+M1 is NOT closed. The final desk-based synthesis is complete for the work actually performed, but the full research gate still requires:
+1. Authenticated Scopus, Web of Science, ACM DL and IEEE Xplore searches, exports, deduplication and PRISMA screening.
+2. Full foundational DEVS primary-source reading and complete citation chaining.
+3. Exhaustive SSP layered-standard and WRROC/CWLProv normative audits.
+4. Version-specific code/API audits and access to commercial RTI manuals where relevant.
+5. Multi-jurisdictional patent family/CPC/IPC landscape and qualified legal review.
+6. At least two-runtime checkpoint/restore experiments, conformance tests and benchmarks.
+7. Independent review by domain experts.
+
+### Latest verified repository commit
+e2b0aa4a2d295720eb3995f09eeeb04b89fa8510 — final M1 desk-based assessment.
