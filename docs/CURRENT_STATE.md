@@ -136,3 +136,33 @@ e2b0aa4a2d295720eb3995f09eeeb04b89fa8510 — final M1 desk-based assessment. The
 - Added docs/research/REMAINING-RESEARCH-ACCESS-GATES-001.md with exact academic database queries, screening procedure, primary-source audit list, standards audit, patent search plan, two-runtime experiment plan and M1 exit conditions.
 
 The latest completed research artifacts are the final desk-based assessment and the access-gate execution protocol. M1 remains open for the reasons stated above.
+
+## 2026-12-07 follow-up research execution status
+
+### Additional work completed
+- Read full Kim & Zeigler 1987 WSC, Concepcion & Zeigler 1988 IEEE TSE and Chow 1996 P-DEVS papers; exact reading limitations recorded.
+- Prepared database-specific search syntax and frozen query blocks for Scopus, Web of Science, IEEE Xplore and ACM DL.
+- Audited accessible SSP 2.0.1 normative clauses on extension, layered standards, content addressing, packaging and execution-setting boundaries.
+- Audited accessible RO-Crate 1.2 extension guidance and WRROC 0.6 profile collection.
+- Verified IEEE 1516-2025 family status from IEEE SA public record; full text is paywalled/subscription-gated.
+- Expanded patent screen to US8296119B2, US8397220B1, US8856756B2, JP2015121847A, WO2020146011A1 and US8276127B2, in addition to IBM US20250068813A1.
+- Inspected local experiment environment and attempted runtime installation. No compatible simulation packages were preinstalled and package installation failed due network/DNS unavailability.
+- Added documents: DEVS-FOUNDATIONAL-READING-ADDENDUM-002.md, DATABASE-SEARCH-EXECUTION-LOG-002.md, NORMATIVE-STANDARDS-AUDIT-ADDENDUM-002.md, PATENT-LANDSCAPE-SCREEN-002.md and CHECKPOINT-EXPERIMENT-READINESS-REPORT-002.md.
+- Added evidence E-083–E-101 and bibliography entries 108–131.
+
+### Explicitly not completed
+- No authenticated searches in Scopus, WoS, IEEE Xplore or ACM DL; no database exports, counts or PRISMA flow.
+- Zeigler 1976 book, 1984 journal paper, 1987 Simulation article and full 2000 book remain unread in full.
+- Full IEEE 1516-2025/1516.1-2025 normative text remains inaccessible.
+- No exhaustive international patent-family/CPC/IPC search, prosecution-history review or qualified legal opinion.
+- No two-independent-runtime checkpoint/restore experiment and no benchmark.
+- No independent expert review.
+
+### Required next inputs/resources
+1. Authenticated institutional database sessions or user-provided RIS/BibTeX/CSV exports (do not share passwords).
+2. Lawful full-text copies or library access for remaining DEVS primary sources.
+3. IEEE 1516-2025 and 1516.1-2025 licensed text.
+4. Pre-provisioned execution environment with at least two independent simulation runtimes and documented checkpoint support.
+5. Qualified patent counsel and independent technical reviewers.
+
+M1 remains open. Do not claim the requested tasks are complete until their evidence and deliverables are recorded.
