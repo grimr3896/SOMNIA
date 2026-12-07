@@ -72,8 +72,8 @@ Updated: research/EVIDENCE_REGISTER.md, research/bibliography.md, docs/DECISIONS
 - docs/research/HLA-CHECKPOINT-ROLLBACK-REVIEW-001.md\n- docs/research/DISTRIBUTED-SNAPSHOT-ROLLBACK-REVIEW-001.md\n- docs/research/WRROC-CWLPROV-COMPARISON-001.md\n\nUpdated: research/EVIDENCE_REGISTER.md, research/bibliography.md, docs/DECISIONS.md, docs/PROGRESS_LOG.md.\n\n**Integrity:** M1 remains open. The current assessment is provisional; no benchmark result, proof, implementation or novelty validation is claimed.
 
 
-## Latest verified repository commit
-`bb0f0d186c633f8ac7291016223be911ec61d7be` — latest previously verified research handoff; current session commits are recorded in PROGRESS_LOG after verification.
+## Historical research handoff commit
+`bb0f0d186c633f8ac7291016223be911ec61d7be` — prior handoff before the later research sessions; subsequent commits are recorded in PROGRESS_LOG.
 
 
 ## Research completed in the 2026-12-07 RTI/checkpoint interoperability pass
@@ -130,8 +130,8 @@ M1 is NOT closed. The final desk-based synthesis is complete for the work actual
 6. At least two-runtime checkpoint/restore experiments, conformance tests and benchmarks.
 7. Independent review by domain experts.
 
-### Latest verified repository commit
-e2b0aa4a2d295720eb3995f09eeeb04b89fa8510 — final M1 desk-based assessment.
+### Final M1 assessment document commit
+e2b0aa4a2d295720eb3995f09eeeb04b89fa8510 — final M1 desk-based assessment. The current repository HEAD is the latest state update; consult GitHub/PROGRESS_LOG for the full verified commit chain.
 
 - Added docs/research/REMAINING-RESEARCH-ACCESS-GATES-001.md with exact academic database queries, screening procedure, primary-source audit list, standards audit, patent search plan, two-runtime experiment plan and M1 exit conditions.
 
