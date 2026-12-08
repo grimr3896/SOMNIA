@@ -1,8 +1,7 @@
 """Runtime-specific checkpoint smoke tests for SOMNIA.
 
-Run only with trusted local checkpoint files. Python pickle is unsafe for
-untrusted input. This script is a proposed experiment harness and has not yet
-been executed in the project environment.
+A single successful CI execution is recorded in research update 003. Run only
+with trusted checkpoint files: Python pickle is unsafe for untrusted input.
 """
 from __future__ import annotations
 
