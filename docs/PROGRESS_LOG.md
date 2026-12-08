@@ -574,3 +574,48 @@ No external researcher or patent counsel was contacted or engaged. No independen
 - Experiment README status correction: `f7fb159ac7437ae7f2a5340f0d6ad2f6c103a7de`.
 - Experiment harness header correction: `fd549defd52c470f4086641709bec21097073ae3`.
 - The documentation-only harness change triggered a second CI run `47945566321`; it was still in progress at the last status check. No second result is claimed.
+
+
+## 2026-12-07 — Research execution update 004
+
+### Objective
+Continue the seven outstanding M1 requirements without building a SOMNIA product, runtime, language, adapter, or general implementation.
+
+### New access research
+- Inspected Zetech University's current public library e-resource catalogue and MyLOFT access information. It lists institutional resources including IEEE, Wiley Online Library, Taylor & Francis and SAGE Journals, with MyLOFT for off-campus access. This is a lawful route to test if the user's institutional eligibility remains active; it does not prove Scopus, Web of Science, ACM DL, IEEE Standards, or title-level journal backfile entitlements.
+- Mapped the remaining DEVS papers to institutional publisher routes: Zeigler (1984) is Taylor & Francis; Zeigler (1987) is SAGE. The 1976 book has Google Books limited-preview and Open Library library-discovery records only, not verified full-text access.
+- Inspected KIPI's official patent-agent register page and linked 2024 register. Fredrick Omukubi Otswong'o / FOIPA appears as Active, agent code 311, in that register. Current status must be reconfirmed directly with KIPI before engagement; this is not an attorney-client engagement or legal opinion.
+
+### Benchmark harness added
+- Added experiments/checkpoint-lab/checkpoint_benchmark.py with five warm-ups and at least 30 measured trials per runtime. It compares uninterrupted execution to the runtime-native checkpoint/restore path, checks result equality each trial, and writes raw CSV rows containing baseline time, checkpoint-path time, overhead and payload size.
+- Extended .github/workflows/checkpoint-lab.yml to run the benchmark and upload the raw CSV artifact.
+- Corrected the shell line continuations in the workflow and corrected the smoke-test header so it reflects the prior successful one-run experiment.
+- The new benchmark workflow has not yet produced a verified run in this session. The GitHub Actions connector returned no run for the latest workflow commit. No timing data, benchmark conclusion or comparative performance claim is recorded.
+- The prior successful one-run smoke test 47944346680 remains the only verified experimental execution. It tested each runtime's own pickle restore, not cross-runtime exchange or distributed rollback.
+
+### External access and review
+- No authenticated Scopus/WoS/IEEE Xplore/ACM DL search or export was obtained.
+- No remaining DEVS full text was newly accessed or counted as read.
+- Full IEEE 1516-2025 and 1516.1-2025 normative texts remain licensed/subscription-gated.
+- Public patent screen is not exhaustive; no official family/prosecution audit or qualified legal opinion exists.
+- No independent researcher or patent agent was contacted; no written independent review exists.
+- Gmail connector access required login/approval and was declined. No outreach email was sent, no passwords/cookies were requested, and no fee or engagement was accepted.
+
+### New documentation
+- docs/research/RESEARCH-EXECUTION-UPDATE-004.md
+- Evidence register E-112–E-115.
+- Bibliography entries 153–163.
+- Updated checkpoint lab benchmark harness, workflow and README.
+
+### Verified commits
+- Benchmark harness: cfb831e0eb551a14f7917601ab53a15ad6558e9f
+- Initial workflow benchmark integration: 97c50ebb728b8ae4dcfba5cec5f776152ef6fade
+- Workflow path correction: 0d6abc07f25e79dc70df1d371546b1bb5af7f32a
+- Smoke test status header correction: 683400d8d57a98bd452a449675b9353d1df5fbdf
+- README benchmark documentation: 1391c8b6f51e8c47bd33e40de7d260112b291282
+- Workflow shell continuation correction: 2244c42625a91080300a3caa819c0db6e45538a7, then 675a15887b937ee4cc1f4a9957f23a1af9dffbc4
+- Research execution report: 13db593554ab4f9b45fe48d66e5b58c0b4af74c2
+- Evidence register: f2afc754ec813ed8b1f78bd7ddd16b2123b6e20b
+- Bibliography: d9c78d8f4b561a5a9299fc18ec74ef1bb3bd92f1
+
+**State:** M1 remains open. The next critical dependency is the user's lawful institutional MyLOFT access and the export of raw database results; external review and legal opinion require explicit outreach authorization and professional acceptance.
