@@ -164,3 +164,15 @@ Evidence levels remain source-specific. No patent legal opinion, independent exp
 | E-111 | Patent family screen: US8296119B2, US8397220B1/US8856756B2, JP2015121847A, US8276127B2 | Public abstracts, claims and family data | Further confirms prior art around DES restart, SystemC peer-process restoration, distributed federate/RTI restoration and checkpoint-based reverse execution. No official family/prosecution audit or legal opinion. |
 
 Evidence level: E-102–E-104 are observed experimental evidence limited to the stated smoke tests. E-105 is source discovery only. E-106–E-111 are public-source desk research, not full normative or legal review.
+
+
+## 2026-12-07 — Research execution update 004
+
+| ID | Source | Material examined | Evidence / limitation |
+|---|---|---|---|
+| E-112 | Zetech University Library e-resources and MyLOFT pages | Current public catalogue and off-campus access instructions | Lists institutional resources including IEEE, Wiley Online Library, Taylor & Francis and SAGE Journals; MyLOFT is the off-campus access route. Does not establish current user eligibility, Scopus/WoS/ACM DL access, IEEE Standards entitlement, or title-level backfile access. |
+| E-113 | KIPI, Register of Patent Agents and linked 2024 register | Admission criteria and register row for agent code 311 | Lists Fredrick Omukubi Otswong'o / FOIPA as Active in the 2024 register. Reconfirm current status and scope directly with KIPI before engagement. Not a legal opinion. |
+| E-114 | SOMNIA checkpoint benchmark harness and workflow commits | Source code and workflow configuration | Adds five warm-ups and at least 30 measured trials per runtime, output-equality assertions, raw CSV timing/size rows, and artifact upload. Harness has not yet produced a verified run or benchmark dataset; not evidence of performance. |
+| E-115 | Google Books and Open Library catalogue records for Zeigler (1976) | Bibliographic record and limited-preview/library-discovery metadata | Confirms catalogue/preview discovery only. Does not provide verified lawful full-text access. |
+
+Evidence level: E-112, E-113 and E-115 are public access/catalogue/register records; E-114 is an inspected experimental design artifact, not an observed experiment result.
