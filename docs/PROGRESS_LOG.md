@@ -647,3 +647,25 @@ The new repeated benchmark was executed successfully by GitHub Actions run 47954
 - Bibliography: 4ac46bed7b4332eb15edbc659a98b75a5d1869a6
 
 M1 remains open. Requirements 5 and 6 now have initial empirical evidence but need broader, independently replicated experiments. Requirements 1–4 and 7 remain blocked or partial as detailed in Update 004.
+
+
+### Second experiment expansion and replication — 2026-12-08 UTC
+
+- Added experiments/checkpoint-lab/checkpoint_matrix.py. It tests checkpoint points at 25%, 50% and 75% of the fixed workload for each runtime, restores sibling branches, mutates one branch, verifies parent/sibling isolation, re-serializes the unaffected branch and checks continuation against the uninterrupted baseline.
+- Extended CI to execute the six-case matrix before the benchmark.
+- GitHub Actions run 47955110827 completed successfully on commit 9feee8f69139075f9c952b35c281c6edf8d1863f. All six matrix cases passed; both original smoke tests passed; the 30-trial benchmark ran again for each runtime and all 60 comparisons matched.
+- Second-run medians: Mesa baseline 8.1378 ms, checkpoint path 8.4656 ms, paired overhead 0.3328 ms / 4.11%, payload 8,861 bytes. SerializableSimpy baseline 0.8237 ms, checkpoint path 0.8924 ms, paired overhead 0.0678 ms / 8.19%, payload 2,157 bytes.
+- Absolute times differed substantially from first CI run, evidencing hosted-runner variability; relative overhead was more stable. Two CI runs do not replace controlled-hardware replication.
+- Downloaded and inspected second raw CSV artifact 16121376105. It contains 60 rows; every result_match is True. CSV SHA-256 de494d7d8e9f6d8398817defd12b76260f2cf80bbfb21a4c2d115b79b61d8371; ZIP digest 48fce5da4ad0fae6e661e494153515c25283dccae95058c5564254bdb567566a.
+- Expanded docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md with second-run data and limits; appended the second run to RESEARCH-EXECUTION-UPDATE-004.md; added evidence E-117/E-118 and bibliography 166–167.
+
+Verified commits:
+- Checkpoint matrix: 6ea68596d982c40c52de36bd34207c6929108487
+- Workflow matrix step: 9feee8f69139075f9c952b35c281c6edf8d1863f
+- README matrix notes: 41ce6d571fad3a509b8de771e323fa50aa6208f5
+- Benchmark results second-run update: cf61a15408d053a0d80610d8486de5e2232772d1
+- Update 004 second-run addendum: c12543cb3ee0f3ed2aed8cd22722dfb0943073f9
+- Evidence register: d56aab98142cf7dc7739380d7c662ac85a060485
+- Bibliography: ead9641d3a2d1ac3e37c636540b68245e454468b
+
+M1 remains open. The empirical checkpoint work is materially stronger but still limited to same-runtime Python pickle checkpoints and toy deterministic models. No HLA/FMI, distributed federation or external I/O checkpoint has been tested.
