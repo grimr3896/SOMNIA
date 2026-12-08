@@ -44,7 +44,7 @@ jobs:
         run: |
           docker run --rm --volume "$PWD:/results" --workdir /results \\
             somnia-checkpoint-lab:${{ github.sha }} \\
-            python /app/checkpoint_benchmark.py --trials 30 --warmups 5 \\
+            python /results/experiments/checkpoint-lab/checkpoint_benchmark.py --trials 30 --warmups 5 \\
               --output /results/checkpoint-benchmark-results.csv
 
       - name: Upload raw benchmark measurements
