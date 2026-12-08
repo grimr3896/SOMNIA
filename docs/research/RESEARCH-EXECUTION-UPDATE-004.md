@@ -149,3 +149,22 @@ No external email was sent. The user must explicitly authorize the selected reci
 5. Trigger and verify the new GitHub Actions benchmark run, retrieve the CSV artifact, and repeat on controlled hardware.
 
 **Integrity statement:** M1 remains open. No new novelty claim, legal conclusion, independent review, authenticated database result, full-text reading, or benchmark measurement is asserted by this update.
+
+
+## Post-run addendum — repeated benchmark completed
+
+**This addendum supersedes the benchmark execution status above.** GitHub Actions run 47954697269 completed successfully on source commit 675a15887b937ee4cc1f4a9957f23a1af9dffbc4. The job built the Docker image, reran both smoke tests, executed 30 measured trials per runtime after five warm-ups, and uploaded the raw CSV artifact.
+
+Observed results:
+- Mesa 3.5.4: baseline median 14.9924 ms; complete checkpoint-path median 15.4774 ms; median paired added time 0.4710 ms (3.15%); median payload 8,861 bytes. All 30 results matched.
+- SerializableSimpy 0.0.3: baseline median 1.5005 ms; complete checkpoint-path median 1.6275 ms; median paired added time 0.1223 ms (8.13%); median payload 2,157 bytes. All 30 results matched.
+
+The 95% percentile-bootstrap intervals, IQRs, full environment, raw artifact ID and checksums are recorded in docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md. The artifact contains 60 raw trial rows; all have result_match=True.
+
+This upgrades requirement 6 from “no measurements” to **initial repeated microbenchmark completed**. It remains partial: this is one CI runner, two fixed small workloads, runtime-native pickle paths, and a single environment execution. It is not a controlled multi-host benchmark, not a full native-checkpoint baseline survey, and not evidence for cross-runtime/distributed portability. More extensive experiments and benchmarks remain outstanding.
+
+Workflow run: https://github.com/grimr3896/SOMNIA/actions/runs/47954697269
+Raw artifact: https://github.com/grimr3896/SOMNIA/actions/runs/47954697269/artifacts/16120072242
+Results document: https://github.com/grimr3896/SOMNIA/blob/main/docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md
+
+**Updated gate:** Requirement 5 has an initial successful two-runtime test plus 30-trial continuation-equality runs for each runtime. Requirement 6 has its first repeated comparative microbenchmark, but remains partial pending independent controlled replication and broader baselines.
