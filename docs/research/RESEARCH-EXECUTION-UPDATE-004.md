@@ -168,3 +168,21 @@ Raw artifact: https://github.com/grimr3896/SOMNIA/actions/runs/47954697269/artif
 Results document: https://github.com/grimr3896/SOMNIA/blob/main/docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md
 
 **Updated gate:** Requirement 5 has an initial successful two-runtime test plus 30-trial continuation-equality runs for each runtime. Requirement 6 has its first repeated comparative microbenchmark, but remains partial pending independent controlled replication and broader baselines.
+
+
+## Second experimental execution — multi-checkpoint and branch-isolation matrix passed
+
+A second CI run, 47955110827, completed successfully on commit 9feee8f69139075f9c952b35c281c6edf8d1863f. It reran the two smoke tests, executed the newly added checkpoint matrix, and repeated the 30-trial benchmark.
+
+The six matrix cases passed: Mesa at checkpoint steps 500, 1,000 and 1,500; SerializableSimpy at simulation times 500, 1,000 and 1,500. Each test restored two sibling copies, mutated one, verified the parent and other sibling were unaffected, re-serialized the unaffected branch, resumed it, and matched the uninterrupted baseline.
+
+The second 30-trial benchmark also passed all 60 result comparisons:
+- Mesa: baseline median 8.1378 ms; checkpoint-path median 8.4656 ms; paired added-time median 0.3328 ms (4.11%); payload 8,861 bytes.
+- SerializableSimpy: baseline median 0.8237 ms; checkpoint-path median 0.8924 ms; paired added-time median 0.0678 ms (8.19%); payload 2,157 bytes.
+
+Absolute times differed materially between hosted-runner executions, demonstrating runner-instance variation. Relative overhead was more stable but still exploratory. Full statistics, second artifact checksums and limitations are in docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md.
+
+This upgrades requirement 5 to **initial multi-checkpoint and branch-isolation experiment matrix passed on two runtimes** and requirement 6 to **two successful 30-trial hosted-runner benchmark executions**. Both remain partial: no cross-runtime/cross-version/distributed restore, FMI/HLA integration, external side effects, controlled hardware, broad simulator-native baselines, or independent scientific-model workloads have been tested.
+
+- Workflow: https://github.com/grimr3896/SOMNIA/actions/runs/47955110827
+- Raw artifact: https://github.com/grimr3896/SOMNIA/actions/runs/47955110827/artifacts/16121376105
