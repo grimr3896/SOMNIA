@@ -25,15 +25,15 @@ docker run --rm somnia-checkpoint-lab:0.1
 
 Record the resolved base-image digest, OS details, Python version, pip freeze, package wheel hashes, Docker version, CPU architecture and run logs. The tag `python:3.13-slim-bookworm` is not itself an immutable image reference; pin its digest in the final experiment record after pulling it.
 
-## Smoke-test design
+## Smoke-test design and observed result
 
 `checkpoint_smoke.py` runs a deterministic baseline to a fixed terminal time, separately runs each model to an intermediate checkpoint, serializes the runtime/model object graph, restores it, continues to the same terminal time, and compares the final state/trace with the uninterrupted baseline.
 
-Expected tests:
-1. Mesa: agent state and a model-owned PRNG state match after continuation.
-2. SerializableSimpy: scheduled clock trace matches after continuation.
+Observed in CI run 47944346680:
+1. Mesa: agent state and model-owned PRNG state matched after continuation.
+2. SerializableSimpy: scheduled clock trace matched after continuation.
 
-These are test hypotheses, not results. The harness may require API adaptation once the pinned wheels are installed and the actual runtime behavior is observed. Do not silently change the test after a failure; preserve the failure and document any justified harness correction.
+This is one successful functional smoke run, not repeated performance evidence. Preserve failures and document justified harness corrections.
 
 ## Important limitations
 
@@ -48,3 +48,10 @@ These are test hypotheses, not results. The harness may require API adaptation o
 - `Dockerfile` — Python 3.13 container.
 - `requirements.txt` — exact direct package pins.
 - `checkpoint_smoke.py` — two runtime-specific round-trip tests.
+
+
+## Repeated exploratory benchmark
+
+`checkpoint_benchmark.py` compares uninterrupted execution against the runtime-native checkpoint path for the same fixed workloads. It performs five warm-ups and at least 30 measured trials per runtime, validates output equality on every trial, and writes raw CSV rows with baseline time, full checkpoint-path time, calculated overhead, and checkpoint payload size.
+
+CI invokes this benchmark and uploads the raw CSV as a workflow artifact. Measurements from shared hosted runners are exploratory: they are not controlled hardware benchmarks and must not be generalized across platforms. The current script does not measure peak memory, distributed rollback, FMI/HLA integration, cross-runtime interchange, or scientific-model validity. Report medians and dispersion from the raw file; do not report a single run as a stable performance claim.
