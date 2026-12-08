@@ -40,6 +40,20 @@ jobs:
         run: |
           docker run --rm somnia-checkpoint-lab:${{ github.sha }}
 
+      - name: Run 30-trial comparative microbenchmarks
+        run: |
+          docker run --rm --volume "$PWD:/results" --workdir /results \\
+            somnia-checkpoint-lab:${{ github.sha }} \\
+            python /app/checkpoint_benchmark.py --trials 30 --warmups 5 \\
+              --output /results/checkpoint-benchmark-results.csv
+
+      - name: Upload raw benchmark measurements
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-benchmark-${{ github.sha }}
+          path: checkpoint-benchmark-results.csv
+          if-no-files-found: error
+
       - name: Preserve dependency lock evidence
         if: always()
         run: |
