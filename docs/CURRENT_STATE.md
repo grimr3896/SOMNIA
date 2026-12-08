@@ -236,3 +236,32 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 - Added bibliography entries 132–152 to `research/bibliography.md`.
 - Corrected the checkpoint-lab README and harness header so they no longer say the smoke tests have never run.
 - The README/harness documentation commits triggered a second GitHub Actions run (`47945566321`); at the last check it was still in progress. The first completed run `47944346680` remains the verified passing experiment.
+
+
+## 2026-12-07 — Latest execution state (Update 004 supersedes earlier access assumptions)
+
+### New progress
+- Identified Zetech University's published MyLOFT access route and subscribed-resource catalogue. IEEE, Wiley Online Library, Taylor & Francis and SAGE are listed. Access remains conditional on the user's active institutional eligibility and title-level entitlements. No credentials or database exports were obtained.
+- Mapped Zeigler (1984) to Taylor & Francis and Zeigler (1987) to SAGE; both are possible institutional access routes, not yet full-text readings. The 1976 book has catalogue/limited-preview records only; lawful full-text access is still required.
+- KIPI's linked 2024 register lists Fredrick Omukubi Otswong'o / FOIPA as Active patent agent code 311. Reconfirm current status directly with KIPI before engagement. No counsel has been engaged and no legal opinion exists.
+- Added a 30-trial-per-runtime exploratory checkpoint microbenchmark harness and extended CI to run it and upload raw CSV results. The new benchmark has not yet produced a verified CI run or measurements. The earlier one-run Mesa/SerializableSimpy smoke test remains the only verified experimental result.
+
+### Current requirement status
+1. Authenticated database exports: not obtained. Zetech MyLOFT is a lawful potential route if the user remains eligible; Scopus/WoS/ACM and IEEE standards entitlement must be confirmed.
+2. Remaining foundational DEVS texts: access routes mapped for the 1984 and 1987 articles; 1976 book and full 2000 book still require lawful access. No new full reading claimed.
+3. Normative/implementation audits: partial. Full IEEE 1516-2025 and 1516.1-2025 texts remain gated; further version-specific implementation audits remain.
+4. Patent: public screen remains non-exhaustive; KIPI register candidate identified; no official international family/prosecution audit or legal opinion.
+5. Experiments: one successful two-runtime smoke run; expanded 30-trial harness committed but not executed/verified.
+6. Benchmarks: no measured repeated results yet.
+7. Independent review: no external review or written assessment.
+
+### New documents and files
+- docs/research/RESEARCH-EXECUTION-UPDATE-004.md
+- experiments/checkpoint-lab/checkpoint_benchmark.py
+- Updated .github/workflows/checkpoint-lab.yml and experiments/checkpoint-lab/README.md
+- Evidence register E-112–E-115; bibliography entries 153–163.
+
+### Verified latest documentation commit before this state refresh
+00dd1110fd598eae4900ab7df07c74f7d117d5f1 (progress log). The state file is being updated after this commit. See docs/PROGRESS_LOG.md for the full commit list.
+
+**M1 remains open.** No product, runtime, language, adapter or new SOMNIA implementation was built. No authenticated search, complete normative audit, exhaustive patent opinion, repeated benchmark result or independent review is claimed.
