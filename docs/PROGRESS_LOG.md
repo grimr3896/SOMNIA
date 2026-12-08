@@ -619,3 +619,31 @@ Continue the seven outstanding M1 requirements without building a SOMNIA product
 - Bibliography: d9c78d8f4b561a5a9299fc18ec74ef1bb3bd92f1
 
 **State:** M1 remains open. The next critical dependency is the user's lawful institutional MyLOFT access and the export of raw database results; external review and legal opinion require explicit outreach authorization and professional acceptance.
+
+
+### Post-update-004 benchmark execution — 2026-12-08 UTC
+
+The new repeated benchmark was executed successfully by GitHub Actions run 47954697269 on commit 675a15887b937ee4cc1f4a9957f23a1af9dffbc4.
+
+- Runner: Ubuntu 26.04.1 LTS, x86_64; Docker Engine 29.4.2; Python 3.13.18.
+- Packages: Mesa 3.5.4, SerializableSimpy 0.0.3, NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1, python-dateutil 4.0.0, tqdm 4.70.1, tzdata 2026.6.
+- Both runtime-specific smoke tests passed again.
+- 30 measured trials per runtime after five warm-ups; all 60 result comparisons passed.
+- Mesa: baseline median 14.9924 ms; checkpoint path median 15.4774 ms; paired added-time median 0.4710 ms (3.15%); median checkpoint 8,861 bytes.
+- SerializableSimpy: baseline median 1.5005 ms; checkpoint path median 1.6275 ms; paired added-time median 0.1223 ms (8.13%); median checkpoint 2,157 bytes.
+- Full IQRs and exploratory 95% percentile-bootstrap intervals are in docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md.
+- Artifact ID 16120072242; artifact ZIP SHA-256 2ae21e0d1e79558150fe1ca6c5dff3479a23e12191c418e5cf0b0621b9b90958; extracted CSV SHA-256 440a95008c1af348ddb5b16c0c89c952ac613cb767be30bf6902898b637e3d0a. The artifact contains 60 data rows and expires 2027-03-08.
+- This is one hosted-runner execution of two small fixed workloads. It is an initial repeated microbenchmark, not a publication-grade comparative benchmark, not a cross-runtime test, and not distributed rollback evidence.
+
+### New benchmark record
+- Added docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md.
+- Appended the verified run and interpretation to docs/research/RESEARCH-EXECUTION-UPDATE-004.md.
+- Added evidence E-116 and bibliography entries 164–165.
+
+### Verified commits for benchmark result record
+- Results report: 66374a2c4579159ed748060c85f17f0e7f58aaae
+- Update 004 addendum: de8fe5a95238593281c1fd0c27bd4a90a6d4c939
+- Evidence register: 71ac9cdcc55fdfa86381179c42fd6c58d897e2a4
+- Bibliography: 4ac46bed7b4332eb15edbc659a98b75a5d1869a6
+
+M1 remains open. Requirements 5 and 6 now have initial empirical evidence but need broader, independently replicated experiments. Requirements 1–4 and 7 remain blocked or partial as detailed in Update 004.
