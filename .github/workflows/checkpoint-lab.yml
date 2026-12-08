@@ -40,6 +40,11 @@ jobs:
         run: |
           docker run --rm somnia-checkpoint-lab:${{ github.sha }}
 
+      - name: Run multi-checkpoint and branch-isolation matrix
+        run: |
+          docker run --rm somnia-checkpoint-lab:${{ github.sha }} \
+            python checkpoint_matrix.py
+
       - name: Run 30-trial comparative microbenchmarks
         run: |
           docker run --rm --volume "$PWD:/results" --workdir /results \
