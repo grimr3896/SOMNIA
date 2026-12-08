@@ -196,3 +196,18 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 150. Google Patents. JP2015121847A, “Distributed Simulation System,” claims and family record: https://patents.google.com/patent/JP2015121847A/en
 151. Google Patents. US8397220B1, “Simulation control techniques,” claims and family record: https://patents.google.com/patent/US8397220B1/en
 152. Google Patents. US8856756B2, “Simulation control techniques,” claims and family record: https://patents.google.com/patent/US8856756B2/en
+
+
+## Additional access and verification sources (2026-12-07)
+
+153. Zetech University Library. E-Resources A–Z catalogue (institutional subscriptions and open resources): https://www.library.zetech.ac.ke/e-resources/
+154. Zetech University Library. MyLOFT/off-campus e-resource access portal: https://library.zetech.ac.ke/
+155. Taylor & Francis. Zeigler (1984), “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames”: https://www.tandfonline.com/doi/abs/10.1080/03081078408934871
+156. SAGE Journals. Zeigler (1987), “Hierarchical, modular discrete-event modelling in an object-oriented environment”: https://journals.sagepub.com/doi/10.1177/003754978704900506
+157. Open Library. Zeigler (1976), *Theory of Modelling and Simulation*, catalogue record and nearby-library discovery: https://openlibrary.org/books/OL5210962M/Theory_of_modelling_and_simulation
+158. Google Books. Zeigler (1976), *Theory of Modelling and Simulation*, bibliographic record and limited preview: https://books.google.com/books?printsec=frontcover&vid=ISBN0471981524
+159. Kenya Industrial Property Institute. Patent Agents register, admission criteria and linked 2024 active-status list: https://www.kipi.go.ke/patent-agents
+160. Kenya Industrial Property Institute. Patent Agent Register (2024 PDF): https://www.kipi.go.ke/sites/default/files/2025-09/PATENT%20AGENT%202024%20EXCEL....3.pdf
+161. GitHub. SOMNIA repeated checkpoint benchmark harness: https://github.com/grimr3896/SOMNIA/blob/main/experiments/checkpoint-lab/checkpoint_benchmark.py
+162. GitHub. SOMNIA checkpoint lab workflow with benchmark invocation and artifact upload: https://github.com/grimr3896/SOMNIA/blob/main/.github/workflows/checkpoint-lab.yml
+163. GitHub. SOMNIA Research Execution Update 004: https://github.com/grimr3896/SOMNIA/blob/main/docs/research/RESEARCH-EXECUTION-UPDATE-004.md
