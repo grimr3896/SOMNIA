@@ -211,3 +211,6 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 161. GitHub. SOMNIA repeated checkpoint benchmark harness: https://github.com/grimr3896/SOMNIA/blob/main/experiments/checkpoint-lab/checkpoint_benchmark.py
 162. GitHub. SOMNIA checkpoint lab workflow with benchmark invocation and artifact upload: https://github.com/grimr3896/SOMNIA/blob/main/.github/workflows/checkpoint-lab.yml
 163. GitHub. SOMNIA Research Execution Update 004: https://github.com/grimr3896/SOMNIA/blob/main/docs/research/RESEARCH-EXECUTION-UPDATE-004.md
+
+164. GitHub Actions. SOMNIA checkpoint lab 30-trial-per-runtime benchmark run 47954697269, including raw CSV artifact 16120072242: https://github.com/grimr3896/SOMNIA/actions/runs/47954697269
+165. SOMNIA. *Checkpoint Benchmark Results 001* (2026-12-08), summary statistics, environment and artifact checksums: https://github.com/grimr3896/SOMNIA/blob/main/docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md
