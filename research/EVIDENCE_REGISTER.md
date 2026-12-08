@@ -176,3 +176,5 @@ Evidence level: E-102–E-104 are observed experimental evidence limited to the 
 | E-115 | Google Books and Open Library catalogue records for Zeigler (1976) | Bibliographic record and limited-preview/library-discovery metadata | Confirms catalogue/preview discovery only. Does not provide verified lawful full-text access. |
 
 Evidence level: E-112, E-113 and E-115 are public access/catalogue/register records; E-114 is an inspected experimental design artifact, not an observed experiment result.
+
+| E-116 | GitHub Actions run 47954697269 and uploaded raw benchmark artifact 16120072242 | Full successful CI job log and 60-row CSV; 30 trials/runtime | Mesa 3.5.4 and SerializableSimpy 0.0.3 each passed 30 continuation equality comparisons. Mesa median paired added time 0.4710 ms (3.15%), median payload 8,861 B; SerializableSimpy 0.1223 ms (8.13%), 2,157 B. Single hosted runner and fixed small workloads; exploratory only, not cross-runtime or general performance evidence. CSV SHA-256 440a95008c1af348ddb5b16c0c89c952ac613cb767be30bf6902898b637e3d0a. |
