@@ -42,9 +42,9 @@ jobs:
 
       - name: Run 30-trial comparative microbenchmarks
         run: |
-          docker run --rm --volume "$PWD:/results" --workdir /results \\
-            somnia-checkpoint-lab:${{ github.sha }} \\
-            python /results/experiments/checkpoint-lab/checkpoint_benchmark.py --trials 30 --warmups 5 \\
+          docker run --rm --volume "$PWD:/results" --workdir /results \
+            somnia-checkpoint-lab:${{ github.sha }} \
+            python /results/experiments/checkpoint-lab/checkpoint_benchmark.py --trials 30 --warmups 5 \
               --output /results/checkpoint-benchmark-results.csv
 
       - name: Upload raw benchmark measurements
