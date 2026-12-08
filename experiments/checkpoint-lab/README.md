@@ -55,3 +55,8 @@ This is one successful functional smoke run, not repeated performance evidence. 
 `checkpoint_benchmark.py` compares uninterrupted execution against the runtime-native checkpoint path for the same fixed workloads. It performs five warm-ups and at least 30 measured trials per runtime, validates output equality on every trial, and writes raw CSV rows with baseline time, full checkpoint-path time, calculated overhead, and checkpoint payload size.
 
 CI invokes this benchmark and uploads the raw CSV as a workflow artifact. Measurements from shared hosted runners are exploratory: they are not controlled hardware benchmarks and must not be generalized across platforms. The current script does not measure peak memory, distributed rollback, FMI/HLA integration, cross-runtime interchange, or scientific-model validity. Report medians and dispersion from the raw file; do not report a single run as a stable performance claim.
+
+
+## Checkpoint-time and branch-isolation matrix
+
+`checkpoint_matrix.py` exercises three checkpoint positions per runtime (25%, 50% and 75% of the fixed run), restores two independent branches from one serialized checkpoint, mutates one branch to check isolation from the sibling and parent, re-serializes the unaffected branch, then resumes it and compares its final state/trace with the uninterrupted baseline. CI runs all six cases before the repeated microbenchmark. This is a same-runtime object-graph test; it does not prove distributed branch isolation or cross-runtime interchange.
