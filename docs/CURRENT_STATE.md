@@ -290,3 +290,24 @@ This is one hosted-runner execution of two small fixed workloads and runtime-nat
 New result document: docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md. Update 004 includes a post-run addendum. M1 remains open; no product/runtime/language/adapter implementation has been built.
 
 **Latest progress log commit:** 0e689fc87efe54bcd9116f3380a16d5fc85aea58. This state refresh follows it.
+
+
+## 2026-12-08 UTC — Second checkpoint experiment and benchmark replication
+
+GitHub Actions run 47955110827 completed successfully on source commit 9feee8f69139075f9c952b35c281c6edf8d1863f.
+
+- The original Mesa and SerializableSimpy smoke tests passed again.
+- The new six-case matrix passed: three checkpoint positions (25%, 50%, 75%) for each runtime; two sibling restores; mutation of one branch; parent/sibling isolation; re-serialization and continuation equality.
+- A second 30-trial benchmark per runtime passed all 60 result comparisons.
+- Second-run medians: Mesa baseline 8.1378 ms, checkpoint path 8.4656 ms, added time 0.3328 ms (4.11%), payload 8,861 B. SerializableSimpy baseline 0.8237 ms, checkpoint path 0.8924 ms, added time 0.0678 ms (8.19%), payload 2,157 B.
+- Absolute timings varied materially between hosted-runner instances; relative overhead was more stable. Two CI runs are exploratory, not controlled hardware evidence.
+- Full results and both raw artifact checksums: docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md. Run 47955110827 artifact 16121376105 expires 2027-03-08.
+
+### Updated gate status
+- Requirement 5: initial multi-checkpoint and same-runtime branch-isolation experiments passed for two independent simulation frameworks. HLA/FMI, distributed, cross-runtime, cross-version and external-I/O restoration remain untested.
+- Requirement 6: two successful 30-trial-per-runtime hosted-runner benchmark executions are recorded. Broader native-baseline comparisons, controlled hardware and more workloads remain outstanding.
+- Requirements 1–4 and 7 remain partial/blocked as described in RESEARCH-EXECUTION-UPDATE-004.md.
+
+New experiment file: experiments/checkpoint-lab/checkpoint_matrix.py. Updated workflow and README. Evidence E-117–E-118. Bibliography entries 166–167.
+
+**Latest progress log commit:** 3b1e54c52b4be0667321a8203587fea9260ff1df. This state refresh follows it.
