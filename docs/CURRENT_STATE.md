@@ -265,3 +265,28 @@ M1 remains open. Do not claim the requested tasks are complete until their evide
 00dd1110fd598eae4900ab7df07c74f7d117d5f1 (progress log). The state file is being updated after this commit. See docs/PROGRESS_LOG.md for the full commit list.
 
 **M1 remains open.** No product, runtime, language, adapter or new SOMNIA implementation was built. No authenticated search, complete normative audit, exhaustive patent opinion, repeated benchmark result or independent review is claimed.
+
+
+## 2026-12-08 UTC — Verified benchmark result (local date 2026-12-07)
+
+The repeated benchmark harness has now run successfully. GitHub Actions run 47954697269 completed on source commit 675a15887b937ee4cc1f4a9957f23a1af9dffbc4. Both smoke tests passed again, and 30 measured trials per runtime after five warm-ups completed with all 60 checkpoint continuation outputs matching their uninterrupted baselines.
+
+- Mesa 3.5.4: baseline median 14.9924 ms; checkpoint-path median 15.4774 ms; median added time 0.4710 ms (3.15%); median checkpoint size 8,861 bytes.
+- SerializableSimpy 0.0.3: baseline median 1.5005 ms; checkpoint-path median 1.6275 ms; median added time 0.1223 ms (8.13%); median checkpoint size 2,157 bytes.
+- Full IQRs, bootstrap intervals, environment, checksums and limitations: docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md.
+- Raw CSV artifact ID 16120072242, expires 2027-03-08; run URL https://github.com/grimr3896/SOMNIA/actions/runs/47954697269.
+
+This is one hosted-runner execution of two small fixed workloads and runtime-native pickle paths. It is initial empirical benchmarking, not a broad simulator comparison, controlled multi-host replication, cross-runtime interoperability, or distributed rollback proof.
+
+### Updated status
+1. Database exports: still blocked on institutional authentication and export files; Zetech MyLOFT access route identified but user eligibility/subscriptions not verified.
+2. Remaining DEVS texts: publisher access routes mapped for the 1984 Taylor & Francis and 1987 SAGE articles; lawful full text and reading outstanding; 1976 book requires library/ILL access.
+3. Normative/implementation audits: partial; IEEE 2025 standards full text remains gated.
+4. Patent: KIPI 2024 register lists FOIPA as active agent code 311; exhaustive international search and legal opinion outstanding.
+5. Experiments: successful two-runtime smoke tests plus 30 trial continuation-equality comparisons per runtime; broader matrix and controlled replications outstanding.
+6. Benchmarks: initial repeated microbenchmark completed; broader baselines and independent hardware replication outstanding.
+7. Independent review: no written external review; no reviewer or counsel engaged.
+
+New result document: docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md. Update 004 includes a post-run addendum. M1 remains open; no product/runtime/language/adapter implementation has been built.
+
+**Latest progress log commit:** 0e689fc87efe54bcd9116f3380a16d5fc85aea58. This state refresh follows it.
