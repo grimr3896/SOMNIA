@@ -402,3 +402,9 @@ MicroRTI materially weakens any suggestion that HLA federation save/restore, sch
 - No code or SOMNIA product implementation was generated.
 
 **M1 remains open.**
+
+
+### Follow-up document cross-links
+- Updated docs/research/STANDARDS-AUDIT-MATRIX-001.md with the MicroRTI HLA 4 implementation audit (commit 15e25497dd54c17f0f228e8e17bccf77f8768bbc).
+- Updated docs/research/NOVELTY-CLAIMS-AND-EVIDENCE-MATRIX-001.md with the revised prior-art impact and narrower candidate research question (commit 91a845637a33acdf9eb719d52a89b40bdbfbc398).
+- Research Execution Update 005 verified from live repository; evidence register and bibliography updates also verified.
