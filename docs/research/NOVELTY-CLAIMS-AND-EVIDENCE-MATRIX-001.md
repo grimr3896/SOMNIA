@@ -76,3 +76,27 @@ Not permitted:
 - “SOMNIA is faster than existing simulators.”
 - “The research gap is proven.”
 - “The patents have been cleared.”
+
+
+## Addendum — 2026-12-12: MicroRTI prior-art update
+
+A public open-source HLA 4 implementation, MicroRTI, was identified and its implementation documentation and self-authored conformance matrix reviewed.
+
+### Impact on candidate claims
+- NOV-003 (simulation checkpoint/restore is new): broad claim remains rejected. MicroRTI is additional implementation evidence for HLA federation save/restore.
+- NOV-004 (heterogeneous simulator save/restart is new): broad claim remains rejected. Prior co-simulation patent and HLA/FMI/native APIs remain relevant.
+- NOV-010 (simulation-specific conformance process across runtime participants): remains an unproven hypothesis, but its possible gap must now be narrower. MicroRTI documents whole-federation snapshots, time queues, hold queues, persistent snapshots, checksums and snapshot format versioning.
+- NOV-011 (provenance-valid package versus restorable checkpoint): still a useful distinction to test, but no novelty conclusion follows. Need compare MicroRTI's snapshot validation and existing package/provenance validators.
+- NOV-012 (capability declaration linked to observed conformance): remains unproven. MicroRTI's self-authored compliance matrix provides a relevant existing example of a service/test matrix but explicitly is not a recognized-authority certificate.
+
+### What the new source does not demonstrate
+- No cross-RTI snapshot restore.
+- No cross-version snapshot migration; older snapshot formats are rejected.
+- No automatic capture of application-owned state outside the RTI's Federation/Federate data model.
+- No FMI FMU plus importer/master/solver coordinated checkpoint.
+- No universal checkpoint format or cross-runtime semantic translation.
+
+### Updated candidate research question
+If SOMNIA continues, investigate only whether a testable, standards-first assurance method can verify completeness and compatibility across *heterogeneous state owners*—for example, HLA RTI state, federate-owned application state, FMI FMU state, importer/master/solver state and external inputs—while retaining provenance and branch lineage. The candidate must be tested against HLA 4 save/restore implementations, FMI state APIs, SSP, workflow provenance and existing checkpoint products.
+
+This update does not change D-012 through D-016. It is new evidence requiring a later formal decision review, not a decision by itself.
