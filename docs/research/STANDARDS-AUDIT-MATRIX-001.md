@@ -105,3 +105,31 @@ Do not mark an area complete when:
 An audit package is complete only when it contains exact source edition/access status, clause-level traceability, implementation evidence for named versions, observed tests or explanation why no test is possible, unresolved issues/confidence, and independent review disposition where required.
 
 **Current conclusion:** This matrix improves audit completeness and traceability but does not close licensed-text or implementation-access gaps.
+
+
+## Addendum — 2026-12-12: HLA 4 implementation evidence (MicroRTI)
+
+New public implementation examined: MicroRTI, an open-source Rust HLA 4 RTI/client for IEEE 1516-2025, 1516.1-2025 and 1516.2-2025.
+
+| Audit dimension | Public implementation evidence | Evidence class | Limitation / follow-up |
+|---|---|---|---|
+| HLA edition | Project states HLA 4 implementation; Rust engine and Federate Protocol client/server | Project documentation/source | No recognized-authority conformance certification reported |
+| Service coverage | Engine docs state handlers for all 178 Federate Protocol request alternatives in clauses 4–10; public matrix reports implementation/emission coverage | Self-authored source/test matrix | Project explicitly says handler existence is not a conformance claim |
+| Save/restore protocol | State machines for federation save/restore and associated callbacks/services | Implementation documentation and matrix | Reproduce against a real running RTI and compare with licensed normative clauses |
+| State ownership | Whole Federation state is serialized; includes federation, federate, objects, DDM, ownership, time, queues, retractions, coordination, hold queues and MOM | Implementation architecture docs | Application/federate model state is still saved by the federate; external resources are not automatically captured |
+| Time and pending messages | Time manager state, receive-order and timestamp-order queues, retraction records, sent regions and hold queues are described as snapshot state | Implementation architecture docs | Need adversarial test of in-flight messages and a full independent consistency review |
+| Snapshot encoding | Postcard snapshot, version 8; CRC-32 checked before decode | Implementation docs | No snapshot migration; prior formats rejected |
+| Persistence | Optional FileSnapshotStore / save_directory persists snapshots beyond RTI process lifetime; otherwise memory-only | Server docs | Persistence and crash durability require actual fault-injection tests |
+| Compatibility | Snapshot format is versioned and incompatible formats rejected; no migration | Implementation docs | No cross-RTI portability claim; standard does not require RTI-to-RTI save-image interchange |
+| Test evidence | Project reports about 1,800 tests, third-party Java/C++ Federate Protocol scenarios and 24-step interop scenario against one other RTI | Project-reported tests | Two federates maximum in the Java scenarios; several services/scenarios omitted; no formal conformance test |
+| Open issues | Project documents MOM ambiguities, implementation choices, unsupported custom logical-time types and other limitations | Self-disclosed | Must be considered in any compatibility test matrix |
+
+### Audit conclusion
+MicroRTI is a concrete contemporary HLA 4 implementation of federation save/restore and state capture. It materially expands the implementation prior-art baseline. It does not prove cross-RTI checkpoint interchange, nor does it solve the separate state ownership problem spanning a federate's application model, FMI FMU, importer/master/solver and external inputs.
+
+Sources:
+- https://github.com/microrti/microrti
+- https://github.com/microrti/microrti/blob/main/docs/COMPLIANCE.md
+- https://docs.rs/crate/microrti-engine/latest
+
+This is a public-source desk audit, not an independently reproduced implementation audit or formal conformance certification.
