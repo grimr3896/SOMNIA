@@ -739,3 +739,59 @@ Advance every M1 documentation task that can be completed without user-provided 
 8. Complete and approve the M1 closure decision record only after the evidence is assembled.
 
 **M1 remains open.**
+
+
+## 2026-12-12 — M1 research execution update 005
+
+### Objective
+Execute all seven outstanding M1 workstreams as far as lawful public-source research and available tools permit. No SOMNIA code or product implementation was generated.
+
+### Research completed
+1. Academic access: rechecked official Scopus, Web of Science, IEEE Xplore and ACM Digital Library search/export guidance. Identified and rechecked Zetech University Library's MyLOFT off-campus access route and contact addresses. No authenticated session, raw export, database result count, deduplication or PRISMA screening was performed.
+2. DEVS primary texts: rechecked lawful access status for Zeigler 1976, 1984, 1987 and Zeigler/Praehofer/Kim 2000. 1976 remains Preview Only in the catalogue; Taylor & Francis and SAGE full texts are access-controlled; Elsevier 2000 book remains purchase/reading gated. No new full-text reading is claimed.
+3. Standards and implementation: rechecked official IEEE 1516-2025 and 1516.1-2025 records and confirmed purchase/subscription gating. Rechecked FMI 3.0.2 and OpenModelica FMI 3.0.2 support status. Performed a substantial public-source audit of MicroRTI's HLA 4 implementation, including the engine documentation and self-authored conformance matrix. Also rechecked MAK RTI, OpenRTI and TrickHLA.
+4. Patent landscape: re-examined public disclosures and family discovery records for US20250068813A1, US8296119B2, WO2020146011A1 and JP2015121847A. Reconfirmed official USPTO, WIPO, EPO and KIPI register routes. No exhaustive CPC/IPC search, official family reconciliation, prosecution-history audit or legal opinion was performed.
+5. Experiments: rechecked the repository's two existing successful CI executions and six-case checkpoint/branch-isolation matrix. No new HLA/FMI or distributed experiment was executed; MicroRTI is now identified as a concrete HLA 4 target for future reproducible tests.
+6. Benchmarks: rechecked both existing 30-trial-per-runtime runs and raw-data checksums. No controlled-hardware run, new workload, native baseline comparison or CPU/memory profiling was performed.
+7. Independent review: revalidated public profiles/contact routes for Wainer, Sarjoughian and Vangheluwe. No one was contacted or engaged; no written independent report or legal opinion exists.
+
+### Most important new technical finding
+MicroRTI is a public open-source HLA 4 implementation. Its documentation describes whole-federation state snapshots, time-management queues, queued messages, callback hold queues, versioned snapshot format, CRC checking and optional persistent snapshot files. It reports a substantial test suite and third-party Federate Protocol interop, but explicitly states that no recognized-authority formal conformance test has been run and it is not certified. The published matrix is self-described as mechanical source-tree/test evidence, not a certificate. Its docs also list interpretation points, known limitations, no snapshot format migration and no cross-RTI checkpoint portability guarantee.
+
+This materially weakens any claim that HLA federation save/restore, scheduler-state capture, queued-message preservation, snapshot versioning or integrity checks are absent from current implementations. It does not establish cross-RTI snapshot transfer, FMI/HLA combined restoration, external application-state completeness or universal runtime-neutral checkpoint interchange.
+
+### Files updated
+- Added docs/research/RESEARCH-EXECUTION-UPDATE-005.md.
+- Added evidence register entries E-119 through E-126.
+- Added bibliography entries 168 through 198.
+- Updated docs/CURRENT_STATE.md with gate status and the MicroRTI finding.
+
+### Decisions
+No formal decision was changed. D-012 through D-016 remain unchanged pending a deliberate review of the new evidence. No architecture or implementation was authorized.
+
+### Limitations
+- Institutional authentication and database exports remain unavailable.
+- Lawful full-text access to remaining DEVS sources remains outstanding.
+- Full IEEE 2025 normative text remains gated.
+- Exhaustive patent-family/prosecution and qualified legal opinion remain outstanding.
+- No actual MicroRTI/HLA, FMI, HLA/FMI or distributed checkpoint test was run.
+- Controlled-hardware benchmarks and stronger native baselines remain outstanding.
+- No independent reviewer has accepted or delivered a written report.
+- No external messages were sent and no paid engagement was accepted.
+
+### Verified commits
+- Research Execution Update 005: 71cb3b15567d51f8dd77c279bc364b0c7c8fb10f
+- Evidence register: 8f5accb6ce977426652cf5c89dd98632327df8d0
+- Bibliography: 4baec0ef96fe66085200acc1be7324fcd89275b8
+- CURRENT_STATE: 516d7af3c9d72e3c46f0fff1e533518dbe7f6ca4
+
+### Next actions
+1. Obtain an authenticated institutional library session through the user's lawful account and run the frozen database queries, preserving raw exports.
+2. Request lawful ILL/library access for Zeigler 1976 and 2000 and purchase/authorized access for the 1984 and 1987 publisher articles if needed.
+3. Obtain authorized IEEE 1516-2025/1516.1-2025 full texts and complete clause-level audit.
+4. Use official patent registers and qualified counsel for family, prosecution, patentability and FTO review.
+5. Execute a real MicroRTI federation save/restore experiment and FMI FMU plus importer/master state tests, including negative and failure cases.
+6. Run controlled benchmarks on pinned hardware with strong runtime-native baselines and representative workloads.
+7. Obtain written independent technical review of the frozen dossier.
+
+**M1 remains open.**
