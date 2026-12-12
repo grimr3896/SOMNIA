@@ -669,3 +669,73 @@ Verified commits:
 - Bibliography: ead9641d3a2d1ac3e37c636540b68245e454468b
 
 M1 remains open. The empirical checkpoint work is materially stronger but still limited to same-runtime Python pickle checkpoints and toy deterministic models. No HLA/FMI, distributed federation or external I/O checkpoint has been tested.
+
+
+## 2026-12-12 — Documentation-only M1 consolidation
+
+### Objective
+Advance every M1 documentation task that can be completed without user-provided credentials/files, licensed standards access, external professional engagement or independent reviewer participation. User explicitly prohibited code generation; this session was documentation-only.
+
+### Repository context read
+- Read live CURRENT_STATE.md, DECISIONS.md, PROGRESS_LOG.md and SESSION_PROTOCOL.md.
+- Read the M1 access-gates protocol, final M1 assessment, formal semantics, benchmark protocol, independent expert/legal review protocol and latest benchmark results.
+- Reconciled the existing two-runtime CI results and the earlier incomplete status notes. No new experiment or benchmark was run in this session.
+
+### Documentation completed
+1. Added docs/research/M1-DOCUMENTATION-WORKPLAN-001.md with ten work packages, acceptance evidence, dependency boundaries, status vocabulary and M1 closure rule.
+2. Added docs/specifications/FORMAL-REQUIREMENTS-AND-CONFORMANCE-CRITERIA-001.md with 20 candidate requirements, assurance levels A0–A4, verification evidence and explicit non-claims.
+3. Added docs/research/STANDARDS-AUDIT-MATRIX-001.md with the relevant standards/implementation inventory, evidence classes, clause-level audit record schema, cross-standard responsibility map and audit stop rules.
+4. Added docs/research/CHECKPOINT-EXPERIMENT-AND-FAILURE-MATRIX-002.md with 26 test scenarios, expected oracles, failure conditions, current evidence status and FMI/HLA-specific checklists.
+5. Added docs/research/BENCHMARK-ANALYSIS-PLAN-002.md with benchmark estimands, baseline hierarchy, workload families, replication design, statistical analysis and reporting requirements.
+6. Added docs/research/NOVELTY-CLAIMS-AND-EVIDENCE-MATRIX-001.md with 12 candidate claims, known prior art, current classification, falsifiers, no-go conditions and permitted wording.
+7. Added docs/research/PATENT-SEARCH-AND-CLAIM-CHART-WORKBOOK-001.md with patent search coverage, family verification, neutral claim-chart worksheets, counsel scope and qualification/conflict fields.
+8. Added docs/research/INDEPENDENT-REVIEW-PACKAGE-001.md with reviewer dossier manifest, discipline-specific questions, independence/conflict checks, report template and author-response log.
+9. Added docs/research/M1-CLOSURE-DECISION-RECORD-TEMPLATE-001.md for evidence-based GO / CONDITIONAL GO / REDESIGN / NO-GO decision.
+10. Added docs/research/SYSTEMATIC-REVIEW-SCREENING-AND-EXTRACTION-PROTOCOL-002.md with review questions, inclusion/exclusion, screening codes, deduplication, extraction, quality appraisal, PRISMA accounting and citation chaining.
+11. Added docs/research/GOVERNANCE-LICENSING-AND-PUBLICATION-READINESS-001.md covering source/documentation/dependency licenses, contributor rights, standards terms, trademark, governance, open-core boundary and publication claims.
+12. Updated docs/CURRENT_STATE.md to version 0.7.0 and recorded this documentation-only pass.
+
+### Research interpretation and decisions
+- No new technical or architectural decision was made. D-009 and D-012 through D-016 remain unchanged.
+- The formal requirements and conformance criteria are candidate research requirements, not approved product requirements, implementation or proof.
+- The standards matrix is an audit instrument, not evidence that licensed IEEE 2025 clauses or all implementation APIs have been audited.
+- The experiment matrix records existing PASS results only for the exact Mesa/SerializableSimpy tests previously run; all new distributed, FMI/HLA, cross-platform and negative cases remain NOT RUN or BLOCKED.
+- Patent workbook and reviewer package are prepared documents only. No patent counsel or reviewer was contacted or engaged.
+- Systematic-review protocol does not imply that authenticated database searches, exports, screening or PRISMA counts have occurred.
+- M1 remains open. No product, runtime, language, adapter, UI or prototype was built; no code was generated.
+
+### Verified commits
+- M1 workplan: 28346148d2abfb3e125eed3bee9fb9358a38746c
+- Formal requirements: 6e28ca3ccf262340f682142ca61977563597ec0b
+- Standards audit matrix: 66df02808ca3bf3472beeb06bea9f09908a9d7bb
+- Checkpoint experiment matrix: fab4ba9c834a21f9945c17e54608b3448984dfeb
+- Benchmark analysis plan: 2053ceebfe815f9ccc9dfec6d274bec3f575a008
+- Novelty claims matrix: 6204ba22eff42a8b08f53113ab829b0d82899004
+- Patent workbook: 606dd0c701568b85072f8d7b8be693bd2d7e5659
+- Independent review package: 0ac9f38879dc2083bcfc6a554823fa9b56488366
+- M1 closure template: bc89bb281dc4637a207d883b9e432adb5507d306
+- Systematic review protocol: 844d7790b29faf3dec5a48b9da34df47128aa865
+- Governance/publication framework: 5a5edca12812fd2a96ef28400680a3e36297c907
+- CURRENT_STATE refresh: abe910a7e0469cdf3a0b7785bdf28dfd451d7290
+
+### Remaining limitations
+- Authenticated database sessions and exports remain unavailable.
+- Remaining foundational DEVS full texts remain to be obtained and read.
+- Full IEEE 1516-2025 and 1516.1-2025 normative texts remain gated.
+- Exhaustive patent-family/prosecution/legal review remains external.
+- HLA/FMI and distributed checkpoint experiments remain unrun.
+- Controlled-hardware benchmarks and strong native baselines remain outstanding.
+- Independent technical review and legal opinion remain outstanding.
+- Final governance, licensing and publication decisions remain open.
+
+### Next actions
+1. When lawful source access is available, execute the frozen academic database searches and preserve raw exports.
+2. Obtain remaining DEVS primary texts and complete page-level reading ledger.
+3. Obtain full normative IEEE texts and fill clause-level standards matrix.
+4. Conduct HLA/FMI and distributed consistency tests using real supported implementations.
+5. Run controlled comparative benchmarks using matched workloads and strong native baselines.
+6. Have qualified patent counsel execute official family/claim/legal-status review.
+7. Obtain independent written technical review of the frozen dossier.
+8. Complete and approve the M1 closure decision record only after the evidence is assembled.
+
+**M1 remains open.**
