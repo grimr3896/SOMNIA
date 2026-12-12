@@ -795,3 +795,12 @@ No formal decision was changed. D-012 through D-016 remain unchanged pending a d
 7. Obtain written independent technical review of the frozen dossier.
 
 **M1 remains open.**
+
+
+### Follow-up cross-document updates
+- Added MicroRTI HLA 4 implementation audit to docs/research/STANDARDS-AUDIT-MATRIX-001.md. Commit: 15e25497dd54c17f0f228e8e17bccf77f8768bbc.
+- Added MicroRTI prior-art impact and narrowed candidate research question to docs/research/NOVELTY-CLAIMS-AND-EVIDENCE-MATRIX-001.md. Commit: 91a845637a33acdf9eb719d52a89b40bdbfbc398.
+- Cross-linked both addenda in docs/CURRENT_STATE.md. Commit: dd700a5600ee17d464f6fda5478a2f13d013983c.
+- Final live fetch confirmed the update report, evidence register, bibliography, standards matrix, novelty matrix, current state and progress log are present on the default branch.
+
+**M1 remains open.**
