@@ -217,3 +217,36 @@ See research/EVIDENCE_REGISTER.md. Several sources above have only had their off
 
 166. GitHub Actions. SOMNIA checkpoint lab second execution 47955110827, six checkpoint-time/branch-isolation tests and second 30-trial-per-runtime benchmark: https://github.com/grimr3896/SOMNIA/actions/runs/47955110827
 167. SOMNIA. *Checkpoint Benchmark Results 001*, second-run replication and raw artifact checksums (2026-12-08): https://github.com/grimr3896/SOMNIA/blob/main/docs/research/CHECKPOINT-BENCHMARK-RESULTS-001.md
+
+
+168. Elsevier Support. “How do I export documents from Scopus?” Official Scopus export instructions, updated 16 October 2026. https://www.elsevier.support/scopus/answer/how-do-i-export-documents-from-scopus
+169. Elsevier Support. “How can I best use the Advanced Search?” Official Scopus advanced-search guidance, updated 24 August 2026. https://service.elsevier.com/app/answers/detail/a_id/11365/supporthub/scopus/~/how-can-i-best-use-the-advanced-search%3F/
+170. Clarivate. “Search Results.” Official Web of Science support, updated 27 August 2026. https://webofscience.zendesk.com/hc/en-us/articles/20135124532113-Search-Results
+171. IEEE Xplore. “Download Citations.” Official citation export interface and format guide. https://ieeexplore.ieee.org/assets/html/download_citations-v2.html
+172. University College London Library Guides. “ACM Digital Library: Advanced Search.” Institutional research guide. https://library-guides.ucl.ac.uk/ACM-Digital-Library/advanced-search
+173. Zetech University Library. Official library portal and MyLOFT access information. https://www.library.zetech.ac.ke/
+174. Open Library. Zeigler, Bernard P. *Theory of Modelling and Simulation* (1976), edition record and access status. https://openlibrary.org/books/OL5210962M/Theory_of_modelling_and_simulation
+175. Taylor & Francis. Zeigler, Bernard P. “Theory of Discrete Event Specified Models: Modularity, Hierarchy, Experimental Frames” (1984), DOI 10.1080/03081078408934871. https://www.tandfonline.com/doi/abs/10.1080/03081078408934871
+176. SAGE. Zeigler, Bernard P. “Hierarchical, modular discrete-event modelling in an object-oriented environment” (1987), DOI 10.1177/003754978704900506. https://journals.sagepub.com/doi/10.1177/003754978704900506
+177. Elsevier. Zeigler, Bernard P., Herbert Praehofer and Tag Gon Kim. *Theory of Modeling and Simulation*, 2nd ed. (2000). https://www.educate.elsevier.com/book/details/9780080519098
+178. IEEE Standards Association. IEEE Std 1516-2025, HLA Framework and Rules. Official status and access page. https://standards.ieee.org/ieee/1516/6687/
+179. IEEE Standards Association. IEEE Std 1516.1-2025, HLA Federate Interface Specification. Official status and access page. https://standards.ieee.org/ieee/1516.1/6688/
+180. FMI Standard. *Functional Mock-up Interface Specification 3.0.2*. https://fmi-standard.org/docs/3.0.2/
+181. OpenModelica. *OpenModelica User's Guide*, FMI version support table. https://openmodelica.org/doc/OpenModelicaUsersGuide/OpenModelicaUsersGuide-latest.pdf
+182. MicroRTI contributors. *MicroRTI: Open-source HLA 4 RTI and federate client* (repository README, implementation status and limits). https://github.com/microrti/microrti
+183. MicroRTI contributors. *Conformance matrix: IEEE Std 1516.1-2025*. Self-authored source-tree/test matrix; not certification. https://github.com/microrti/microrti/blob/main/docs/COMPLIANCE.md
+184. MicroRTI contributors. *microrti-engine 0.5.1 documentation*. Federation state ownership, time management, save/restore, snapshot versioning and known interpretation points. https://docs.rs/crate/microrti-engine/latest
+185. MAK Technologies. “MAK RTI Capabilities.” HLA edition support and historical verification statements. https://www.mak.com/mak-one/tools/mak-rti/capabilities
+186. OpenRTI contributors. OpenRTI README and Ambassador source, Save/Restore availability. https://github.com/onox/OpenRTI/blob/master/README
+187. NASA. TrickHLA release notes, including checkpoint/restore hooks and HLA service integration. https://github.com/nasa/TrickHLA/releases
+188. USPTO. Patent Public Search official portal and sign-in/access notice. https://www.uspto.gov/patents/search/patent-public-search
+189. WIPO. PATENTSCOPE official international patent search portal. https://www.wipo.int/en/web/patentscope/
+190. European Patent Office. European Patent Register official legal/procedural register. https://www.epo.org/en/searching-for-patents/legal/register
+191. Kenya Industrial Property Institute. Patent Agents Register and admission/maintenance requirements. https://www.kipi.go.ke/patent-agents
+192. Google Patents. US20250068813A1, “Co-simulation supporting save and restart of diverse simulators.” https://patents.google.com/patent/US20250068813A1/en
+193. Google Patents. US8296119B2, “Saving and restarting discrete event simulations.” https://patents.google.com/patent/US8296119B2/en
+194. Google Patents. WO2020146011A1, “Software checkpoint-restoration between distinctly compiled executables,” including listed US/EP/CN family members. https://patents.google.com/patent/WO2020146011A1/en
+195. Google Patents. JP2015121847A, “Distributed Simulation System,” translated disclosure of HLA federation save/restore and checkpoint/log replay. https://patents.google.com/patent/JP2015121847A/en
+196. Carleton University. Gabriel A. Wainer faculty profile and research interests. https://www.sce.carleton.ca/faculty/wainer/
+197. Arizona State University. Hessam S. Sarjoughian faculty profile. https://search.asu.edu/profile/333046
+198. University of Antwerp. Hans Vangheluwe staff and research profile. https://www.uantwerpen.be/en/staff/hans-vangheluwe/research/
