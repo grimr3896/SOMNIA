@@ -367,3 +367,38 @@ No SOMNIA product, runtime, language, adapter, UI or prototype implementation wa
 - Latest verified progress-log commit before this state refresh: 79edfa7ef934926e28b81277e8da3063fe8386cc.
 - All eleven new documentation artifacts and both handoff files were fetched from the live default branch after writing; their contents and blob identities were verified.
 - Latest verified CURRENT_STATE update commit: a5476210417263691c1e4f0a986974552fa6643c.
+
+
+## 2026-12-12 UTC — M1 research execution update 005
+
+New research report: [RESEARCH-EXECUTION-UPDATE-005.md](research/RESEARCH-EXECUTION-UPDATE-005.md).
+
+### Material new findings
+- Rechecked official Scopus, Web of Science and IEEE Xplore export guidance and ACM advanced-search guidance. No authenticated sessions or exports were obtained.
+- Rechecked lawful full-text access status for Zeigler 1976, 1984, 1987 and 2000 sources. The 1976 catalogue edition is Preview Only; the 1984 and 1987 publisher full texts are access-controlled; the 2000 Elsevier book is purchase/reading-gated. No new full-text reading is claimed.
+- Rechecked IEEE 1516-2025 and 1516.1-2025 official access pages. Both remain purchase/subscription gated. An indexed copy with another institution's licensed-use notice was not used as a lawful substitute.
+- Audited the public MicroRTI HLA 4 implementation, including its engine docs and self-authored compliance matrix. It describes full federation snapshots, time-management queues, callback hold queues, snapshot format versioning, CRC checking and optional persistent file storage. It reports about 1,800 tests and third-party Federate Protocol interoperability, but explicitly says no recognized-authority formal conformance test has been run and it is not certified. Its test scope has stated limits.
+- Rechecked MAK RTI, OpenRTI and NASA TrickHLA implementation evidence. Support is product/version-specific; OpenRTI's reviewed source says save/restore is not implemented; TrickHLA's checkpoint hooks are framework-level support.
+- Re-examined the patent disclosures US20250068813A1, US8296119B2, WO2020146011A1 and JP2015121847A. This reinforces substantial prior art for heterogeneous co-simulation restart, discrete-event checkpointing, executable-version restart and HLA distributed simulation recovery. No official legal status or legal opinion is claimed.
+- Reconciled the two existing 30-trial-per-runtime CI benchmark runs and six-case branch-isolation matrix. No new experiment was run.
+
+### Research direction implication
+MicroRTI materially weakens any suggestion that HLA federation save/restore, scheduler-state capture, queued-message preservation, snapshot versioning or checkpoint integrity checking are absent from contemporary implementations. The candidate gap, if any, must be tested at the boundaries between HLA RTI state, federate-owned application state, FMI FMU state, importer/master/solver state and external inputs. Do not infer cross-RTI snapshot portability from Federate Protocol interoperability.
+
+### Gate status after update 005
+1. Authenticated database searches: BLOCKED; no exports or PRISMA screening.
+2. Remaining DEVS primary sources: PARTIAL; access routes rechecked, full texts still unavailable.
+3. Standards audits: PARTIAL; substantial new HLA 4 implementation audit, but licensed IEEE 2025 normative text and independent reproduction remain outstanding.
+4. Patent investigation: PARTIAL; public claims/family screen expanded, official global family/prosecution review and counsel opinion outstanding.
+5. Experiments: initial two-runtime local tests remain passed; no actual MicroRTI HLA, FMI or distributed test run.
+6. Benchmarks: two existing exploratory hosted-runner benchmark executions remain; controlled hardware and stronger baselines outstanding.
+7. Independent review: NOT DONE; no accepted reviewer or written report.
+
+### New records
+- docs/research/RESEARCH-EXECUTION-UPDATE-005.md
+- Evidence register E-119 to E-126
+- Bibliography entries 168 to 198
+- No new decision entry; D-012 through D-016 remain unchanged pending review of new evidence.
+- No code or SOMNIA product implementation was generated.
+
+**M1 remains open.**
