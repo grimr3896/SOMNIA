@@ -1,7 +1,7 @@
 # SOMNIA — Current Project State
 
-**Last updated:** 2026-12-07  
-**State version:** 0.6.0  
+**Last updated:** 2026-12-12  
+**State version:** 0.7.0  
 **Milestone:** M1 — Formalization and prior-art assessment (substantive partial completion; gate remains open)
 
 ## Project direction
@@ -311,3 +311,53 @@ GitHub Actions run 47955110827 completed successfully on source commit 9feee8f69
 New experiment file: experiments/checkpoint-lab/checkpoint_matrix.py. Updated workflow and README. Evidence E-117–E-118. Bibliography entries 166–167.
 
 **Latest progress log commit:** 3b1e54c52b4be0667321a8203587fea9260ff1df. This state refresh follows it.
+
+
+## 2026-12-12 — Documentation-only M1 consolidation
+
+This section supersedes older “next action” lists where they conflict with the current documentation workplan. It does not supersede prior experimental facts or claim external dependencies have been completed.
+
+### Documentation created
+- docs/research/M1-DOCUMENTATION-WORKPLAN-001.md — work packages, acceptance evidence, dependencies, status vocabulary and closure rule.
+- docs/specifications/FORMAL-REQUIREMENTS-AND-CONFORMANCE-CRITERIA-001.md — 20 candidate requirements with assurance levels, evidence methods and prior-art caveats.
+- docs/research/STANDARDS-AUDIT-MATRIX-001.md — standards/implementation register, evidence classes, clause-level audit fields and stop rules.
+- docs/research/CHECKPOINT-EXPERIMENT-AND-FAILURE-MATRIX-002.md — 26 checkpoint, restore, consistency, compatibility, branch and failure scenarios, with current status and test oracles.
+- docs/research/BENCHMARK-ANALYSIS-PLAN-002.md — estimands, baseline hierarchy, workload families, replication and statistical reporting rules.
+- docs/research/NOVELTY-CLAIMS-AND-EVIDENCE-MATRIX-001.md — 12 claims classified by prior art, evidence status, falsifiers and permitted wording.
+- docs/research/PATENT-SEARCH-AND-CLAIM-CHART-WORKBOOK-001.md — patent search coverage log, family verification worksheet, neutral claim chart and counsel work-order.
+- docs/research/INDEPENDENT-REVIEW-PACKAGE-001.md — frozen-dossier manifest, discipline-specific questions, conflict record and response template.
+- docs/research/M1-CLOSURE-DECISION-RECORD-TEMPLATE-001.md — GO / CONDITIONAL GO / REDESIGN / NO-GO closure record.
+- docs/research/SYSTEMATIC-REVIEW-SCREENING-AND-EXTRACTION-PROTOCOL-002.md — research questions, inclusion/exclusion, screening codes, deduplication, extraction, quality appraisal and PRISMA accounting.
+- docs/research/GOVERNANCE-LICENSING-AND-PUBLICATION-READINESS-001.md — open-core, licensing, contributor, trademark, governance and publication-claims framework.
+
+### Interpretation
+These are documentation and research-control deliverables. They make the remaining work more testable and auditable; they do not complete the underlying external research, licensed standards audit, legal review, experiments or independent review.
+
+### Current M1 position
+- Academic database searches/exports and PRISMA: still blocked on authenticated access and source exports.
+- Foundational DEVS reading: partial; full lawful access and reading of the remaining primary sources outstanding.
+- Standards audits: partial; licensed IEEE 2025 texts and version-specific implementation evidence outstanding.
+- Patent landscape/legal opinion: partial public screen only; exhaustive family search and qualified written opinion outstanding.
+- Experiments: initial two-runtime local restore and branch-isolation matrix passed; HLA/FMI, distributed, cross-platform, external-state and negative compatibility tests outstanding.
+- Benchmarks: two exploratory 30-trial-per-runtime hosted CI runs recorded; controlled hardware, broader workloads and strong native baselines outstanding.
+- Independent review: no external written technical assessment or legal opinion.
+- Formal requirements, audit matrices, research protocols and closure templates: documentation prepared; technical validation and independent review outstanding.
+- Novelty: broad category/runtime/language claims remain no-go; narrow standards-first conformance hypothesis remains unproven.
+
+### No implementation
+No SOMNIA product, runtime, language, adapter, UI or prototype implementation was created in this documentation-only pass. No code-generation task was performed.
+
+### Latest documentation commits before this state refresh
+- M1 workplan: 28346148d2abfb3e125eed3bee9fb9358a38746c
+- Formal requirements: 6e28ca3ccf262340f682142ca61977563597ec0b
+- Standards audit matrix: 66df02808ca3bf3472beeb06bea9f09908a9d7bb
+- Checkpoint experiment matrix: fab4ba9c834a21f9945c17e54608b3448984dfeb
+- Benchmark analysis plan: 2053ceebfe815f9ccc9dfec6d274bec3f575a008
+- Novelty claims matrix: 6204ba22eff42a8b08f53113ab829b0d82899004
+- Patent workbook: 606dd0c701568b85072f8d7b8be693bd2d7e5659
+- Independent review package: 0ac9f38879dc2083bcfc6a554823fa9b56488366
+- M1 closure template: bc89bb281dc4637a207d883b9e432adb5507d306
+- Systematic review protocol: 844d7790b29faf3dec5a48b9da34df47128aa865
+- Governance/publication framework: 5a5edca12812fd2a96ef28400680a3e36297c907
+
+**M1 remains open.**
